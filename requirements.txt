@@ -1,0 +1,17 @@
+# python 3.15.2
+# Installation : pip install -r requirements.txt
+
+# PyTorch pour GPU NVIDIA (CUDA 11.8). Sans GPU NVIDIA : supprimer la ligne
+# --extra-index-url et les suffixes +cu118.
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.7.0+cu118
+torchvision==0.22.0+cu118
+
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.9.0
+scipy==1.13.0
+matplotlib==3.8.4
+pillow==10.3.0
+ImageHash==4.3.2
+onnx==1.20.1

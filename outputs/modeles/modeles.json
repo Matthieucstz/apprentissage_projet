@@ -1,0 +1,10 @@
+{
+  "SmallCNN": {
+    "type": "torch",
+    "fichier": "SmallCNN.ts.pt",
+    "onnx": null,
+    "img_size": 64,
+    "f1_val": 0.8332624953548866,
+    "meilleure_epoque": 28
+  }
+}

@@ -1,0 +1,1295 @@
+md5,path,classe,y,splits,n_copies,domaine,groupe,split
+002e368eb68e98a0cb4d572d73b7a567,data\dataset_potatoes\train\Good\152 (2).bmp,Good,0,train,2,inconnu,1222,train
+00f9d6571103671f95a0f45e8602c4ec,data\dataset_potatoes\train\Damaged\417.bmp,Damaged,1,train|val,2,inconnu,1011,train
+00ff18bdca5c1eacc368780f06568f5f,data\dataset_potatoes\test2\Good\467.bmp,Good,0,test2,1,non lavée,2,test
+0124fce37ecfa27f5b5a1d028efcffe4,data\dataset_potatoes\train\Good\244 (2).bmp,Good,0,train|val,2,inconnu,1280,train
+01ac145e89335b7cd31cd3f68d4e1e4d,data\dataset_potatoes\train\Good\230 (2).bmp,Good,0,train,2,inconnu,913,val
+01f44fd79608a4a685d5fc842a9f8ff7,data\dataset_potatoes\train\Good\93 (2).bmp,Good,0,train|val,2,inconnu,1195,train
+01fb9dd58422f9613b998f98ebd95002,data\dataset_potatoes\train\Good\232.bmp,Good,0,train,1,inconnu,6,train
+0234e7140f0f140b4adf0a14688109d4,data\dataset_potatoes\train\Good\200.bmp,Good,0,train,1,inconnu,7,train
+027f8efac2f7f8d5683eb1d66fb35b82,data\dataset_potatoes\train\Good\408 (2).bmp,Good,0,train,2,inconnu,872,train
+028e058bd94ac11dc4c0c87f9ffdb437,data\dataset_potatoes\train\Good\132.bmp,Good,0,train,2,inconnu,9,train
+02b4c12a1231687f53ffb11c6beb26fc,data\dataset_potatoes\train\Damaged\113.bmp,Damaged,1,train,2,inconnu,1289,train
+02c4b99891d766f665613f44b0f58533,data\dataset_potatoes\train\Good\418.bmp,Good,0,train,1,inconnu,11,train
+02d568f58f1f4bbb32a1576e03be0373,data\dataset_potatoes\train\Good\250.bmp,Good,0,train,1,inconnu,12,train
+02ecce478411f5fce40c0fe242b33a3e,data\dataset_potatoes\train\Good\292.bmp,Good,0,train,1,inconnu,13,train
+04ee503c7d68802cff6bf74ce62a80bc,data\dataset_potatoes\test2\Stone\256.bmp,Stone,3,test2|train|val,20,non lavée,14,val
+04f1f55a5ee0786f0ba67995739f2c42,data\dataset_potatoes\train\Good\40.bmp,Good,0,train,1,inconnu,15,train
+053bade866eada3e626fbe0bf2a5cd60,data\dataset_potatoes\train\Stone\111.bmp,Stone,3,train|val,21,inconnu,16,train
+057b7b856f2fc9e08c33b9d50d0fc5e8,data\dataset_potatoes\train\Stone\112.bmp,Stone,3,train,1,inconnu,410,train
+062cb75eba53e14359d0c4896c5ce2c1,data\dataset_potatoes\train\Good\12.bmp,Good,0,train,2,inconnu,18,train
+06311311f66175bd9afe05d0f8a7aafd,data\dataset_potatoes\test2\Damaged\305.bmp,Damaged,1,test2|test3|train,11,non lavée,19,train
+0639d82a1a5e358671ee2260266f8b6d,data\dataset_potatoes\test1\Plant\58.bmp,Plant,2,test1|train,2,lavée,1268,train
+065a8cf0bc551e163d6a3285c4aad7c9,data\dataset_potatoes\train\Good\307.bmp,Good,0,train,1,inconnu,21,train
+06635e59eb1eec897ff00362dd26ab9a,data\dataset_potatoes\train\Damaged\173 (2).bmp,Damaged,1,train|val,2,inconnu,1011,train
+067ab4c771502aa3bdf099b72d1f4450,data\dataset_potatoes\test1\Damaged\239.bmp,Damaged,1,test1|test3|train,3,lavée,1095,train
+06ae66253359882b8edd8526ce63a622,data\dataset_potatoes\test2\Good\271.bmp,Good,0,test2|test3,2,non lavée,24,test
+070685d7ecb70452e6c7dd0d0dac707e,data\dataset_potatoes\train\Good\223 (2).bmp,Good,0,train,2,inconnu,1241,train
+0736e91f447c0ed43822ac201c18df2f,data\dataset_potatoes\train\Good\108.bmp,Good,0,train,2,inconnu,26,test
+075ef9dee9a58cdde288f3135aee3185,data\dataset_potatoes\train\Plant\425 (2).bmp,Plant,2,train,2,inconnu,1087,val
+07a3670ca19f43897646bd6ff8728353,data\dataset_potatoes\train\Good\41.bmp,Good,0,train,1,inconnu,28,train
+07a5457a713b89312e7690641194422a,data\dataset_potatoes\test2\Good\403.bmp,Good,0,test2,1,non lavée,29,train
+07a8b351dbdaaa77fe15986ddd844925,data\dataset_potatoes\test1\Damaged\329.bmp,Damaged,1,test1|test3|train,3,lavée,1201,train
+07b0d0c3b2c4551e0759411c6eb77188,data\dataset_potatoes\test1\Good\498.bmp,Good,0,test1|train,2,lavée,1061,train
+07b2a6d5c92447b345f5325d01098833,data\dataset_potatoes\train\Plant\402 (2).bmp,Plant,2,train,2,inconnu,1160,train
+07d8285d5da4a2daf9e006ef94c84d0b,data\dataset_potatoes\train\Good\263.bmp,Good,0,train,2,inconnu,1286,train
+0833f6894a9b72cc74ea27da6df72a62,data\dataset_potatoes\train\Damaged\104.bmp,Damaged,1,train,2,inconnu,310,train
+08909cf5b41ccfa1f3e0535debf96532,data\dataset_potatoes\train\Damaged\37.bmp,Damaged,1,train,2,inconnu,1225,train
+08e6b8c741b1df5346aec2c386dd6da2,data\dataset_potatoes\train\Good\382.bmp,Good,0,train,1,inconnu,36,train
+090f3798d3b2127ef2707f67b56424b2,data\dataset_potatoes\train\Good\480.bmp,Good,0,train,1,inconnu,37,train
+095a6350219059cdcd417b53a0083c33,data\dataset_potatoes\train\Damaged\103 (2).bmp,Damaged,1,train,2,inconnu,1225,train
+096719fdf9a20d7c6e928989ebfc88a4,data\dataset_potatoes\train\Good\146 (2).bmp,Good,0,train|val,2,inconnu,1252,train
+09b73bcc5a18b7a96046de60ff5d50b6,data\dataset_potatoes\train\Good\228.bmp,Good,0,train,1,inconnu,40,train
+09da90000d82dc5714deeb58abce9a11,data\dataset_potatoes\test1\Damaged\449.bmp,Damaged,1,test1|test3|train,3,lavée,310,train
+0a910293da31dfb899b77bbe13551762,data\dataset_potatoes\test1\Damaged\192.bmp,Damaged,1,test1|test3|train|val,8,lavée,1112,val
+0aaf956749b9398abfcb9740b157dd48,data\dataset_potatoes\test1\Damaged\269.bmp,Damaged,1,test1|test3|train,3,lavée,1130,train
+0aba3f122c3836c5a5e907832980803c,data\dataset_potatoes\val\Good\229.bmp,Good,0,val,2,inconnu,467,test
+0ac1019eac3aab873ca502f295aaff39,data\dataset_potatoes\test1\Good\42.bmp,Good,0,test1|train,2,lavée,957,train
+0ac4a71457562b95316a9ae42a4c2b3c,data\dataset_potatoes\train\Good\430.bmp,Good,0,train,1,inconnu,46,val
+0ae29377dc317f5f23746373b79dd720,data\dataset_potatoes\train\Good\377.bmp,Good,0,train,1,inconnu,47,train
+0b1ac5372a34a4a9b2fd7047144532d3,data\dataset_potatoes\val\Good\51.bmp,Good,0,val,1,inconnu,48,test
+0b2033aac419c0f9d97333c449d58ded,data\dataset_potatoes\train\Good\138.bmp,Good,0,train,2,inconnu,49,test
+0b3d7531051773704ba0f342657d4d8d,data\dataset_potatoes\test2\Damaged\473.bmp,Damaged,1,test2|train|val,7,non lavée,50,test
+0b940cf7a52fc341e1ba9d61e37e8a6d,data\dataset_potatoes\train\Good\398.bmp,Good,0,train,1,inconnu,51,train
+0bb5ea531f0ea1ddc33542886d444018,data\dataset_potatoes\train\Good\246.bmp,Good,0,train,1,inconnu,52,train
+0bf3bf64a036dcddaee20317cbe2e4dd,data\dataset_potatoes\train\Good\58.bmp,Good,0,train,1,inconnu,53,train
+0c966806fac172ab52e771bc24aa92cd,data\dataset_potatoes\train\Good\163 (2).bmp,Good,0,train,2,inconnu,755,test
+0dfe443fc7d1f19aceef7a88408d0717,data\dataset_potatoes\train\Good\234.bmp,Good,0,train,1,inconnu,55,train
+0e0b18e242b631e518525891a3d705ba,data\dataset_potatoes\train\Good\345.bmp,Good,0,train,1,inconnu,56,train
+0e2e9b179ad16527904fb3863b6e624d,data\dataset_potatoes\train\Plant\410 (2).bmp,Plant,2,train|val,2,inconnu,1285,val
+0e8fbd18b5002cfeccd380282b274255,data\dataset_potatoes\test1\Stone\144.bmp,Stone,3,test1|test3|train|val,17,lavée,1081,train
+0ec841124c8015d97e8a835e46b218f2,data\dataset_potatoes\train\Damaged\347.bmp,Damaged,1,train|val,2,inconnu,1099,train
+0ec8c7ff378345f6984e4295beab7048,data\dataset_potatoes\train\Good\46.bmp,Good,0,train,1,inconnu,60,train
+0ecf3ce26c29080860cdb94a6a60bbeb,data\dataset_potatoes\train\Good\183 (2).bmp,Good,0,train,2,inconnu,1077,train
+0ef94e2e2af72f0ffc364dfa2ef2684e,data\dataset_potatoes\train\Good\158.bmp,Good,0,train,2,inconnu,833,train
+0f5aa4f6d88e0a6c38f32affd3c9f85a,data\dataset_potatoes\train\Plant\389.bmp,Plant,2,train,2,inconnu,1196,train
+0f8d47dd5bdc1cdd66df3066111b026e,data\dataset_potatoes\train\Good\180.bmp,Good,0,train,1,inconnu,64,val
+0f96e85ffc949ac9b62c03c039c64801,data\dataset_potatoes\test2\Good\495.bmp,Good,0,test2|val,2,non lavée,65,train
+0fd0e24e1f168377d50acbe901e642bf,data\dataset_potatoes\test1\Plant\83.bmp,Plant,2,test1|test3|train,3,lavée,1139,train
+1016d64e2c1923b5e5f94f4fd802146a,data\dataset_potatoes\test1\Good\56.bmp,Good,0,test1|train,2,lavée,850,train
+1042fead5cf78bb948163bb9c218a4ee,data\dataset_potatoes\test1\Plant\187.bmp,Plant,2,test1|train,8,lavée,1293,train
+10a885d058e59a89b4eabceda8a73f30,data\dataset_potatoes\test1\Damaged\293.bmp,Damaged,1,test1|test3|train|val,7,lavée,1099,train
+10b9fd275e5589a60072ddbdc36be813,data\dataset_potatoes\train\Damaged\128.bmp,Damaged,1,train,7,inconnu,70,train
+1129d7192dbb3f2abddae7414ef427ba,data\dataset_potatoes\test2\Damaged\244.bmp,Damaged,1,test2|test3|train|val,8,non lavée,71,train
+11347c08959f0d5ba68ac0e706db8ba1,data\dataset_potatoes\test2\Good\19.bmp,Good,0,test2,1,non lavée,72,train
+11b20a98c78acf0b056ec02195e7366c,data\dataset_potatoes\test1\Damaged\263.bmp,Damaged,1,test1|val,2,lavée,573,train
+1208e95bbdf26cfb7a2c3c33583bf07d,data\dataset_potatoes\train\Good\388 (2).bmp,Good,0,train,2,inconnu,1068,train
+1216406c7bcec80ceb8c6a197d3d7def,data\dataset_potatoes\test2\Stone\18.bmp,Stone,3,test2|test3|train|val,21,non lavée,75,train
+12392062d6b9cbc0c33d6c7f00676e67,data\dataset_potatoes\train\Damaged\121 (2).bmp,Damaged,1,train,2,inconnu,1263,train
+126e541c8037b221bebdf90f3c0c5e58,data\dataset_potatoes\train\Damaged\11.bmp,Damaged,1,train|val,4,inconnu,1156,train
+12aa051fcbc9d265bc623cadd8af125d,data\dataset_potatoes\train\Good\429.bmp,Good,0,train,1,inconnu,78,train
+12f357006140868915eaf2879fe1fa26,data\dataset_potatoes\val\Good\318.bmp,Good,0,val,1,inconnu,79,val
+13319c7c128ffd47d8f10fad8db53460,data\dataset_potatoes\train\Good\184 (2).bmp,Good,0,train|val,2,inconnu,1093,train
+1403a1c40ca246ce0f153e91f0a2b38c,data\dataset_potatoes\train\Good\468.bmp,Good,0,train,1,inconnu,81,val
+14b0cbe6be1fe75e86e0057fa550b992,data\dataset_potatoes\train\Good\192.bmp,Good,0,train,1,inconnu,82,val
+14bcb13c6b111ad5b3956cca9453a60b,data\dataset_potatoes\train\Plant\141 (2).bmp,Plant,2,train|val,2,inconnu,1147,train
+1549d6674e7dd0f634c21f4b5463d502,data\dataset_potatoes\test2\Good\543.bmp,Good,0,test2|train,2,non lavée,84,train
+1562251b1c460ed904e12f7bffdd84d7,data\dataset_potatoes\train\Plant\412.bmp,Plant,2,train,2,inconnu,1087,val
+1582e74866fdf302f84ff6ff3fdb5988,data\dataset_potatoes\train\Good\247.bmp,Good,0,train,2,inconnu,1084,train
+161ad6a9e5cdd98b74df45e2ffff17f8,data\dataset_potatoes\val\Good\387.bmp,Good,0,val,1,inconnu,87,val
+16455dc699db24809b0286dab504e4e4,data\dataset_potatoes\train\Good\49.bmp,Good,0,train,1,inconnu,88,test
+164f9f684eef14a475f747c78b594cd1,data\dataset_potatoes\train\Damaged\182.bmp,Damaged,1,train|val,2,inconnu,862,train
+16586577344c80df34eef0fc5026825a,data\dataset_potatoes\train\Good\479.bmp,Good,0,train,1,inconnu,90,train
+1693a12183e0c5ddf5d2016262f96397,data\dataset_potatoes\train\Good\363.bmp,Good,0,train,1,inconnu,91,train
+169e7b77a329df0b43c1dd04d3095392,data\dataset_potatoes\test1\Stone\269.bmp,Stone,3,test1|test3|train|val,17,lavée,672,test
+16bc3d59b0b191337311bdc13a30dea4,data\dataset_potatoes\test2\Good\187.bmp,Good,0,test2,1,non lavée,93,train
+16c5277db48d9690742a09e5d2c23789,data\dataset_potatoes\val\Good\121.bmp,Good,0,val,2,inconnu,94,train
+16f546ab43b8368d5908c9561db7eaf6,data\dataset_potatoes\train\Good\210.bmp,Good,0,train,1,inconnu,95,train
+16ffa56b3e1be888db1ebb12d0b65498,data\dataset_potatoes\test1\Good\294.bmp,Good,0,test1|test3|train,3,lavée,1199,train
+170abc5cf6777ec0bce2f50c89d350fd,data\dataset_potatoes\train\Plant\428 (2).bmp,Plant,2,train,2,inconnu,1139,train
+17240e254c30c9b5979ddb2dd56a5077,data\dataset_potatoes\train\Damaged\461 (2).bmp,Damaged,1,train|val,2,inconnu,737,train
+174e03fd9db9b305e6e94092804ac285,data\dataset_potatoes\train\Good\370.bmp,Good,0,train,1,inconnu,99,train
+1753c30145bfb56e357575251b705dc2,data\dataset_potatoes\val\Stone\107.bmp,Stone,3,val,1,inconnu,100,train
+177631c67f0fb54654a74b65145df4b8,data\dataset_potatoes\train\Good\390.bmp,Good,0,train,1,inconnu,101,train
+1779924cffadaf934177c37625697ae7,data\dataset_potatoes\train\Good\111.bmp,Good,0,train,2,inconnu,102,train
+1782f2c9e192567650a265f4dd60607e,data\dataset_potatoes\test2\Stone\200.bmp,Stone,3,test2|train|val,19,non lavée,103,test
+179c85f7dd24ac4b41f2f75c1061cac7,data\dataset_potatoes\train\Good\454.bmp,Good,0,train,1,inconnu,104,train
+17bc68bda51ee08f3481aed90d00dea9,data\dataset_potatoes\train\Damaged\247 (2).bmp,Damaged,1,train,2,inconnu,830,train
+17bfc06396aeeaa5c070cc52ca7a8451,data\dataset_potatoes\train\Good\336.bmp,Good,0,train,1,inconnu,106,train
+17c386112b232553a8ad8e1ae25162d6,data\dataset_potatoes\test2\Damaged\403.bmp,Damaged,1,test2|train|val,7,non lavée,107,val
+184102cc563c1022118be0db6822f7bb,data\dataset_potatoes\train\Good\16.bmp,Good,0,train,2,inconnu,108,train
+186a730a3e125acfb50c14d44dc9a659,data\dataset_potatoes\train\Good\105.bmp,Good,0,train,2,inconnu,109,val
+18855767af83efbeb506e6ba4993282a,data\dataset_potatoes\test2\Good\425.bmp,Good,0,test2,1,non lavée,110,train
+18c89022797da3f2b2d7db608f2f3fc4,data\dataset_potatoes\train\Damaged\178.bmp,Damaged,1,train,2,inconnu,788,train
+19127ee633932514fb944266862461f6,data\dataset_potatoes\train\Good\415.bmp,Good,0,train,1,inconnu,112,train
+197e4ff0437b5c8340c7dfd3ed9c4f49,data\dataset_potatoes\train\Good\227.bmp,Good,0,train,1,inconnu,113,train
+199bbf039e9427991d9be47a71d50dcb,data\dataset_potatoes\train\Good\48 (2).bmp,Good,0,train|val,2,inconnu,755,test
+199ed5cbdb16b3fec91b45a99cf1c955,data\dataset_potatoes\train\Good\1.bmp,Good,0,train,2,inconnu,115,val
+19b9297012a1e9b34138657e5e774744,data\dataset_potatoes\train\Good\346.bmp,Good,0,train,1,inconnu,116,train
+19ea8c07c816f4ea043fc2bde9fa5cf9,data\dataset_potatoes\train\Good\324.bmp,Good,0,train,1,inconnu,117,test
+1a17ba80ef61be883001d8502df18846,data\dataset_potatoes\test1\Damaged\229.bmp,Damaged,1,test1|test3|train,3,lavée,1191,train
+1a59e5b350dc5571ff94d1cf7f5a3008,data\dataset_potatoes\train\Good\197.bmp,Good,0,train,1,inconnu,119,train
+1aacfe3e43d96206d91af4c1d065202f,data\dataset_potatoes\train\Good\212.bmp,Good,0,train,1,inconnu,120,train
+1ac72a668d5cfafe67d749e4cdb8f31c,data\dataset_potatoes\train\Good\536 (2).bmp,Good,0,train|val,2,inconnu,1069,train
+1ae25b43413134b40d2748f7f8e6cd77,data\dataset_potatoes\test2\Good\565.bmp,Good,0,test2|train,2,non lavée,122,train
+1aec748c1147b43769fbd83eb8a212d7,data\dataset_potatoes\train\Good\396 (2).bmp,Good,0,train,2,inconnu,1287,train
+1b0a07384c1eecc9638eebe990a62949,data\dataset_potatoes\val\Good\72.bmp,Good,0,val,1,inconnu,124,train
+1b1ece838f39e737ea866c1cca74d0ee,data\dataset_potatoes\test1\Good\560.bmp,Good,0,test1|train,2,lavée,314,val
+1b3a1ff1933ae26314cb65916eeecd52,data\dataset_potatoes\val\Good\237.bmp,Good,0,val,1,inconnu,126,val
+1b3e8107d194f6250b1877a8e1b8be78,data\dataset_potatoes\train\Good\373.bmp,Good,0,train,1,inconnu,127,train
+1b5991bb8de91832efc9989567e6fe0f,data\dataset_potatoes\train\Good\191.bmp,Good,0,train,2,inconnu,1260,val
+1b7bedaa203c7d37953477fb2b1e7200,data\dataset_potatoes\train\Damaged\155.bmp,Damaged,1,train|val,2,inconnu,1130,train
+1bc02c5140e84ab080cc481cade9730c,data\dataset_potatoes\train\Good\444.bmp,Good,0,train,1,inconnu,130,val
+1beaf251fb664f33fb548ac5b5b1882b,data\dataset_potatoes\train\Good\218.bmp,Good,0,train,1,inconnu,131,test
+1c3ea29edacafe624b0c0d94bf9bd477,data\dataset_potatoes\train\Good\564 (2).bmp,Good,0,train|val,2,inconnu,1207,val
+1c8eadc3643121793bbaf2fa1b4af1df,data\dataset_potatoes\test1\Damaged\353.bmp,Damaged,1,test1|test3|train,3,lavée,437,test
+1ddbdedd0d7bd2b199b9143064427230,data\dataset_potatoes\test1\Plant\184.bmp,Plant,2,test1|test3|train|val,9,lavée,666,train
+1df0118519f446253b6f4532e2c451e4,data\dataset_potatoes\test2\Good\389.bmp,Good,0,test2|test3,2,non lavée,135,train
+1e09fc73ef7406e2d308a2ecc6a80b21,data\dataset_potatoes\test2\Plant\151.bmp,Plant,2,test2|test3|train|val,21,non lavée,136,val
+1e47e5b7f75b00dff8cde0aa63116f82,data\dataset_potatoes\train\Good\272.bmp,Good,0,train,1,inconnu,137,train
+1e53b02aba190f481cc0606f80d704fc,data\dataset_potatoes\train\Good\275.bmp,Good,0,train,1,inconnu,138,train
+1edf064f78b13c817c67edfb37f700a1,data\dataset_potatoes\val\Good\204.bmp,Good,0,val,1,inconnu,139,train
+1ee4c8baf809f8a49a94834e03bb7829,data\dataset_potatoes\test1\Good\232.bmp,Good,0,test1|test3|train,3,lavée,755,test
+1eee6f2b7f86b6f969ddefdf2e2139fc,data\dataset_potatoes\train\Damaged\298 (2).bmp,Damaged,1,train|val,2,inconnu,437,test
+1f30e1578bce637607dea2ef9759511e,data\dataset_potatoes\train\Good\364.bmp,Good,0,train,1,inconnu,142,train
+1f49af5f0c25580a9031db1125a74d15,data\dataset_potatoes\train\Damaged\36 (2).bmp,Damaged,1,train,2,inconnu,573,train
+1f5dafb57e8b0005c0c1fd4a287c4dc4,data\dataset_potatoes\train\Good\236 (2).bmp,Good,0,train|val,2,inconnu,1021,val
+1f65ef49a8aa4250982453688be5548b,data\dataset_potatoes\train\Stone\106.bmp,Stone,3,train,1,inconnu,145,val
+1fc7768b8205ec4d763fea1c7ffa9ef9,data\dataset_potatoes\train\Good\293.bmp,Good,0,train,1,inconnu,146,train
+200992dc23ee867ef91c7940f7ae1630,data\dataset_potatoes\test1\Damaged\279.bmp,Damaged,1,test1|test3|train|val,5,lavée,1279,test
+20138d25c013bfdf84c8de9a30012e12,data\dataset_potatoes\train\Good\63 (2).bmp,Good,0,train|val,2,inconnu,996,train
+202f9c9e4e6fe6660bc3c79343d4324a,data\dataset_potatoes\train\Good\59.bmp,Good,0,train,1,inconnu,149,val
+207b3fb88c36a175db00e020f72b01ef,data\dataset_potatoes\train\Plant\152.bmp,Plant,2,train,2,inconnu,1065,train
+20c19004400ec926f96128fe3762499f,data\dataset_potatoes\train\Plant\372 (2).bmp,Plant,2,train,2,inconnu,1281,test
+20fd66aedd75c11f9d47be46d00109fe,data\dataset_potatoes\test2\Good\397.bmp,Good,0,test2,1,non lavée,152,train
+213175e8d78c845158c6c0704015727e,data\dataset_potatoes\val\Good\231.bmp,Good,0,val,1,inconnu,153,train
+2139ca2b30ef153505eb6800043379a6,data\dataset_potatoes\train\Damaged\159 (2).bmp,Damaged,1,train,2,inconnu,1236,train
+21a60b13191cf4178686d1ef66fc50f5,data\dataset_potatoes\train\Good\390 (2).bmp,Good,0,train,2,inconnu,863,train
+21a95e195799c3936c4eac38a4fe3b02,data\dataset_potatoes\test1\Good\344.bmp,Good,0,test1|test3|train,3,lavée,827,test
+21b24d6bf14175740d577df05cfbdb0a,data\dataset_potatoes\train\Good\359.bmp,Good,0,train,1,inconnu,157,train
+21bacc413a194a5ce007349bddebc062,data\dataset_potatoes\train\Good\321.bmp,Good,0,train,1,inconnu,158,train
+21cb2efad2301c3adf6f3b17caa5ee35,data\dataset_potatoes\test1\Good\143.bmp,Good,0,test1|test3|train,3,lavée,1284,val
+222fee3cdf6637bbc8fbc786e31bf9fd,data\dataset_potatoes\train\Damaged\143 (2).bmp,Damaged,1,train,2,inconnu,1112,val
+22af4e643b6970b1df3553ea44333ff3,data\dataset_potatoes\train\Good\176.bmp,Good,0,train,2,inconnu,161,train
+23049baa700e30823baead476b769515,data\dataset_potatoes\val\Good\97.bmp,Good,0,val,1,inconnu,162,train
+2329d0d59024c81188d078b0a541ef61,data\dataset_potatoes\train\Good\110.bmp,Good,0,train|val,2,inconnu,163,val
+23a72319ff10841a178553856a010ea1,data\dataset_potatoes\train\Damaged\43 (2).bmp,Damaged,1,train,2,inconnu,1249,train
+23ce0a41217e60ef33d5d185ebb378c8,data\dataset_potatoes\train\Good\15.bmp,Good,0,train,2,inconnu,165,test
+23ce6d9fcadd27d94cf9c3e1a54840e8,data\dataset_potatoes\train\Plant\117 (2).bmp,Plant,2,train,2,inconnu,1268,train
+23dd7b8757cb991c7e462b2b6962ee49,data\dataset_potatoes\test1\Good\112.bmp,Good,0,test1|train,2,lavée,467,test
+23de64e57b760848d3f9f0616f709917,data\dataset_potatoes\train\Good\438.bmp,Good,0,train,1,inconnu,168,train
+24302853b61df67b768b72b46b935198,data\dataset_potatoes\test1\Plant\41.bmp,Plant,2,test1|train,2,lavée,1285,val
+245b4046051f24c39b157b1537cf18cf,data\dataset_potatoes\train\Good\32 (2).bmp,Good,0,train,2,inconnu,636,train
+2677fcc85bbedc37f221bd358fdbc430,data\dataset_potatoes\test2\Good\439.bmp,Good,0,test2|test3,2,non lavée,171,train
+267fb859c0efdfbeb4b01131ae873af5,data\dataset_potatoes\train\Good\363 (2).bmp,Good,0,train|val,2,inconnu,696,val
+2681fa7c8873b76d955922f9946ea648,data\dataset_potatoes\test2\Good\123.bmp,Good,0,test2|train,2,non lavée,173,train
+26d4efa21c158cb3f26dc49cab810d19,data\dataset_potatoes\train\Good\326.bmp,Good,0,train,1,inconnu,174,test
+26de2cfe22ded8699740ddd948b47678,data\dataset_potatoes\train\Good\118.bmp,Good,0,train,2,inconnu,175,train
+26e7c176456654b1b6ab298e30f82190,data\dataset_potatoes\train\Damaged\185 (2).bmp,Damaged,1,train,4,inconnu,1028,val
+26f30975fe10421e5e07d0ed6641ce3a,data\dataset_potatoes\test2\Good\53.bmp,Good,0,test2|test3,2,non lavée,177,train
+273843c55f240fd29f2f26543404c119,data\dataset_potatoes\test2\Good\383.bmp,Good,0,test2,1,non lavée,178,val
+2742e7d74677c0e7c594df18e6bc9309,data\dataset_potatoes\test1\Plant\133.bmp,Plant,2,test1|test3|train,3,lavée,1269,val
+27650322045920ee4ef6c9b20aae5acf,data\dataset_potatoes\train\Good\54 (2).bmp,Good,0,train|val,2,inconnu,1091,train
+276d7cda6ee5a2f8f8d96268645c98bc,data\dataset_potatoes\test2\Good\47.bmp,Good,0,test2|test3,2,non lavée,181,train
+27726e1546b6be296ab225445d11de33,data\dataset_potatoes\test2\Damaged\370.bmp,Damaged,1,test2|test3|train|val,8,non lavée,182,train
+27952f022f151df1f0c16010d621d994,data\dataset_potatoes\val\Good\485.bmp,Good,0,val,1,inconnu,183,train
+27b26ee111b8e64927d669a4bdbe6ed0,data\dataset_potatoes\val\Good\351.bmp,Good,0,val,1,inconnu,184,train
+27bd4a009adc669be360406e58a366fb,data\dataset_potatoes\train\Good\462.bmp,Good,0,train,1,inconnu,185,val
+288bcd4e98214dee8baac63848491a10,data\dataset_potatoes\test1\Stone\34.bmp,Stone,3,test1|test3|train|val,17,lavée,965,train
+28eb7e5f26c25f54c2b9c2b93846d306,data\dataset_potatoes\train\Good\108 (2).bmp,Good,0,train,2,inconnu,592,train
+2918572223fb6d624cc56fb64c4838fe,data\dataset_potatoes\test2\Damaged\398.bmp,Damaged,1,test2|test3|train,8,non lavée,188,val
+292c99b006cb605d64eaa51a1e711d6b,data\dataset_potatoes\train\Plant\25 (2).bmp,Plant,2,train,2,inconnu,1281,test
+295112136f5573dad47c409ca63eeab2,data\dataset_potatoes\test2\Good\131.bmp,Good,0,test2|test3|train,3,non lavée,190,train
+2951f078b395f1134d6968f7167918ac,data\dataset_potatoes\train\Good\359 (2).bmp,Good,0,train,2,inconnu,792,test
+2a0e25dbabbed172426b26225efdaf12,data\dataset_potatoes\train\Good\256.bmp,Good,0,train,2,inconnu,1068,train
+2a708c5ba9e0c279c3e097208bc6ee1c,data\dataset_potatoes\test1\Damaged\252.bmp,Damaged,1,test1,2,lavée,1028,val
+2a799df29f9db37d7284169de2c9c4c6,data\dataset_potatoes\test2\Good\235.bmp,Good,0,test2,1,non lavée,194,train
+2a84943fbdabf9c681abbe66b05312c0,data\dataset_potatoes\test2\Stone\144.bmp,Stone,3,test2|test3|train|val,25,non lavée,195,train
+2b0fb7250d51dddf483baef955015504,data\dataset_potatoes\train\Good\503 (2).bmp,Good,0,train|val,2,inconnu,636,train
+2b238b5fb7c8ba0464a1a8fbf870f4b0,data\dataset_potatoes\test1\Stone\349.bmp,Stone,3,test1|test3|train|val,17,lavée,925,test
+2b3cce93dc51a7b0b98c2d2e04001b09,data\dataset_potatoes\train\Good\461.bmp,Good,0,train,1,inconnu,198,val
+2b524943b7e8c737b8f16a9a3376ece4,data\dataset_potatoes\train\Good\155.bmp,Good,0,train,2,inconnu,592,train
+2bd1aec67a0b08cc148409f002b0295a,data\dataset_potatoes\train\Damaged\170 (2).bmp,Damaged,1,train,2,inconnu,1263,train
+2c09470f7aa2ff4d3aa0328a48880a0e,data\dataset_potatoes\train\Good\310.bmp,Good,0,train,1,inconnu,201,train
+2c1908f581b744dfe0c6b55cd8b3fb5b,data\dataset_potatoes\test1\Stone\134.bmp,Stone,3,test1|test3|train|val,19,lavée,1128,train
+2c34f907b0ad46e61c2495f7dab3c4c6,data\dataset_potatoes\train\Good\395.bmp,Good,0,train,1,inconnu,203,train
+2c360349b43344f0679a883cceb29989,data\dataset_potatoes\train\Good\394 (2).bmp,Good,0,train,2,inconnu,1284,val
+2c94f0c6e6f4fd1474661ad7d9d1b005,data\dataset_potatoes\train\Plant\238 (2).bmp,Plant,2,train|val,2,inconnu,985,train
+2cdea65aed1ddeb9db90cc94a3e55da6,data\dataset_potatoes\train\Damaged\257 (2).bmp,Damaged,1,train,4,inconnu,1170,train
+2cf8f3b32051f900dc92b8bf14acc5cc,data\dataset_potatoes\train\Stone\113 (2).bmp,Stone,3,train,1,inconnu,441,train
+2cfa776fed5739a06eee32cff43bbb14,data\dataset_potatoes\test1\Plant\68.bmp,Plant,2,test1|train,2,lavée,1147,train
+2d1bf66f7deca2e5e7694c7bd05e4f7b,data\dataset_potatoes\test1\Good\400.bmp,Good,0,test1|test3|train,3,lavée,314,val
+2d3c803ccfc451f7a66795f7751eda4a,data\dataset_potatoes\train\Damaged\317 (2).bmp,Damaged,1,train|val,2,inconnu,310,train
+2d46da815b81fc61a23650bb10c0c946,data\dataset_potatoes\train\Damaged\197 (2).bmp,Damaged,1,train,2,inconnu,1170,train
+2d553055f7a7db48aa1f1eae861bbb34,data\dataset_potatoes\val\Good\177.bmp,Good,0,val,2,inconnu,935,train
+2d8cc41cc6871496ff3d1270d27da13d,data\dataset_potatoes\train\Plant\368 (2).bmp,Plant,2,train,2,inconnu,1247,test
+2d8ea4df2e311dc22d0c03490aef83e9,data\dataset_potatoes\test2\Good\537.bmp,Good,0,test2|val,2,non lavée,214,train
+2de65406a5d83e50b8db3f188e84a7ee,data\dataset_potatoes\train\Good\131.bmp,Good,0,train,2,inconnu,1069,train
+2dec9cda295fc34f5e4e91d9ff61fb01,data\dataset_potatoes\test2\Good\137.bmp,Good,0,test2|test3|val,3,non lavée,216,train
+2df915fb76e95c6fb8abbd8c55a9cb1a,data\dataset_potatoes\train\Damaged\141 (2).bmp,Damaged,1,train,4,inconnu,1112,val
+2ea19ab880d79fe4c1f9213a531a86ff,data\dataset_potatoes\train\Plant\142 (2).bmp,Plant,2,train,2,inconnu,1231,train
+2ebcb1fd8bcf4d5a12affeab4b4786b7,data\dataset_potatoes\train\Damaged\208 (2).bmp,Damaged,1,train,4,inconnu,1170,train
+2f2969d953adade93bab457bf0f383f5,data\dataset_potatoes\train\Good\328.bmp,Good,0,train,1,inconnu,220,train
+2f5b2357c05919126d7b6a52183aa248,data\dataset_potatoes\train\Good\213.bmp,Good,0,train,1,inconnu,221,train
+2f5eb6e170dae7046a765cc9c89bba09,data\dataset_potatoes\train\Good\342.bmp,Good,0,train,1,inconnu,222,train
+2f73b7d9f9aec47c742b6b4a78e5ffb9,data\dataset_potatoes\train\Damaged\134.bmp,Damaged,1,train|val,7,inconnu,223,train
+2f97e06880a2c16e09d1f954d5408682,data\dataset_potatoes\train\Good\239.bmp,Good,0,train,1,inconnu,224,train
+2fb24848579861c82300911308ebc83b,data\dataset_potatoes\train\Damaged\22 (2).bmp,Damaged,1,train,4,inconnu,1248,test
+2fca4c79414ec0cadef55c5b10823368,data\dataset_potatoes\train\Damaged\465.bmp,Damaged,1,train,2,inconnu,953,train
+2fdab745e6081f514bc9317b4f0cb83c,data\dataset_potatoes\train\Good\82.bmp,Good,0,train,1,inconnu,227,train
+3033e921422744750c85585d42edcbc3,data\dataset_potatoes\test2\Plant\20.bmp,Plant,2,test2|test3|train|val,23,non lavée,228,test
+305158aab0fc103721e63a3318928339,data\dataset_potatoes\train\Good\73.bmp,Good,0,train,1,inconnu,229,test
+3059a32d6b4d32f68a24624918096636,data\dataset_potatoes\test1\Plant\49.bmp,Plant,2,test1|train,2,lavée,1255,val
+305d720b9c4bd66c717b365e7fc39181,data\dataset_potatoes\train\Damaged\197.bmp,Damaged,1,train|val,7,inconnu,231,test
+30b2cd989aebb2b2d574d94e2139a7ed,data\dataset_potatoes\train\Good\136 (2).bmp,Good,0,train,2,inconnu,1218,train
+30c686974fc2b88a0c6c7ebf0fcf1784,data\dataset_potatoes\train\Good\124 (2).bmp,Good,0,train,2,inconnu,850,train
+3162c149ac304e7946142b2792bcc6c3,data\dataset_potatoes\train\Good\104.bmp,Good,0,train|val,2,inconnu,951,train
+31a8671b860090a1d04f192264d649a4,data\dataset_potatoes\train\Good\124.bmp,Good,0,train,2,inconnu,235,test
+3207432eda1b10faf3ae258663f7da2c,data\dataset_potatoes\train\Damaged\227.bmp,Damaged,1,train,2,inconnu,1249,train
+320fb88e286cb32d882bf948d5a2c0cb,data\dataset_potatoes\test1\Good\434.bmp,Good,0,test1|test3|train,3,lavée,1207,val
+325295fce54cc20d5d6c73f8fdf64b62,data\dataset_potatoes\test1\Good\456.bmp,Good,0,test1|test3|train,3,lavée,1262,train
+32664f4fb43d885aae136fae1b1f7214,data\dataset_potatoes\train\Good\219.bmp,Good,0,train,1,inconnu,239,train
+32c87f69b4aee366d5d9fc5b6c7c7497,data\dataset_potatoes\train\Damaged\278 (2).bmp,Damaged,1,train|val,2,inconnu,737,train
+32ed7a0f748b81420af907249ebc6233,data\dataset_potatoes\test1\Plant\67.bmp,Plant,2,test1|test3|train,3,lavée,1196,train
+3331efd4aa089eea28bb2763fa18501b,data\dataset_potatoes\val\Good\482.bmp,Good,0,val,1,inconnu,242,train
+3348629e31f4b16a9dfe5c20fdf273b8,data\dataset_potatoes\test1\Stone\114.bmp,Stone,3,test1,1,lavée,1013,train
+3365b203a396fc63748a9ad0ade7ee7e,data\dataset_potatoes\test2\Good\173.bmp,Good,0,test2|test3,3,non lavée,244,train
+3383aaac443141f68b9bffd60576cf18,data\dataset_potatoes\test2\Plant\216.bmp,Plant,2,test2|test3|train|val,24,non lavée,245,train
+33890a93cef691de2cc2372f8a1c878b,data\dataset_potatoes\train\Good\455.bmp,Good,0,train,1,inconnu,246,test
+3389dea41b362b71d97dd62512495e05,data\dataset_potatoes\test2\Good\249.bmp,Good,0,test2|test3,2,non lavée,247,train
+33af647d5ca5be85d34e30cb3d9d0c28,data\dataset_potatoes\test1\Plant\21.bmp,Plant,2,test1|train,2,lavée,1247,test
+33c288b617242e7d80623cf9b765351b,data\dataset_potatoes\train\Good\83.bmp,Good,0,train,1,inconnu,249,train
+33d3d50e0166ea6eb658d2866d2da838,data\dataset_potatoes\train\Good\472.bmp,Good,0,train,1,inconnu,250,train
+342dd428f322ffbb16df51bca5e90908,data\dataset_potatoes\train\Good\217.bmp,Good,0,train,1,inconnu,251,train
+345deb0300053c3bf9fd93a552b15569,data\dataset_potatoes\train\Good\110 (2).bmp,Good,0,train,2,inconnu,833,train
+34b26adcffb9229a7fe0f39b3993a46f,data\dataset_potatoes\test2\Plant\179.bmp,Plant,2,test2|test3|train,22,non lavée,253,train
+35185ab814c919a2bfac6416b4545b31,data\dataset_potatoes\train\Good\480 (2).bmp,Good,0,train|val,2,inconnu,1235,val
+35329fce83313fb63d57d43dd0fe3a82,data\dataset_potatoes\train\Good\216.bmp,Good,0,train,1,inconnu,255,test
+35539c6bd034b9d08a4b420b2b4285df,data\dataset_potatoes\train\Good\354.bmp,Good,0,train,2,inconnu,833,train
+355e4f2d577b6cff9b9a6ad5f57e1f91,data\dataset_potatoes\val\Good\90 (2).bmp,Good,0,val,1,inconnu,257,val
+35736fc323fb6d00e934a1327a54c8cb,data\dataset_potatoes\test1\Good\462.bmp,Good,0,test1|train,2,lavée,895,train
+35b889322654e0cd333aca63b2530e52,data\dataset_potatoes\train\Good\380.bmp,Good,0,train,1,inconnu,259,train
+35c29b785f6eee450cd20fa576b07edf,data\dataset_potatoes\train\Plant\407.bmp,Plant,2,train,2,inconnu,1065,train
+35d9a5e7fa8e83d07cab46df3c1c529e,data\dataset_potatoes\train\Good\419.bmp,Good,0,train,1,inconnu,261,train
+35dd83f802ded094885ba0eecd162672,data\dataset_potatoes\train\Good\225 (2).bmp,Good,0,train|val,2,inconnu,592,train
+367f65c234f28dbd5191445a50643b9c,data\dataset_potatoes\train\Good\474.bmp,Good,0,train,1,inconnu,263,train
+36cd00aa8db47cdb86e6332a2217d0ce,data\dataset_potatoes\train\Good\413.bmp,Good,0,train,1,inconnu,264,train
+371801509bc52535f80ac101a606cce9,data\dataset_potatoes\train\Good\184.bmp,Good,0,train,1,inconnu,265,train
+37522334b332fc092aa2f4d45d711473,data\dataset_potatoes\train\Good\167.bmp,Good,0,train,2,inconnu,266,train
+375363e2288c98212be7f4b9c86af1c5,data\dataset_potatoes\train\Good\103.bmp,Good,0,train,2,inconnu,1199,train
+378d72a029d15437fbc60b81a70a32f9,data\dataset_potatoes\test1\Plant\33.bmp,Plant,2,test1|train,2,lavée,1160,train
+37c550d35aedf14285868fee1f8463e8,data\dataset_potatoes\train\Good\434.bmp,Good,0,train,1,inconnu,269,train
+37dd1d3500acb93bd9dccf252e262fbe,data\dataset_potatoes\test1\Damaged\323.bmp,Damaged,1,test1|train,2,lavée,1156,train
+37f9f9d7bbe40f885b41220f3fbb56f7,data\dataset_potatoes\test2\Good\39.bmp,Good,0,test2,1,non lavée,271,train
+386a39dc25d9d62abbbf53a940999f30,data\dataset_potatoes\val\Good\329.bmp,Good,0,val,1,inconnu,272,train
+387e88679a23b17b0630a70806ae4069,data\dataset_potatoes\train\Good\264.bmp,Good,0,train,2,inconnu,1223,test
+38b125db04042cab357630ef5eb3af3f,data\dataset_potatoes\test1\Plant\113.bmp,Plant,2,test1|test3|train,3,lavée,1087,val
+38ee6799f6e220bb2f563b764d1ae535,data\dataset_potatoes\train\Good\471.bmp,Good,0,train,1,inconnu,275,train
+38fbe1e39f2b799892aa1de38f77fa3c,data\dataset_potatoes\train\Damaged\237.bmp,Damaged,1,train|val,2,inconnu,953,train
+3928a4dcd2b2581b6d31db9d3efe4ce5,data\dataset_potatoes\val\Good\452.bmp,Good,0,val,1,inconnu,277,train
+3942d144a49fb54eebe25bff7ec0c49d,data\dataset_potatoes\train\Stone\105 (2).bmp,Stone,3,train,1,inconnu,278,train
+3995338a5f15ed3f9ce5428f214a4e99,data\dataset_potatoes\train\Damaged\198.bmp,Damaged,1,train,2,inconnu,1112,val
+39af9a0f28b9b0a2df9ca34f491a8269,data\dataset_potatoes\test2\Damaged\151.bmp,Damaged,1,test2|test3|train|val,9,non lavée,280,test
+39df7236a69131a52f5e0b07c073c3c1,data\dataset_potatoes\train\Plant\416.bmp,Plant,2,train,2,inconnu,1268,train
+39ec763da3a91a3869b7907f3a51cc7b,data\dataset_potatoes\train\Good\457.bmp,Good,0,train,1,inconnu,282,train
+3a0577b7a7ceb6ff1279af7f50329136,data\dataset_potatoes\train\Plant\15 (2).bmp,Plant,2,train,2,inconnu,1139,train
+3a2893ab4dfa2c262cc66abab0a6bcba,data\dataset_potatoes\train\Good\67.bmp,Good,0,train|val,2,inconnu,1218,train
+3a2ed97d4910214a4e435904124a6a9f,data\dataset_potatoes\train\Good\2.bmp,Good,0,train,2,inconnu,314,val
+3a5795bcbbac53627094c646b96e6274,data\dataset_potatoes\train\Good\7.bmp,Good,0,train,1,inconnu,286,train
+3a65f8c1cca6448d1b18f6d37ef69fe2,data\dataset_potatoes\test1\Damaged\479.bmp,Damaged,1,test1|test3,4,lavée,437,test
+3ad58313095033af687147bacb86637e,data\dataset_potatoes\train\Damaged\133.bmp,Damaged,1,train,2,inconnu,1221,val
+3add6fa2a13fc43a2aabc9ba98b23bb9,data\dataset_potatoes\train\Good\185.bmp,Good,0,train,1,inconnu,289,train
+3ae4d3f24e48601f805f858e81981e5b,data\dataset_potatoes\train\Good\146.bmp,Good,0,train,2,inconnu,290,train
+3b1fb0f4a9ad53c24116a83e36e7fa3a,data\dataset_potatoes\test1\Damaged\253.bmp,Damaged,1,test1|test3|train|val,7,lavée,1099,train
+3b47a72445059fcd943633ac3d816639,data\dataset_potatoes\test2\Damaged\146.bmp,Damaged,1,test2|train,8,non lavée,292,train
+3b6f50078b7818602459cc979b33a54a,data\dataset_potatoes\train\Plant\395 (2).bmp,Plant,2,train|val,2,inconnu,1160,train
+3bc54eed0d8a10fe675ea33af638faa8,data\dataset_potatoes\train\Good\114 (2).bmp,Good,0,train,2,inconnu,792,test
+3bcc9d1cd47a686b385a239c198c06eb,data\dataset_potatoes\train\Good\174 (2).bmp,Good,0,train,2,inconnu,1119,train
+3bd1d1939068a06bd16cfd4f272d3ae2,data\dataset_potatoes\train\Good\69.bmp,Good,0,train,1,inconnu,296,train
+3becdfecdc2f49fed4b3d3cd280e9ef2,data\dataset_potatoes\test1\Stone\224.bmp,Stone,3,test1|test3|train|val,18,lavée,965,train
+3bfc98bcd683ca4373ffe01020912962,data\dataset_potatoes\test2\Damaged\501.bmp,Damaged,1,test2|test3|train|val,9,non lavée,298,train
+3c2e8e39e762a8675f804ee19ce72436,data\dataset_potatoes\test2\Good\229.bmp,Good,0,test2|test3,2,non lavée,299,train
+3c454e9f283b0626f5e740831fc12531,data\dataset_potatoes\train\Damaged\164 (2).bmp,Damaged,1,train|val,2,inconnu,737,train
+3c5cbbc41de9a284cb7bd404755640cf,data\dataset_potatoes\test1\Damaged\35.bmp,Damaged,1,test1|test3|train,5,lavée,815,train
+3c7e9b2981d19f7c3e69809f73d3657c,data\dataset_potatoes\train\Damaged\42 (2).bmp,Damaged,1,train,2,inconnu,892,val
+3cdb97a999f72cb43d7469b6bba5e3b0,data\dataset_potatoes\train\Good\132 (2).bmp,Good,0,train,2,inconnu,996,train
+3cfcb679797eebe8d16b40d2beabbaa9,data\dataset_potatoes\test1\Plant\23.bmp,Plant,2,test1|train,2,lavée,1087,val
+3d5a46551114a7e544af4dea4a0b7bc7,data\dataset_potatoes\train\Damaged\282.bmp,Damaged,1,train|val,7,inconnu,305,train
+3d79a49e3d4e897d1101e1a9b7ea3a23,data\dataset_potatoes\train\Good\64.bmp,Good,0,train,1,inconnu,306,train
+3e32e1c4db531dc729e37a17e50f5318,data\dataset_potatoes\train\Plant\413 (2).bmp,Plant,2,train,2,inconnu,1034,train
+3e3cee79a42d1d1a29573c8c9f6af9dd,data\dataset_potatoes\train\Damaged\436 (2).bmp,Damaged,1,train|val,4,inconnu,1170,train
+3e3e124524a7071aca3665f39738fd2a,data\dataset_potatoes\train\Good\317.bmp,Good,0,train,1,inconnu,309,train
+3e44f3074554b0572b546f25c1a9c6d9,data\dataset_potatoes\train\Damaged\395 (2).bmp,Damaged,1,train|val,2,inconnu,310,train
+3e49c1b7046da07cb66b289b4dacd7ea,data\dataset_potatoes\test1\Plant\37.bmp,Plant,2,test1|test3|train,3,lavée,1231,train
+3e6ef988f9d3d61e990862c160b08995,data\dataset_potatoes\train\Good\555 (2).bmp,Good,0,train|val,2,inconnu,1284,val
+3e7539b7d567a28afb3e20def72640fd,data\dataset_potatoes\train\Damaged\267 (2).bmp,Damaged,1,train|val,4,inconnu,1099,train
+3e9fb07f615b6856175295a7b71559a8,data\dataset_potatoes\test1\Good\84.bmp,Good,0,test1|train,2,lavée,314,val
+3eb97b80e57d6dd6c53c7cd94dac5cc9,data\dataset_potatoes\train\Good\441.bmp,Good,0,train,1,inconnu,315,train
+3ee683b238a9e792fcdfe5016fbf673e,data\dataset_potatoes\train\Good\235.bmp,Good,0,train,2,inconnu,696,val
+3f17fae44f749a7d19e68d01e42a1739,data\dataset_potatoes\train\Plant\374.bmp,Plant,2,train,2,inconnu,1268,train
+3f9e63b1701996b910b75bc772075d3f,data\dataset_potatoes\train\Good\337.bmp,Good,0,train,1,inconnu,318,train
+3fa15750efaab698987aa140dc24e0b1,data\dataset_potatoes\test2\Good\81.bmp,Good,0,test2,1,non lavée,319,test
+3fe19c93d7e5a32eeeb21e87e7298b0b,data\dataset_potatoes\train\Good\215.bmp,Good,0,train,2,inconnu,636,train
+40357c2f2d6cc3278c7622d1fa5b3396,data\dataset_potatoes\val\Good\255.bmp,Good,0,val,2,inconnu,895,train
+40646c8c63e28f054df47c4b4e93ff9a,data\dataset_potatoes\train\Good\457 (2).bmp,Good,0,train|val,2,inconnu,1077,train
+40bfd6be46ded89f8f9d120c02648a5f,data\dataset_potatoes\train\Good\451.bmp,Good,0,train,1,inconnu,323,test
+40f25fced87d65b73ac16067f0ad3c78,data\dataset_potatoes\test2\Damaged\104.bmp,Damaged,1,test2|test3|train|val,10,non lavée,324,train
+411574ec0720225e284b1203acff8d02,data\dataset_potatoes\train\Good\228 (2).bmp,Good,0,train,2,inconnu,1230,val
+4122565dad911b581b48d790f8b95dac,data\dataset_potatoes\train\Good\145.bmp,Good,0,train,2,inconnu,986,train
+41506743f4948c268782021ea649259c,data\dataset_potatoes\val\Good\371.bmp,Good,0,val,1,inconnu,327,test
+4198be98a86708c39d4bac4606e33d92,data\dataset_potatoes\test2\Good\375.bmp,Good,0,test2,1,non lavée,328,train
+419c8e0a036781979f5152e9f46ca422,data\dataset_potatoes\test1\Plant\158.bmp,Plant,2,test1|test3|train|val,9,lavée,666,train
+41b1063139d636deb7308c03de3c471b,data\dataset_potatoes\train\Good\241 (2).bmp,Good,0,train,2,inconnu,850,train
+41daa227ca762c47e4f3eeeaf64dd89c,data\dataset_potatoes\test1\Good\274.bmp,Good,0,test1|test3|train,3,lavée,1004,val
+41ecd134ee262033ea99ef94f63c08c0,data\dataset_potatoes\val\Good\2.bmp,Good,0,val,1,inconnu,582,test
+421891552a3344c32efdcf1375cf0849,data\dataset_potatoes\train\Good\527.bmp,Good,0,train|val,2,inconnu,333,train
+4221016408a2f98b4fd7cd7ff61d24ab,data\dataset_potatoes\test2\Plant\286.bmp,Plant,2,test2|test3|train|val,23,non lavée,334,train
+42340d62abd10a5b21d3426840ec12bf,data\dataset_potatoes\test2\Good\347.bmp,Good,0,test2,1,non lavée,335,train
+429a48d6d57db6363658422476b2a9be,data\dataset_potatoes\train\Good\153.bmp,Good,0,train,2,inconnu,336,train
+42a0b50513cb9ad16d42b52bcc10ada7,data\dataset_potatoes\train\Good\388.bmp,Good,0,train,1,inconnu,337,train
+4326c11e65baaa38f4080f1227767bc7,data\dataset_potatoes\test1\Stone\274.bmp,Stone,3,test1|train|val,16,lavée,1116,train
+432eed62c23410dcfa28b19e56701800,data\dataset_potatoes\train\Good\23.bmp,Good,0,train,1,inconnu,339,test
+433ef347c13fa8440c597c96cec6a2ed,data\dataset_potatoes\train\Good\18.bmp,Good,0,train,2,inconnu,807,train
+435f58cf0f8e8bb1e7e388988ff3ed03,data\dataset_potatoes\train\Good\282.bmp,Good,0,train,1,inconnu,341,train
+43892f9b29b373493f4f420f47b6a718,data\dataset_potatoes\test1\Plant\59.bmp,Plant,2,test1|test3|train,3,lavée,985,train
+43dc5053f3d6ebe845d9ca78147758ad,data\dataset_potatoes\train\Good\316.bmp,Good,0,train,1,inconnu,343,train
+442f8175b9ba440923d76e86ae243a87,data\dataset_potatoes\train\Good\196.bmp,Good,0,train,1,inconnu,344,test
+445753f65b6cd16fe055e6d7929bec14,data\dataset_potatoes\train\Good\169.bmp,Good,0,train,2,inconnu,345,train
+446807bf53a0781c778b72e1337ba0b9,data\dataset_potatoes\train\Damaged\255 (2).bmp,Damaged,1,train,6,inconnu,1224,val
+449a12c4274ad39dd440de02dd25cfae,data\dataset_potatoes\train\Good\230.bmp,Good,0,train,1,inconnu,347,train
+44a6825b5736ea3ab8ea2a6588ce2a7a,data\dataset_potatoes\train\Good\297.bmp,Good,0,train,1,inconnu,348,train
+44b1d8799fa2205772c4bcaf5c938654,data\dataset_potatoes\test1\Damaged\223.bmp,Damaged,1,test1|train,2,lavée,1099,train
+4548b73d587e8707e2f610aee1917914,data\dataset_potatoes\test2\Good\361.bmp,Good,0,test2|test3,2,non lavée,350,train
+458c572bdd86f4b3b9e5d34a806606a6,data\dataset_potatoes\test2\Good\313.bmp,Good,0,test2,1,non lavée,351,train
+458d064835f1f71955518c9ec156dbba,data\dataset_potatoes\test1\Good\350.bmp,Good,0,test1|val,2,lavée,837,val
+45c2fee42ac7a3bc4978819bc01072ca,data\dataset_potatoes\test2\Good\257.bmp,Good,0,test2,1,non lavée,353,train
+460032d5b07eab0ae2652eff416707e2,data\dataset_potatoes\train\Damaged\476 (2).bmp,Damaged,1,train,2,inconnu,1103,train
+4642e80303cf6cbd4828fa0dbc9aa1da,data\dataset_potatoes\test1\Good\199.bmp,Good,0,test1|test3|train,3,lavée,807,train
+465129d273fde9ff95150b9fd3582d3e,data\dataset_potatoes\train\Good\119.bmp,Good,0,train,2,inconnu,356,train
+465530df0c058bb4adf04fd19d004ef2,data\dataset_potatoes\train\Damaged\467 (2).bmp,Damaged,1,train,2,inconnu,1095,train
+465b6be8fffc330c383bb100a6b8c446,data\dataset_potatoes\train\Plant\378 (2).bmp,Plant,2,train|val,2,inconnu,1114,test
+46637969b8b4779cf0b455014e550a89,data\dataset_potatoes\train\Good\153 (2).bmp,Good,0,train,2,inconnu,1241,train
+4665b10c76597b9d0113ee21d58fae97,data\dataset_potatoes\val\Good\250.bmp,Good,0,val,2,inconnu,1077,train
+46e491e59f7dfbc3f7db7442561136ab,data\dataset_potatoes\train\Good\78.bmp,Good,0,train,1,inconnu,361,train
+46ebb9c6f35bc87a162ae860d84149d2,data\dataset_potatoes\train\Good\160 (2).bmp,Good,0,train,2,inconnu,467,test
+473ef0120cdc3d3c2e10ca7d6e36e50b,data\dataset_potatoes\train\Good\177.bmp,Good,0,train,2,inconnu,363,train
+476316d3572b8e171f912bab61859942,data\dataset_potatoes\test1\Good\420.bmp,Good,0,test1|train,2,lavée,1000,train
+477efa422f42ec6218b382f3fb9d0f4b,data\dataset_potatoes\test1\Good\154.bmp,Good,0,test1|test3,3,lavée,837,val
+47c2ce789c5e65f6d5af6fa5757b9120,data\dataset_potatoes\train\Good\276.bmp,Good,0,train,1,inconnu,366,train
+47fd1f833ba62e5062102bc93f9bfa43,data\dataset_potatoes\test2\Damaged\230.bmp,Damaged,1,test2|test3|train|val,9,non lavée,367,train
+4818e472a175afd052b660555cf5098f,data\dataset_potatoes\test2\Plant\137.bmp,Plant,2,test2|test3|train|val,20,non lavée,368,val
+48325ae96869a1ed01c18199566c1127,data\dataset_potatoes\test2\Good\291.bmp,Good,0,test2|test3,2,non lavée,369,val
+4879f3301f1b2000c55d6b1865c09d06,data\dataset_potatoes\train\Damaged\329.bmp,Damaged,1,train|val,7,inconnu,370,test
+487c32caa703c517351661f110c07494,data\dataset_potatoes\test1\Damaged\219.bmp,Damaged,1,test1|train,2,lavée,573,train
+49194c8f8e8ea3bd4e35d320c4e59cdc,data\dataset_potatoes\test2\Plant\109.bmp,Plant,2,test2|test3|train|val,23,non lavée,372,test
+497c32dd323a28e59c99560d9021895f,data\dataset_potatoes\test2\Good\151.bmp,Good,0,test2|test3|val,3,non lavée,373,train
+498b818ec725323c179d3fc3ceb38954,data\dataset_potatoes\test1\Damaged\409.bmp,Damaged,1,test1|test3|train,3,lavée,1279,test
+4a141b736438f321bd5509355a132968,data\dataset_potatoes\train\Plant\379 (2).bmp,Plant,2,train,2,inconnu,1291,train
+4a510ea9200ba72bdef55c24d21da592,data\dataset_potatoes\train\Good\375.bmp,Good,0,train,2,inconnu,935,train
+4a807e77daf00db77bc19573c649bb01,data\dataset_potatoes\train\Good\31.bmp,Good,0,train,1,inconnu,377,val
+4a9e499b0ff3d896c2d71f123eb8f7d3,data\dataset_potatoes\train\Good\469.bmp,Good,0,train|val,2,inconnu,1252,train
+4af13cd4cf935cc855a69472457f55e4,data\dataset_potatoes\train\Good\233.bmp,Good,0,train,1,inconnu,379,val
+4b15f2cc99cc6becb249798ff7efb4c1,data\dataset_potatoes\val\Good\191.bmp,Good,0,val,1,inconnu,380,train
+4b20862d2bab07339da85559f942e175,data\dataset_potatoes\test1\Damaged\213.bmp,Damaged,1,test1|train,2,lavée,1248,test
+4b6492edacbb91c134d3eee62d4bc2ee,data\dataset_potatoes\test1\Stone\124.bmp,Stone,3,test1|test3|train|val,17,lavée,672,test
+4b660ba27018166592b5ea807a9ff510,data\dataset_potatoes\test2\Damaged\20.bmp,Damaged,1,test2|train|val,7,non lavée,383,val
+4bd7c506db3eca22049128583bc62270,data\dataset_potatoes\train\Good\348.bmp,Good,0,train,1,inconnu,384,test
+4bd9a45e2dd23b91d32ec6d1de73662a,data\dataset_potatoes\train\Damaged\254 (2).bmp,Damaged,1,train,6,inconnu,1279,test
+4be8342b9c6fbf300b419085413f6220,data\dataset_potatoes\val\Good\296.bmp,Good,0,val,1,inconnu,386,train
+4c04f01254c1bc3cf14fde6ec03c1a8e,data\dataset_potatoes\train\Damaged\28.bmp,Damaged,1,train,4,inconnu,1132,train
+4c59803ac62e62360822e9d5b5b4f91c,data\dataset_potatoes\train\Good\399.bmp,Good,0,train,1,inconnu,388,test
+4c6f9911eecf0c33e9c60106034cfd5c,data\dataset_potatoes\train\Good\347.bmp,Good,0,train,2,inconnu,951,train
+4c9724a7decae83ab0f6b03b79352446,data\dataset_potatoes\test2\Good\411.bmp,Good,0,test2|test3,2,non lavée,390,train
+4cb36783ef72429ace5ba0c822efc230,data\dataset_potatoes\train\Good\254.bmp,Good,0,train,1,inconnu,391,train
+4d5264cf6abd9aace7877a870fa63a4a,data\dataset_potatoes\train\Good\180 (2).bmp,Good,0,train,2,inconnu,1084,train
+4d8b3e41f7d6587d8c36c09b54e5f757,data\dataset_potatoes\train\Damaged\27 (2).bmp,Damaged,1,train|val,4,inconnu,1112,val
+4d9cde580aa86097ed316440a14ba4bf,data\dataset_potatoes\test1\Plant\3.bmp,Plant,2,test1|train,2,lavée,1288,train
+4d9d5722f2a5c6c0a7fa8a5ed57c0491,data\dataset_potatoes\train\Good\365.bmp,Good,0,train,1,inconnu,613,train
+4ddce67cfb75d6774f9bb2d6cef8171a,data\dataset_potatoes\train\Plant\396 (2).bmp,Plant,2,train,2,inconnu,1114,test
+4def5cba8d135c67ba0e45fc086a5032,data\dataset_potatoes\test1\Damaged\45.bmp,Damaged,1,test1|test3|train,3,lavée,1191,train
+4df51d8a93a829e64284d5b97f73aa20,data\dataset_potatoes\train\Good\277.bmp,Good,0,train,2,inconnu,872,train
+4e0dcba69e336783d6f292d7deb17504,data\dataset_potatoes\train\Stone\108 (2).bmp,Stone,3,train,1,inconnu,399,train
+4e2f4416b02b3ef019cc234b5638b699,data\dataset_potatoes\test2\Plant\160.bmp,Plant,2,test2|test3|train|val,22,non lavée,400,train
+4e2f83315bae31fd14766ff7e17d9b37,data\dataset_potatoes\val\Stone\101.bmp,Stone,3,val,1,inconnu,401,train
+4e3259788286589a8b18ab1303aba0a4,data\dataset_potatoes\test1\Plant\48.bmp,Plant,2,test1|test3|val,3,lavée,1269,val
+4e57ab1e9d3045bc6d01c97b77e623d4,data\dataset_potatoes\test2\Damaged\277.bmp,Damaged,1,test2|test3|train|val,9,non lavée,403,train
+4e5b17d95d3b9cac9b64efcd8385c483,data\dataset_potatoes\train\Good\106.bmp,Good,0,train,2,inconnu,404,val
+4e66554b66eef3323520af6d773591fa,data\dataset_potatoes\train\Good\140.bmp,Good,0,train,2,inconnu,405,train
+4ecaa90d13a667456a8551fa0636dff4,data\dataset_potatoes\test2\Plant\258.bmp,Plant,2,test2|test3|train|val,23,non lavée,406,train
+4ede8e899233643e64ab18a344c71704,data\dataset_potatoes\train\Plant\120 (2).bmp,Plant,2,train,2,inconnu,1255,val
+4f0728c12035fe970e42f24292afd121,data\dataset_potatoes\train\Good\380 (2).bmp,Good,0,train,2,inconnu,1069,train
+4f2361d7ee68d57d2c6be08a8f100806,data\dataset_potatoes\test1\Damaged\313.bmp,Damaged,1,test1|train,4,lavée,815,train
+4f57833a85f90af7f5d467797f549150,data\dataset_potatoes\train\Stone\116.bmp,Stone,3,train,1,inconnu,410,train
+4fabc5dc9ed7001ebaf8c8b6c72de2a4,data\dataset_potatoes\train\Good\203.bmp,Good,0,train,1,inconnu,411,test
+4fb4339e3386e1244faa2090d5a5f085,data\dataset_potatoes\train\Good\391.bmp,Good,0,train,1,inconnu,412,test
+4fea275d056418963695662b298e61ad,data\dataset_potatoes\test1\Damaged\312.bmp,Damaged,1,test1|test3|train,5,lavée,883,train
+505f29c3187d5402e56a29be37a26b81,data\dataset_potatoes\train\Plant\248 (2).bmp,Plant,2,train|val,2,inconnu,1034,train
+50aff5f4798f90589277e054ae5a2f27,data\dataset_potatoes\train\Plant\427 (2).bmp,Plant,2,train,2,inconnu,1281,test
+50b0478de055833ed1de62b3ca366617,data\dataset_potatoes\train\Good\126.bmp,Good,0,train,2,inconnu,416,train
+50dd621e1624737a4d73a3661bc07125,data\dataset_potatoes\test1\Damaged\25.bmp,Damaged,1,test1|train,4,lavée,1224,val
+50e05251976666267d10b6547ab4fbf8,data\dataset_potatoes\test1\Stone\249.bmp,Stone,3,test1|test3|train|val,18,lavée,1128,train
+511152cf3065b8bdb237c887009729aa,data\dataset_potatoes\val\Good\35.bmp,Good,0,val,1,inconnu,419,val
+513f99b17a0c81c181779aa3aa8e034c,data\dataset_potatoes\test1\Damaged\262.bmp,Damaged,1,test1|test3|train,5,lavée,815,train
+515d83353d4be005e1975b9ae74d3dc3,data\dataset_potatoes\test1\Stone\154.bmp,Stone,3,test1|train|val,16,lavée,965,train
+5176600175ec5c531b950d0ec592db93,data\dataset_potatoes\test2\Stone\232.bmp,Stone,3,test2|test3|train|val,22,non lavée,422,train
+5229c5e00300bf395637298e902ecf02,data\dataset_potatoes\train\Good\9.bmp,Good,0,train,1,inconnu,423,train
+52440f5810bc71c5ed25819231414a5b,data\dataset_potatoes\test2\Good\103.bmp,Good,0,test2|test3|train,3,non lavée,424,train
+526a8e6460a7b659e846a1391025321d,data\dataset_potatoes\train\Good\130.bmp,Good,0,train,2,inconnu,425,train
+52eb827fba5d410cc3e6abb1b6fc1d70,data\dataset_potatoes\test2\Good\61.bmp,Good,0,test2,1,non lavée,426,train
+52fa8a4d30159b295e0fbcbbdce60eca,data\dataset_potatoes\train\Good\404.bmp,Good,0,train,2,inconnu,1186,test
+5380d0a64a5a7283428d7cbd3e2154e6,data\dataset_potatoes\test1\Damaged\75.bmp,Damaged,1,test1|train|val,4,lavée,1156,train
+53f81c08583efb7a711197c784fa84ff,data\dataset_potatoes\test2\Plant\6.bmp,Plant,2,test2|test3|train|val,21,non lavée,429,train
+54516074f3983703420e40a37829eb32,data\dataset_potatoes\val\Good\286.bmp,Good,0,val,1,inconnu,430,train
+5478e764e698acdf67f1464e2e684463,data\dataset_potatoes\train\Plant\105 (2).bmp,Plant,2,train,2,inconnu,1196,train
+5493a6de5f297384847461f386dc21bf,data\dataset_potatoes\test1\Plant\19.bmp,Plant,2,test1|train,2,lavée,1255,val
+54bafb0a048a4c7e61e7bdd065418cf0,data\dataset_potatoes\train\Damaged\34.bmp,Damaged,1,train|val,4,inconnu,883,train
+5508cbe170737a440f1f42deb2d50f89,data\dataset_potatoes\train\Plant\130 (2).bmp,Plant,2,train,2,inconnu,1268,train
+551e31d78010f83f1218c9db6a200365,data\dataset_potatoes\val\Good\253.bmp,Good,0,val,1,inconnu,435,train
+553772a5ae8e0e528dc0582b872471a3,data\dataset_potatoes\train\Damaged\375.bmp,Damaged,1,train|val,2,inconnu,1156,train
+555f457502f3cd99ae7eeb96c7ebade5,data\dataset_potatoes\train\Damaged\428 (2).bmp,Damaged,1,train|val,2,inconnu,437,test
+558ef0de16432b0bf871a3c3d87fe6aa,data\dataset_potatoes\train\Good\304.bmp,Good,0,train,1,inconnu,438,train
+55fbd94b0d8ba0ac0da2ecebdd6115b3,data\dataset_potatoes\val\Plant\145.bmp,Plant,2,val,2,inconnu,1160,train
+563c3cf7ececc5bd356a0d3c2602fbec,data\dataset_potatoes\train\Good\63.bmp,Good,0,train,1,inconnu,440,train
+56551d68ab4f70e08d787427c887d3cd,data\dataset_potatoes\val\Stone\117.bmp,Stone,3,val,1,inconnu,441,train
+5681cf2165d33026fac7d9fe27b59147,data\dataset_potatoes\train\Good\361.bmp,Good,0,train,2,inconnu,1238,train
+56b16c26bfbd669a1a1de116460f3420,data\dataset_potatoes\train\Plant\430 (2).bmp,Plant,2,train,2,inconnu,985,train
+570b697cde2889b0db8919c79a6cc497,data\dataset_potatoes\val\Good\6.bmp,Good,0,val,1,inconnu,444,train
+5736464a55cba47ca9ca176dd0ed3172,data\dataset_potatoes\train\Good\281 (2).bmp,Good,0,train,2,inconnu,1104,test
+57858fc2a45a7d2061c916668187d0e7,data\dataset_potatoes\train\Good\76 (2).bmp,Good,0,train|val,2,inconnu,1286,train
+57cc2ee924a23c1ea3392f7902e312c6,data\dataset_potatoes\test2\Good\165.bmp,Good,0,test2|train,2,non lavée,447,train
+57d39ecde13f91af9c2bfa58f2128cc2,data\dataset_potatoes\val\Good\354.bmp,Good,0,val,1,inconnu,448,test
+57d8c9b863079b92af9000babfb887aa,data\dataset_potatoes\train\Good\395 (2).bmp,Good,0,train,2,inconnu,1137,val
+5807efe528391d37023fe47ee147b737,data\dataset_potatoes\train\Good\70.bmp,Good,0,train,1,inconnu,450,train
+588238a13b164e127467f9bc2d2a55fe,data\dataset_potatoes\train\Damaged\477 (2).bmp,Damaged,1,train,2,inconnu,862,train
+58988aa19cc5c3033f52eab78cca0e78,data\dataset_potatoes\train\Good\447.bmp,Good,0,train,1,inconnu,452,train
+590afa1b216947a308af830c0be628cd,data\dataset_potatoes\train\Good\206 (2).bmp,Good,0,train|val,2,inconnu,872,train
+592e19fd4ccc1bec63b54aa4215308df,data\dataset_potatoes\train\Plant\147 (2).bmp,Plant,2,train,2,inconnu,1196,train
+59579d3a9c60ced386b5b2af6f88b09a,data\dataset_potatoes\test1\Plant\39.bmp,Plant,2,test1|val,2,lavée,1204,train
+5994a1c407d0aef81ab987f75931efa9,data\dataset_potatoes\test1\Good\246.bmp,Good,0,test1|test3,3,lavée,1144,train
+5a48a607c07f39cd85aedf30e6ffe0d7,data\dataset_potatoes\test2\Stone\60.bmp,Stone,3,test2|test3|train|val,22,non lavée,457,train
+5a5eb5f4b56017cb661b274f7a3e92c5,data\dataset_potatoes\test1\Good\252.bmp,Good,0,test1|train,2,lavée,1109,train
+5acd1e01b337aca66764ac39f2eb6a45,data\dataset_potatoes\train\Damaged\100.bmp,Damaged,1,train|val,4,inconnu,883,train
+5b3812d8606214201504b4fce14be827,data\dataset_potatoes\train\Good\174.bmp,Good,0,train,2,inconnu,460,train
+5b443cecdc1ffa4fbb1d14ac6eda3542,data\dataset_potatoes\test1\Plant\73.bmp,Plant,2,test1|test3|val,3,lavée,1196,train
+5b4ae451aa8999336ec4cc9676bd6e51,data\dataset_potatoes\train\Good\149.bmp,Good,0,train|val,2,inconnu,827,test
+5bc62796a9991f462cebef060ed4bed0,data\dataset_potatoes\train\Good\339 (2).bmp,Good,0,train|val,2,inconnu,1137,val
+5c227ad35df8621df9b75815e16d1e4e,data\dataset_potatoes\train\Good\448.bmp,Good,0,train,1,inconnu,464,train
+5c567464a6bae333c1e86976091c8fee,data\dataset_potatoes\train\Damaged\248 (2).bmp,Damaged,1,train,2,inconnu,1103,train
+5c8590f79abfb7b303097a04f5b7a3c3,data\dataset_potatoes\train\Good\251.bmp,Good,0,train,1,inconnu,466,train
+5ccfd3ccc0a3887ca117a57cad769724,data\dataset_potatoes\test1\Good\45.bmp,Good,0,test1|test3|train,3,lavée,467,test
+5cf92df3508c67fb1671fae9fa3b32b0,data\dataset_potatoes\test2\Good\11.bmp,Good,0,test2|test3,3,non lavée,468,train
+5d02dfef7214a37456529de88ed8af3e,data\dataset_potatoes\train\Plant\116.bmp,Plant,2,train|val,2,inconnu,1139,train
+5d0a2c5fb911e66f17011dd31e0ed509,data\dataset_potatoes\train\Damaged\471 (2).bmp,Damaged,1,train,2,inconnu,958,train
+5d0a83a5b55a23a2c1554dc6c7c411c8,data\dataset_potatoes\test1\Damaged\309.bmp,Damaged,1,test1|val,2,lavée,1132,train
+5d5c4c7652916a895b5a56701ab48c59,data\dataset_potatoes\test1\Plant\188.bmp,Plant,2,test1|train|val,8,lavée,1278,train
+5e3e752a565fe08021761b26a53923ff,data\dataset_potatoes\val\Plant\26.bmp,Plant,2,val,2,inconnu,1139,train
+5e79941700ccdf7eb0282ffe94954805,data\dataset_potatoes\train\Good\384.bmp,Good,0,train|val,2,inconnu,1109,train
+5e8ee4a6594929a8415f27ab653f2c29,data\dataset_potatoes\train\Good\288.bmp,Good,0,train,1,inconnu,475,train
+5ec4ef2700e564aa7ef7b2657a4485e9,data\dataset_potatoes\train\Good\294.bmp,Good,0,train,1,inconnu,476,train
+5ed2372e92a302bb25eb50e4fd28177d,data\dataset_potatoes\test1\Damaged\193.bmp,Damaged,1,test1|test3|train|val,7,lavée,1132,train
+5ed7deb9ccf84335295303a1e6b99ce9,data\dataset_potatoes\test1\Damaged\352.bmp,Damaged,1,test1|train,2,lavée,1221,val
+5eed10cdaf2f2a51a86fd4bff0dbce53,data\dataset_potatoes\train\Good\249.bmp,Good,0,train,2,inconnu,996,train
+5f0570e627f7501165e43809f87b8308,data\dataset_potatoes\val\Good\312.bmp,Good,0,val,1,inconnu,480,test
+5f2c72c3f4e6a07dad14f4ee990012b2,data\dataset_potatoes\train\Good\544.bmp,Good,0,train|val,2,inconnu,481,train
+5f5dd4590a9c800e666da500714abf19,data\dataset_potatoes\train\Good\92.bmp,Good,0,train,1,inconnu,482,train
+5f5e4d9250689ab5edc001770838d3c4,data\dataset_potatoes\val\Good\22.bmp,Good,0,val,1,inconnu,483,test
+5f6fb52095486f57670ec3382b5b9e57,data\dataset_potatoes\test1\Damaged\222.bmp,Damaged,1,test1|test3|val,3,lavée,1123,train
+5f88497b6bcedcb6b1ff0dbeea691b00,data\dataset_potatoes\train\Damaged\128 (2).bmp,Damaged,1,train|val,4,inconnu,1224,val
+5fad719cbac0d13d1213afa7a2ec9ecd,data\dataset_potatoes\test2\Good\113.bmp,Good,0,test2|train,2,non lavée,486,train
+5fb46cb0387c1c3d4a4739fcf660805f,data\dataset_potatoes\train\Good\401.bmp,Good,0,train,1,inconnu,487,train
+5fde91af0cb2dc26e6ae6cf9b01bd979,data\dataset_potatoes\test1\Plant\17.bmp,Plant,2,test1|test3|train,3,lavée,985,train
+5ff0bb52663fadc4ab65ad1a4d8bf1b3,data\dataset_potatoes\test2\Good\99.bmp,Good,0,test2|test3,2,non lavée,489,train
+5ff8b934e5fac7b06f427dc11eac6341,data\dataset_potatoes\train\Plant\370.bmp,Plant,2,train,2,inconnu,1087,val
+6019e43aa1cfc48b5f22a9a45d61ea3e,data\dataset_potatoes\val\Good\182.bmp,Good,0,val,1,inconnu,491,test
+60471b55c3d634f27e497b44c021f9ab,data\dataset_potatoes\test1\Damaged\273.bmp,Damaged,1,test1|train,2,lavée,1236,train
+605aeb69b3d49df6a4f7094d41bdaea0,data\dataset_potatoes\test1\Damaged\373.bmp,Damaged,1,test1|train,2,lavée,1156,train
+60828f65038b2f5ce4ee2d4be4c9f04a,data\dataset_potatoes\train\Good\258.bmp,Good,0,train,1,inconnu,494,train
+610c7883fc915c7c9277bac408d3f0ee,data\dataset_potatoes\test1\Good\476.bmp,Good,0,test1|train,2,lavée,1149,test
+611e808d99b7a74901266f4cfe64e7cc,data\dataset_potatoes\train\Good\147 (2).bmp,Good,0,train,2,inconnu,1000,train
+612e4d87592745be8b0eded5cfbc6f56,data\dataset_potatoes\train\Damaged\2 (2).bmp,Damaged,1,train,4,inconnu,1156,train
+61a2600a731e90ce52732d580aa4f56c,data\dataset_potatoes\train\Good\251 (2).bmp,Good,0,train,2,inconnu,1093,train
+61ae05ec14ebc1f2f8d84f608984aa28,data\dataset_potatoes\train\Good\339.bmp,Good,0,train,1,inconnu,499,train
+61bc7a6ca958e159206323477cf726f1,data\dataset_potatoes\test2\Damaged\300.bmp,Damaged,1,test2|test3|train,9,non lavée,500,train
+61d55f17a1a6950e58d38e8e183ecc92,data\dataset_potatoes\train\Good\409.bmp,Good,0,train,1,inconnu,501,train
+61e59ddc381f5cab066c89cd0fe1cc73,data\dataset_potatoes\val\Good\18.bmp,Good,0,val,1,inconnu,502,val
+6239a02597d48df2e2c915123980f0f9,data\dataset_potatoes\train\Good\475.bmp,Good,0,train,1,inconnu,503,val
+624d25bb41910ece0d3764dc58bbffeb,data\dataset_potatoes\train\Plant\429 (2).bmp,Plant,2,train|val,2,inconnu,1268,train
+62994ae677212ffc2226ac0db4fba347,data\dataset_potatoes\train\Good\199.bmp,Good,0,train,1,inconnu,505,val
+62c7c5c17c18e33e811274f8782f72a7,data\dataset_potatoes\train\Good\350.bmp,Good,0,train,1,inconnu,506,val
+630f12c9f177ab024fac20f23881549a,data\dataset_potatoes\test1\Damaged\369.bmp,Damaged,1,test1|test3|train,3,lavée,1132,train
+63277092d96469131e2252463b33ef6b,data\dataset_potatoes\train\Good\366.bmp,Good,0,train,1,inconnu,508,train
+632b2ac36f43d492aeb5ca502671682b,data\dataset_potatoes\val\Good\125.bmp,Good,0,val,2,inconnu,509,train
+633300ae9b349b2d01fb037f10ec72e7,data\dataset_potatoes\test1\Damaged\339.bmp,Damaged,1,test1|test3|train,3,lavée,1095,train
+6333da1a1b0259a63fdb9a292e170180,data\dataset_potatoes\train\Plant\419 (2).bmp,Plant,2,train,2,inconnu,1255,val
+63617bea74489b4361995a2c832d4587,data\dataset_potatoes\train\Plant\106.bmp,Plant,2,train,2,inconnu,1147,train
+6367190162dd1bbabe0ccb0d15c6a4ac,data\dataset_potatoes\train\Plant\77 (2).bmp,Plant,2,train|val,2,inconnu,1204,train
+63788f3666c24dffc152eec280a5377b,data\dataset_potatoes\test2\Good\285.bmp,Good,0,test2,1,non lavée,514,train
+639473f1ed9c1e5f5ce6ce1b66768106,data\dataset_potatoes\train\Damaged\196 (2).bmp,Damaged,1,train,2,inconnu,1224,val
+63d7a6dabede3e73faef8c499833fae6,data\dataset_potatoes\train\Good\128.bmp,Good,0,train,2,inconnu,516,train
+63db4433dd917eafe89b58c41777ad59,data\dataset_potatoes\val\Good\404.bmp,Good,0,val,1,inconnu,517,train
+6436431d3f2cb6dc5b85f7c394cc6cd1,data\dataset_potatoes\train\Good\408.bmp,Good,0,train,1,inconnu,518,train
+64a19db1572db14ff7af7d7e352c100a,data\dataset_potatoes\train\Good\331.bmp,Good,0,train,1,inconnu,519,train
+651cecf36f9670ed30b251590da24cee,data\dataset_potatoes\test2\Damaged\258.bmp,Damaged,1,test2|train|val,7,non lavée,520,val
+651dd20f9c7c851a8cd39cec3bf824ce,data\dataset_potatoes\train\Good\383.bmp,Good,0,train,2,inconnu,1093,train
+6528435e64607f43c1ee6e3a69e35cd4,data\dataset_potatoes\train\Plant\272.bmp,Plant,2,train|val,2,inconnu,1231,train
+655a7087bf5a7ead97833343a6e6f9b3,data\dataset_potatoes\train\Plant\107 (2).bmp,Plant,2,train|val,2,inconnu,1231,train
+6572ff117ba6e006d447723fefc1750c,data\dataset_potatoes\test1\Damaged\292.bmp,Damaged,1,test1|train,2,lavée,788,train
+6575c1c7684b8741a53ea2e2c9b56f5d,data\dataset_potatoes\train\Good\105 (2).bmp,Good,0,train,2,inconnu,1222,train
+657e2c011f5ac2fd23648233d3e0f71e,data\dataset_potatoes\train\Good\423.bmp,Good,0,train,1,inconnu,526,train
+6586897f1823b34d48f1fa0580224d78,data\dataset_potatoes\train\Good\28.bmp,Good,0,train,1,inconnu,527,train
+658adf8d9db22d58ddb3427d1f7ec3e6,data\dataset_potatoes\test1\Good\190.bmp,Good,0,test1|test3|train,3,lavée,863,train
+65c925dc2f5d52c78a154a79dcea7c94,data\dataset_potatoes\test1\Good\224.bmp,Good,0,test1|test3|train,3,lavée,837,val
+65f67a53129cc938986a54e0bceca121,data\dataset_potatoes\test1\Damaged\349.bmp,Damaged,1,test1|train,2,lavée,830,train
+6601ef08684961f27ae5e40e199fd8ae,data\dataset_potatoes\test1\Plant\11.bmp,Plant,2,test1|test3|train,3,lavée,1285,val
+663e94f68246a240b1922bfa60308905,data\dataset_potatoes\test2\Good\159.bmp,Good,0,test2|test3|train,3,non lavée,532,train
+666f763e6ecce15fcebecad9ee0e73c7,data\dataset_potatoes\train\Damaged\127 (2).bmp,Damaged,1,train,2,inconnu,1028,val
+6685b2e05aba31fdf67afeca9187b282,data\dataset_potatoes\test1\Good\490.bmp,Good,0,test1|train,2,lavée,1190,test
+669ff52d2b2b19d8a1a407c2f1f94033,data\dataset_potatoes\val\Good\45.bmp,Good,0,val,1,inconnu,535,train
+66e70657bf630534b1066d15c6e5a384,data\dataset_potatoes\val\Good\208.bmp,Good,0,val,1,inconnu,536,train
+675efcfdeecdd3685908cbcb90e7cc6c,data\dataset_potatoes\train\Plant\51 (2).bmp,Plant,2,train|val,2,inconnu,1204,train
+678e984b9f4c8f908f9d454e757eb901,data\dataset_potatoes\val\Good\420.bmp,Good,0,val,1,inconnu,538,train
+67df430a7e89674fa589b4741efa4965,data\dataset_potatoes\train\Good\21 (2).bmp,Good,0,train|val,2,inconnu,1004,val
+67e0a22c8cb81ee6b4a736c6145fda54,data\dataset_potatoes\test1\Stone\159.bmp,Stone,3,test1|test3|train|val,20,lavée,1116,train
+6835f76e1bbc81289d6684c6de4a4f1a,data\dataset_potatoes\train\Good\226 (2).bmp,Good,0,train,2,inconnu,957,train
+68bb2a61e478f89cfca3f5b64cc16270,data\dataset_potatoes\train\Good\94.bmp,Good,0,train,1,inconnu,542,test
+68e35d9e38ffb2dde2dc00e2d126c140,data\dataset_potatoes\train\Plant\405 (2).bmp,Plant,2,train|val,2,inconnu,1147,train
+6930403159c253fe9aa27d5da16a8fbb,data\dataset_potatoes\train\Damaged\189 (2).bmp,Damaged,1,train|val,4,inconnu,1170,train
+69329529dcba4c12124088891e814211,data\dataset_potatoes\test2\Good\481.bmp,Good,0,test2,1,non lavée,545,train
+693bfc13cd0a00b954cf66357defcc7c,data\dataset_potatoes\test2\Good\117.bmp,Good,0,test2|test3,4,non lavée,546,train
+6948c516ec95a74713ae3fd68d54153b,data\dataset_potatoes\train\Good\507.bmp,Good,0,train|val,2,inconnu,547,train
+69646c600390ed23282d81b121026e1a,data\dataset_potatoes\test2\Damaged\202.bmp,Damaged,1,test2|test3|train|val,8,non lavée,548,val
+6993ddb1f7dda4d7e993167aa659caae,data\dataset_potatoes\train\Good\150.bmp,Good,0,train,2,inconnu,549,val
+69bea006a0c55130dc9c277d5c60c3d9,data\dataset_potatoes\train\Good\405.bmp,Good,0,train,1,inconnu,550,val
+69c5861594a956bcc6ea63f7a3286ab0,data\dataset_potatoes\test2\Good\221.bmp,Good,0,test2|test3,2,non lavée,551,test
+6a163b3a96b5a1bb235f814de7b32cb7,data\dataset_potatoes\train\Good\278.bmp,Good,0,train,1,inconnu,552,train
+6a3ddd74b85cfe1e39e7a2cdcd94ef46,data\dataset_potatoes\val\Good\220.bmp,Good,0,val,1,inconnu,553,test
+6aadfb790b54ff0e17212487ebef0a93,data\dataset_potatoes\train\Good\226.bmp,Good,0,train,1,inconnu,554,train
+6ae77ce37cd21fe8a62bc9337a99116c,data\dataset_potatoes\train\Good\386.bmp,Good,0,train,1,inconnu,555,val
+6b1cd102d7c0429350ce828838c4afc5,data\dataset_potatoes\train\Plant\114 (2).bmp,Plant,2,train,2,inconnu,1034,train
+6b3cee4db1dc13f21bbfb5ce4427e480,data\dataset_potatoes\train\Good\84.bmp,Good,0,train,1,inconnu,557,test
+6b98fbd81550a829fb1fbe7bae3cf382,data\dataset_potatoes\train\Plant\432 (2).bmp,Plant,2,train,2,inconnu,1288,train
+6bfd6604dcd8aebc1778ef0dfde02f4b,data\dataset_potatoes\train\Good\134.bmp,Good,0,train,2,inconnu,559,train
+6c0358a149e1fe81fb05c4b1ca346d56,data\dataset_potatoes\test2\Stone\102.bmp,Stone,3,test2|test3|train|val,22,non lavée,560,train
+6c47a1db691699229165c3fccabf6c91,data\dataset_potatoes\test2\Good\557.bmp,Good,0,test2|test3|train,3,non lavée,561,train
+6c6c61f7a38cccf762b5140ad02fc433,data\dataset_potatoes\test1\Plant\98.bmp,Plant,2,test1|train,2,lavée,1269,val
+6c7d5998e6babb9611bc7d95187f8fb1,data\dataset_potatoes\train\Good\285.bmp,Good,0,train,2,inconnu,1258,train
+6ccdd74d600a29d69c3688e94b95e835,data\dataset_potatoes\test2\Stone\138.bmp,Stone,3,test2|train|val,21,non lavée,564,test
+6d1a0b863c874d0c3adf456d4ba6a2a2,data\dataset_potatoes\train\Good\376.bmp,Good,0,train,1,inconnu,565,train
+6d4df963058cfeb9f5865994cb5e3ce2,data\dataset_potatoes\train\Plant\170 (2).bmp,Plant,2,train|val,8,inconnu,666,train
+6d8627355fa82d1b163278a8847eb0d0,data\dataset_potatoes\train\Good\48.bmp,Good,0,train,1,inconnu,567,test
+6d9175c5ecf21023c3aa4605c103720f,data\dataset_potatoes\test2\Good\75.bmp,Good,0,test2,1,non lavée,568,val
+6dae63345182ff66ede21e00c99c922f,data\dataset_potatoes\train\Plant\151.bmp,Plant,2,train,2,inconnu,1231,train
+6daf19b409b2808d63a1a5405d62c795,data\dataset_potatoes\test2\Damaged\95.bmp,Damaged,1,test2|test3|train|val,8,non lavée,570,val
+6dfad08a47171840c3124c63f59f9ad1,data\dataset_potatoes\train\Good\207.bmp,Good,0,train,2,inconnu,1262,train
+6e00ed54ba8cc9cc504f15f8d3fd4557,data\dataset_potatoes\train\Good\96.bmp,Good,0,train,1,inconnu,572,train
+6e314d04be9beed7dc720897698595a3,data\dataset_potatoes\train\Damaged\149.bmp,Damaged,1,train,2,inconnu,573,train
+6e49314014f5c7043b61eb845a81ca73,data\dataset_potatoes\val\Good\214.bmp,Good,0,val,1,inconnu,574,train
+6e61037f422c57560e4971c7f9835bfb,data\dataset_potatoes\val\Good\433.bmp,Good,0,val,1,inconnu,575,test
+6e9c7ed8ebfd1d24c9bf3dcbc0bf6f1c,data\dataset_potatoes\train\Good\281.bmp,Good,0,train,1,inconnu,576,test
+6eeb5cfa972f9dd9987b3bf3b238306d,data\dataset_potatoes\test1\Stone\199.bmp,Stone,3,test1|test3|train|val,17,lavée,672,test
+6f052766d296af6ef7f90e58e7f925fb,data\dataset_potatoes\train\Good\195 (2).bmp,Good,0,train,2,inconnu,1137,val
+6f08424810938708a0f093899f179d4d,data\dataset_potatoes\train\Damaged\274 (2).bmp,Damaged,1,train|val,2,inconnu,1191,train
+6f129dcf5187591004ff89958e796265,data\dataset_potatoes\train\Damaged\204.bmp,Damaged,1,train,2,inconnu,1248,test
+6f39787eb10a5bd0296c6b8024c3d647,data\dataset_potatoes\train\Good\412.bmp,Good,0,train,1,inconnu,581,val
+6f6aa2e2baac2f31e5c34ed092229b94,data\dataset_potatoes\train\Good\4.bmp,Good,0,train,1,inconnu,582,test
+6fb54d7bcf4d7e928acdbd5217ed78f5,data\dataset_potatoes\train\Damaged\152.bmp,Damaged,1,train,2,inconnu,1123,train
+6fc0036d0d81f20f1268ed7d41e6a2ec,data\dataset_potatoes\train\Damaged\132.bmp,Damaged,1,train,2,inconnu,862,train
+6ffe6a55040a7c15642e0b50b6ffc28b,data\dataset_potatoes\train\Good\129.bmp,Good,0,train,2,inconnu,585,train
+702695a4be50ea764e096af5285ed42b,data\dataset_potatoes\test1\Plant\121.bmp,Plant,2,test1|train,2,lavée,1114,test
+7098a5d441494714fbaef9570d12b8c4,data\dataset_potatoes\test1\Good\406.bmp,Good,0,test1|test3,3,lavée,1158,train
+70e99cda94186a13c1fc3b833609d5d4,data\dataset_potatoes\test2\Stone\302.bmp,Stone,3,test2|test3|train|val,22,non lavée,588,train
+711d17c1d58eab537abd9ad9912a0e59,data\dataset_potatoes\train\Good\195.bmp,Good,0,train,1,inconnu,589,train
+7127dff36d5c5ebe03665f7203786531,data\dataset_potatoes\train\Good\325.bmp,Good,0,train,1,inconnu,590,train
+7151b397667b2c535a57d6404ce870d9,data\dataset_potatoes\test1\Stone\319.bmp,Stone,3,test1|train|val,16,lavée,1128,train
+7165736c137bc1434dde52ec8378dfc7,data\dataset_potatoes\train\Good\351.bmp,Good,0,train,2,inconnu,592,train
+71766e2526a2b2b949d515df97662117,data\dataset_potatoes\val\Stone\111.bmp,Stone,3,val,1,inconnu,674,train
+7185c2e27e805b9ca55fccdea0be3ece,data\dataset_potatoes\train\Good\181.bmp,Good,0,train,1,inconnu,594,train
+71db4b5b33031b17e89c5cb7b330aac6,data\dataset_potatoes\train\Good\236.bmp,Good,0,train,1,inconnu,595,val
+71f572091841bae2e8164a171bf47615,data\dataset_potatoes\train\Good\415 (2).bmp,Good,0,train,2,inconnu,1086,test
+72b4dda88608eb3db463012bc1511cf4,data\dataset_potatoes\train\Good\366 (2).bmp,Good,0,train,2,inconnu,1015,train
+72e22a9ca24b72b62b44ae8701bb3b4c,data\dataset_potatoes\train\Plant\384.bmp,Plant,2,train,2,inconnu,1034,train
+730d257e98798d203217fb2b9c556721,data\dataset_potatoes\train\Good\136.bmp,Good,0,train,2,inconnu,599,train
+735bda94891296c34c36b7093af61eb1,data\dataset_potatoes\train\Good\72.bmp,Good,0,train|val,2,inconnu,1058,val
+7384cc65c102efcced2c871283d4cbd9,data\dataset_potatoes\train\Good\437.bmp,Good,0,train,1,inconnu,601,train
+73bce29db458a60f47ad424baa217e25,data\dataset_potatoes\val\Plant\390.bmp,Plant,2,val,2,inconnu,1269,val
+7416b9b9b56edda4d32ccb000fa6937e,data\dataset_potatoes\test1\Damaged\259.bmp,Damaged,1,test1|train,4,lavée,1171,test
+741c9eff7b8a9d5ef9df360f5dc903b1,data\dataset_potatoes\train\Good\36.bmp,Good,0,train,1,inconnu,604,train
+7483672de9ef69d7e9dcc99e8c1ae192,data\dataset_potatoes\train\Damaged\190 (2).bmp,Damaged,1,train,2,inconnu,1279,test
+74c55a4cda5bf532c2e2e9d6028c0b74,data\dataset_potatoes\test1\Good\14.bmp,Good,0,test1|train,2,lavée,863,train
+758acc9b8ceeb2cf3cbde5abcad4f6ac,data\dataset_potatoes\train\Damaged\105 (2).bmp,Damaged,1,train,2,inconnu,1123,train
+75d22afdc2fa522b50c1e4f9aaa4c9ad,data\dataset_potatoes\train\Good\284.bmp,Good,0,train,1,inconnu,608,train
+75dc9366c1b702815a38413c67db9bcb,data\dataset_potatoes\train\Plant\143 (2).bmp,Plant,2,train,2,inconnu,1147,train
+75e68dd9a6db6286d90fd2b73b4ca6a3,data\dataset_potatoes\test2\Stone\214.bmp,Stone,3,test2|test3|train|val,22,non lavée,610,val
+762c3063bed3f63aa2b663475316d63a,data\dataset_potatoes\test1\Good\526.bmp,Good,0,test1|test3|train,3,lavée,1009,train
+762f86443f3fb5518ec32dcc13391737,data\dataset_potatoes\test1\Plant\159.bmp,Plant,2,test1|test3|train|val,9,lavée,1292,train
+76762d3d60c9711482a75ea32fa7863b,data\dataset_potatoes\train\Good\343.bmp,Good,0,train,1,inconnu,613,train
+768163ffe090fdcd9770c8ace4c73401,data\dataset_potatoes\test1\Plant\124.bmp,Plant,2,test1|test3|val,3,lavée,1247,test
+76829efda25654c19c93c5f9f6fc6264,data\dataset_potatoes\train\Good\440.bmp,Good,0,train,1,inconnu,615,train
+7694070f1c3bf9ea816473da61237ba5,data\dataset_potatoes\train\Good\60 (2).bmp,Good,0,train|val,2,inconnu,1144,train
+76d3dd5d30383ab943d70ae175f9b9f1,data\dataset_potatoes\train\Good\116.bmp,Good,0,train,2,inconnu,617,train
+776c3684cdddc0cac508edb8deda8c42,data\dataset_potatoes\train\Good\270.bmp,Good,0,train,1,inconnu,618,test
+7802ca9aad77c79db30e26e297d86d5f,data\dataset_potatoes\train\Damaged\108.bmp,Damaged,1,train,8,inconnu,619,train
+78bd96a9919631dc99add1ce0a8f5b7e,data\dataset_potatoes\test1\Plant\29.bmp,Plant,2,test1|train,2,lavée,1269,val
+78d7084c1ce64b265bbd949a6336b4e0,data\dataset_potatoes\test1\Good\336.bmp,Good,0,test1|train,2,lavée,1228,test
+793280489a5c010be1faf626fd3daaf9,data\dataset_potatoes\test1\Good\204.bmp,Good,0,test1|train,2,lavée,1158,train
+7944e76f78ccf2e1515e02495db77524,data\dataset_potatoes\test1\Damaged\322.bmp,Damaged,1,test1|test3|train,3,lavée,892,val
+79500c3af727b4c8450114e48c00fd0e,data\dataset_potatoes\train\Good\360.bmp,Good,0,train,1,inconnu,624,train
+797febd708857eed7145271903ca121f,data\dataset_potatoes\train\Good\114.bmp,Good,0,train,2,inconnu,625,train
+7996cea5d8e75eb85c335cb23fed5755,data\dataset_potatoes\train\Stone\109 (2).bmp,Stone,3,train,1,inconnu,626,train
+79ed9613eac6589944de868fecf81573,data\dataset_potatoes\train\Good\197 (2).bmp,Good,0,train|val,2,inconnu,1149,test
+7a42f6e83d849162fd3eb112abfa5dd4,data\dataset_potatoes\train\Good\362 (2).bmp,Good,0,train,2,inconnu,1134,train
+7a83190a48f710f89eccea340f472375,data\dataset_potatoes\train\Damaged\192.bmp,Damaged,1,train|val,7,inconnu,629,val
+7aa1788f7c893089b34023ad3447f9aa,data\dataset_potatoes\train\Plant\34.bmp,Plant,2,train,2,inconnu,1114,test
+7aeffdee905f5516bd2db6308a404d65,data\dataset_potatoes\test1\Plant\169.bmp,Plant,2,test1|test3|train,10,lavée,1293,train
+7b44fd79958c91a763291b7418048bf7,data\dataset_potatoes\train\Good\137.bmp,Good,0,train,2,inconnu,1073,val
+7b4536b22075407b96a6e56d402a350d,data\dataset_potatoes\test2\Plant\249.bmp,Plant,2,test2|test3|train,21,non lavée,633,test
+7b5d83fba386c28757ccb5e82f0e3ca9,data\dataset_potatoes\train\Good\188.bmp,Good,0,train,2,inconnu,895,train
+7c0282785e1d155cb335e8278b17e8a6,data\dataset_potatoes\test1\Good\364.bmp,Good,0,test1|test3|train,3,lavée,1021,val
+7c051eb0b89dc01e39b30f21a799d67e,data\dataset_potatoes\test1\Good\98.bmp,Good,0,test1|val,2,lavée,636,train
+7c2d9d27d52acb8d337e10c95bc0c848,data\dataset_potatoes\test1\Good\392.bmp,Good,0,test1|train,2,lavée,1228,test
+7c31f2e5fdc38adaf28fcc511f532b59,data\dataset_potatoes\train\Good\340.bmp,Good,0,train,1,inconnu,638,test
+7c52d8ce06a4a05c73c6847607e7a818,data\dataset_potatoes\train\Damaged\169 (2).bmp,Damaged,1,train,2,inconnu,953,train
+7c64b609f8b678e270078ffd2b3cae8f,data\dataset_potatoes\train\Good\406.bmp,Good,0,train,1,inconnu,640,train
+7c9c73e0fb11852d1ef77aa174053ab3,data\dataset_potatoes\train\Good\344.bmp,Good,0,train,1,inconnu,641,train
+7d05e31c778245d3db0bb972af4f5e5b,data\dataset_potatoes\train\Plant\391.bmp,Plant,2,train,2,inconnu,1288,train
+7d13c9cbd50157e28bfa30a2dcddb2f6,data\dataset_potatoes\train\Damaged\475 (2).bmp,Damaged,1,train|val,2,inconnu,830,train
+7d44faf39a42244516eec4a3ab509927,data\dataset_potatoes\test2\Stone\166.bmp,Stone,3,test2|test3|train|val,24,non lavée,644,train
+7d6a984b1ddad7925c368397fa6fd95c,data\dataset_potatoes\train\Plant\400.bmp,Plant,2,train,2,inconnu,1147,train
+7d765fa7014e169323989fde23f6a63c,data\dataset_potatoes\train\Damaged\169.bmp,Damaged,1,train|val,7,inconnu,646,train
+7df06e41c8f90dadf0a73749ac25ef92,data\dataset_potatoes\train\Damaged\224 (2).bmp,Damaged,1,train,2,inconnu,1055,train
+7dfbad6cefa7b46e27c2a8f6b2f8e276,data\dataset_potatoes\test1\Damaged\513.bmp,Damaged,1,test1|train|val,4,lavée,1248,test
+7dfeeb1fa0e969b7d7ab697e67894a0a,data\dataset_potatoes\train\Plant\110 (2).bmp,Plant,2,train,2,inconnu,1160,train
+7e43820a3d8ccce0a5582b5739d4a2dd,data\dataset_potatoes\train\Good\443.bmp,Good,0,train,1,inconnu,650,val
+7e58aad3f0c52fcc48689de75704811f,data\dataset_potatoes\test2\Good\277.bmp,Good,0,test2|test3,2,non lavée,651,val
+7e65d9740fd96c1c780ae4522a483fb8,data\dataset_potatoes\test2\Damaged\179.bmp,Damaged,1,test2|train,7,non lavée,652,train
+7e8ed17afba8553f44404d58bbba646a,data\dataset_potatoes\train\Good\157.bmp,Good,0,train,2,inconnu,653,train
+7ebefbf3874e86fc2c7f2dc33778c649,data\dataset_potatoes\train\Good\30.bmp,Good,0,train,1,inconnu,654,train
+7ee21e385d3c6e9374d1079f8e9f4f56,data\dataset_potatoes\train\Damaged\60 (2).bmp,Damaged,1,train|val,2,inconnu,788,train
+7f12f437b11be83996beb550e9e0c23d,data\dataset_potatoes\train\Good\268.bmp,Good,0,train,1,inconnu,656,val
+7f5d5855bebb389277f8e750fe91b6d4,data\dataset_potatoes\test1\Stone\104.bmp,Stone,3,test1|test3,2,lavée,677,val
+7f7b1d31588ad4207416112245f7c38e,data\dataset_potatoes\test2\Good\109.bmp,Good,0,test2|train,2,non lavée,658,train
+7ff790d4f08635e4ef6b5a75a399108e,data\dataset_potatoes\train\Good\178.bmp,Good,0,train,1,inconnu,659,train
+806535bbf0d8f6008f25681d8078dd97,data\dataset_potatoes\test1\Stone\239.bmp,Stone,3,test1|test3|train|val,18,lavée,925,test
+809c1b074609dc0fb1dcf7e3be22604f,data\dataset_potatoes\train\Good\10.bmp,Good,0,train,2,inconnu,661,train
+80dd5810f49fc73c07d342c0e0160b5f,data\dataset_potatoes\train\Good\416.bmp,Good,0,train,2,inconnu,1258,train
+80ef2ab3b05cfcbdca9036bbbac31c89,data\dataset_potatoes\train\Good\118 (2).bmp,Good,0,train,2,inconnu,696,val
+8116404bec990c9a82e545e2f70450b8,data\dataset_potatoes\train\Good\102.bmp,Good,0,train,2,inconnu,664,train
+813249e28c45bd1d1c00a4f3067e36bf,data\dataset_potatoes\train\Good\175.bmp,Good,0,train,2,inconnu,1209,val
+8154e479651c166d3581be9d79e6f30d,data\dataset_potatoes\test1\Plant\167.bmp,Plant,2,test1|train|val,8,lavée,666,train
+81ccde60c8b0baaac2ba57a15adfc745,data\dataset_potatoes\train\Damaged\453 (2).bmp,Damaged,1,train|val,2,inconnu,1130,train
+81e376bb1a77caa21d260acf486cb30d,data\dataset_potatoes\train\Good\396.bmp,Good,0,train,1,inconnu,668,val
+81efaf73e711c3f1ecb4fc999f25825f,data\dataset_potatoes\test1\Plant\43.bmp,Plant,2,test1|train,2,lavée,1034,train
+81f3326218be9ee7282ebcbad2ecba86,data\dataset_potatoes\train\Good\435.bmp,Good,0,train,1,inconnu,670,train
+8203d2539707e6f8e17cd82bcd2db6a0,data\dataset_potatoes\test1\Damaged\319.bmp,Damaged,1,test1|train,6,lavée,1099,train
+8205d1d42f730d1cebaad68b6da6c3af,data\dataset_potatoes\test1\Stone\264.bmp,Stone,3,test1|test3|train|val,19,lavée,672,test
+82829c3e8d60dacd72378d9036a4e07d,data\dataset_potatoes\train\Good\266.bmp,Good,0,train,1,inconnu,673,train
+829b55816c540c76e37c8de9e3a776dd,data\dataset_potatoes\train\Stone\115 (2).bmp,Stone,3,train,1,inconnu,674,train
+82d659bb5d60f7f4bc5c2705d667fd0e,data\dataset_potatoes\train\Good\378.bmp,Good,0,train,1,inconnu,675,test
+834b5562e33fd75b3cbf6bc2454e497b,data\dataset_potatoes\train\Good\120.bmp,Good,0,train,2,inconnu,676,train
+839dd2c6a13b98d7fa011b279e6cdaa3,data\dataset_potatoes\train\Stone\110.bmp,Stone,3,train,1,inconnu,677,val
+83a42f1138c2ca2d5b592d39fc967f30,data\dataset_potatoes\train\Damaged\146.bmp,Damaged,1,train|val,2,inconnu,1171,test
+83d48d213407a0135de34f78e7d0201b,data\dataset_potatoes\train\Good\458.bmp,Good,0,train,1,inconnu,679,train
+83edcb928668396eb826b0fe73140912,data\dataset_potatoes\train\Good\54.bmp,Good,0,train,1,inconnu,680,train
+841dbdd8eaea75101addcac9b5bca5b3,data\dataset_potatoes\test2\Stone\186.bmp,Stone,3,test2|test3|train|val,22,non lavée,681,test
+84563a30cceb5dca463cae823f860fbf,data\dataset_potatoes\test2\Plant\207.bmp,Plant,2,test2|test3|train|val,22,non lavée,682,train
+847c768ca1766d3c08f06e88283b8fc3,data\dataset_potatoes\train\Damaged\441 (2).bmp,Damaged,1,train|val,4,inconnu,1248,test
+84a6fc8139478f3fd263ba76d516ebf0,data\dataset_potatoes\val\Good\188.bmp,Good,0,val,1,inconnu,684,train
+84c6eb564f196b82cc00aff6a091c69c,data\dataset_potatoes\train\Good\356.bmp,Good,0,train,1,inconnu,685,train
+851c21b0c44ee873de537627137aea84,data\dataset_potatoes\test1\Stone\359.bmp,Stone,3,test1|train|val,16,lavée,1116,train
+852c7e1d0a5f9921679efd87be17628c,data\dataset_potatoes\train\Plant\417.bmp,Plant,2,train|val,2,inconnu,985,train
+852d9c0282071cfa52e0be49ec3ade29,data\dataset_potatoes\val\Good\239.bmp,Good,0,val,2,inconnu,1091,train
+857d7024c4dcddfc873e446081540aec,data\dataset_potatoes\train\Good\301 (2).bmp,Good,0,train|val,2,inconnu,1007,test
+858fec1052a546909de25fa10281828c,data\dataset_potatoes\test2\Damaged\132.bmp,Damaged,1,test2|test3|train,9,non lavée,690,train
+85976cf6035ea8bb78b5665e361af6cc,data\dataset_potatoes\train\Good\407 (2).bmp,Good,0,train,2,inconnu,1207,val
+85b1879d22c11490ccf84f6e43f712e1,data\dataset_potatoes\test1\Good\280.bmp,Good,0,test1|test3|val,3,lavée,1190,test
+85b5140f40765be13c7801da5bea94dc,data\dataset_potatoes\train\Plant\392 (2).bmp,Plant,2,train,2,inconnu,1255,val
+85ca737ace14a7bea2e64df2e744258a,data\dataset_potatoes\val\Plant\422.bmp,Plant,2,val,2,inconnu,1065,train
+862fe57b03014cc227258f843474b5aa,data\dataset_potatoes\test1\Plant\28.bmp,Plant,2,test1|test3|train,3,lavée,985,train
+86752edbe286fc97f153396da1543d05,data\dataset_potatoes\train\Good\166.bmp,Good,0,train|val,2,inconnu,696,val
+8678ed08cdfdc882040d44208c1d6c3f,data\dataset_potatoes\test2\Damaged\81.bmp,Damaged,1,test2|train|val,7,non lavée,697,train
+86798dac25aad10e87919e2ba1955d67,data\dataset_potatoes\train\Good\198.bmp,Good,0,train,2,inconnu,1205,train
+86988f38860721574c779b790b966f07,data\dataset_potatoes\train\Good\164.bmp,Good,0,train,2,inconnu,699,train
+86ae7ec6dfac85ac024f3fc9fe3ad383,data\dataset_potatoes\train\Good\222.bmp,Good,0,train,1,inconnu,700,train
+86b57641a0d0ecc47b40763c5c6cfd7e,data\dataset_potatoes\train\Good\330.bmp,Good,0,train,1,inconnu,701,test
+86bb6eaecd408daf7c8a1d49e545367c,data\dataset_potatoes\train\Good\446.bmp,Good,0,train,1,inconnu,702,train
+86c82cf11bc8661587e0fb3d15e96d64,data\dataset_potatoes\test1\Damaged\379.bmp,Damaged,1,test1|train,4,lavée,1224,val
+86ec663180a60286eacbe0448b2f0dff,data\dataset_potatoes\train\Good\189.bmp,Good,0,train,1,inconnu,704,test
+8829008cd0f4885f01dc6d70f5163642,data\dataset_potatoes\test1\Damaged\299.bmp,Damaged,1,test1|test3|train,3,lavée,1028,val
+8847aa689fdb0f625dbd4ac8258b1f6d,data\dataset_potatoes\train\Plant\137.bmp,Plant,2,train,2,inconnu,1288,train
+886c511a33e1e05cfcb07268de9807fa,data\dataset_potatoes\train\Good\100.bmp,Good,0,train,2,inconnu,707,train
+88959ed375fad771cbc6641af749b37b,data\dataset_potatoes\train\Damaged\23 (2).bmp,Damaged,1,train|val,4,inconnu,1099,train
+88ec190f35aca7ef2e901b40c1f4c062,data\dataset_potatoes\train\Plant\144 (2).bmp,Plant,2,train,2,inconnu,1065,train
+88f942eb6bd7f691cd33679540f766bc,data\dataset_potatoes\train\Good\394.bmp,Good,0,train,1,inconnu,710,train
+8946e65dbbbe3d64f7e09d0f86ba4dad,data\dataset_potatoes\train\Good\37.bmp,Good,0,train,1,inconnu,711,train
+89759a6617b0c327576314c7a3a987ff,data\dataset_potatoes\train\Good\190.bmp,Good,0,train,1,inconnu,712,train
+8993aa556e704b62acc8e0f337259334,data\dataset_potatoes\train\Good\102 (2).bmp,Good,0,train,2,inconnu,827,test
+89d8489d2909513063fc5eab21aa6c17,data\dataset_potatoes\train\Damaged\324 (2).bmp,Damaged,1,train|val,2,inconnu,1249,train
+8a2b2e885e207f15871fa14475391278,data\dataset_potatoes\train\Good\381.bmp,Good,0,train,1,inconnu,715,train
+8b40f3397dba55272abc19fd8ef8275d,data\dataset_potatoes\train\Good\311.bmp,Good,0,train,1,inconnu,716,train
+8ba16f3f03f30c56ca9d704d98bd658d,data\dataset_potatoes\test1\Good\518.bmp,Good,0,test1|train,2,lavée,913,val
+8bab951713c4dae1c89d444fea5803cf,data\dataset_potatoes\test1\Good\28.bmp,Good,0,test1|test3|train,3,lavée,1195,train
+8bc958f33c8f8bf50ba1c0c2e8ffaf4b,data\dataset_potatoes\test2\Good\207.bmp,Good,0,test2|test3,2,non lavée,719,train
+8bd0619082a84f01b549d97e9cf753bf,data\dataset_potatoes\train\Good\128 (2).bmp,Good,0,train|val,2,inconnu,935,train
+8c134c97e7856d621ff6453a035508ce,data\dataset_potatoes\test2\Damaged\174.bmp,Damaged,1,test2|test3|train,8,non lavée,721,train
+8c617d6d28155b987e1293661d55b8eb,data\dataset_potatoes\train\Good\231.bmp,Good,0,train,2,inconnu,792,test
+8c9a4ffa84307dc3161a9b0db3dc7a76,data\dataset_potatoes\test2\Damaged\333.bmp,Damaged,1,test2|train,7,non lavée,723,train
+8ca9ccfebfae5c21f4295e65879ccfe2,data\dataset_potatoes\test1\Good\470.bmp,Good,0,test1|test3|train,3,lavée,1007,test
+8cecb8d3f425b8a558e8c546c7fcd785,data\dataset_potatoes\test1\Good\129.bmp,Good,0,test1|test3|train,3,lavée,1144,train
+8d571ecb4e995a9a8a3bd81a88e396f0,data\dataset_potatoes\test1\Good\196.bmp,Good,0,test1|test3,3,lavée,1287,train
+8ddb3f4454ca799e98e67248c507faf0,data\dataset_potatoes\train\Good\314.bmp,Good,0,train,1,inconnu,727,val
+8e06a6fdf93f440392d3002cd361367a,data\dataset_potatoes\val\Good\367.bmp,Good,0,val,1,inconnu,728,val
+8e5f1a107cc3cf1c8ad7db90c5c2aa56,data\dataset_potatoes\val\Good\384.bmp,Good,0,val,1,inconnu,729,train
+8e7aaf5144931a060714673b3a766c79,data\dataset_potatoes\test1\Stone\254.bmp,Stone,3,test1|test3|train|val,17,lavée,1081,train
+8e92b8591370e95e8ec3b9bd57c1658d,data\dataset_potatoes\train\Good\269.bmp,Good,0,train,2,inconnu,1205,train
+8ea4e516a3d946d4489ec702021d7570,data\dataset_potatoes\test1\Stone\169.bmp,Stone,3,test1|test3|train|val,17,lavée,925,test
+8eb59d601118ab4c48feca39fc5abb2c,data\dataset_potatoes\train\Damaged\187.bmp,Damaged,1,train|val,6,inconnu,1279,test
+8ed781517d6ff610f9aab181039e88b0,data\dataset_potatoes\train\Damaged\208.bmp,Damaged,1,train,7,inconnu,734,train
+8ede1a266521ee57f62a24e187ea3af8,data\dataset_potatoes\train\Damaged\136.bmp,Damaged,1,train,7,inconnu,735,test
+8ef73963036c2e0e6642cb3d4164be55,data\dataset_potatoes\train\Good\3.bmp,Good,0,train,1,inconnu,736,train
+8f1341cffeb0af5edb7eddae52904996,data\dataset_potatoes\test1\Damaged\233.bmp,Damaged,1,test1|test3|train,3,lavée,737,train
+8f3469a298c70554686d8c49cb3a1544,data\dataset_potatoes\train\Good\426.bmp,Good,0,train,1,inconnu,738,train
+8f43a49312c861f93405114b29d90349,data\dataset_potatoes\test2\Good\193.bmp,Good,0,test2,1,non lavée,739,test
+8f696c1fc540adcd4a473aa2ba130ffe,data\dataset_potatoes\test1\Good\414.bmp,Good,0,test1|test3|train,3,lavée,1210,val
+8f767b5d64b97f00380ae296a2956f71,data\dataset_potatoes\val\Good\247.bmp,Good,0,val,1,inconnu,741,train
+8fbb41c5449d6c9153d405a58828b774,data\dataset_potatoes\test1\Damaged\55.bmp,Damaged,1,test1|test3|train,3,lavée,1211,train
+8fbbc82e6e1ddc9fc072d6debcad02d7,data\dataset_potatoes\train\Damaged\245 (2).bmp,Damaged,1,train,2,inconnu,1224,val
+90027179afd7ab96e994d8f05f087c1a,data\dataset_potatoes\test2\Good\127.bmp,Good,0,test2|train,2,non lavée,744,test
+909d8d20819a935b03fa4cdc693a9d77,data\dataset_potatoes\train\Good\24.bmp,Good,0,train,1,inconnu,745,test
+90a19009d0ae002ee63b138786846ad0,data\dataset_potatoes\test2\Damaged\249.bmp,Damaged,1,test2|test3|train|val,8,non lavée,746,test
+90b550b1b77f29b2d29cb747a8d134e2,data\dataset_potatoes\train\Plant\115 (2).bmp,Plant,2,train,2,inconnu,1281,test
+90c15ec4ab5f9c82626c022d9d93278b,data\dataset_potatoes\train\Good\91.bmp,Good,0,train,1,inconnu,748,train
+90c87cd5917b5483ba0235f76bf8cd04,data\dataset_potatoes\test1\Damaged\459.bmp,Damaged,1,test1|test3|train,3,lavée,1201,train
+90f6e719d71e60efdc0e7989350def0e,data\dataset_potatoes\train\Good\26.bmp,Good,0,train,1,inconnu,750,train
+91c9b13aa8d98877e1f7dd4d2331841b,data\dataset_potatoes\train\Good\121.bmp,Good,0,train,2,inconnu,1009,train
+91e69f027af9ade6de89396223596737,data\dataset_potatoes\test2\Damaged\53.bmp,Damaged,1,test2|test3|train|val,8,non lavée,752,train
+91f4cdd4cb034352b70930ac4ddb1576,data\dataset_potatoes\train\Plant\129.bmp,Plant,2,train|val,2,inconnu,1139,train
+921595bac84cf87ad6d2740a9ac0a0d8,data\dataset_potatoes\val\Good\409.bmp,Good,0,val,2,inconnu,1262,train
+922e84665de49f54013e5e2645d2f32a,data\dataset_potatoes\test1\Good\115.bmp,Good,0,test1|test3|train,3,lavée,755,test
+9262b3e7fed62bcc189a6b713eda1ad2,data\dataset_potatoes\test1\Plant\27.bmp,Plant,2,test1|train,2,lavée,1268,train
+92e1e37ec19fc379733620caa189d3dc,data\dataset_potatoes\test1\Good\168.bmp,Good,0,test1|train,2,lavée,1286,train
+9300d244d5a728658cef43a8a423b5cc,data\dataset_potatoes\train\Good\83 (2).bmp,Good,0,train|val,2,inconnu,1235,val
+930d005b55235040e5392f468fd3987a,data\dataset_potatoes\test2\Good\67.bmp,Good,0,test2,1,non lavée,759,train
+93868044a30a3501d20285c157c7006b,data\dataset_potatoes\train\Good\399 (2).bmp,Good,0,train|val,2,inconnu,807,train
+938bc15715eb36cb73cdb018668832a5,data\dataset_potatoes\train\Good\261 (2).bmp,Good,0,train,2,inconnu,1252,train
+93bcad0404583ac17e68fd2139305338,data\dataset_potatoes\train\Good\170.bmp,Good,0,train,2,inconnu,762,train
+93cc72b48e18c61213f7943c6d3beb71,data\dataset_potatoes\test1\Plant\123.bmp,Plant,2,test1|test3|train,3,lavée,1204,train
+93e2121f0c1895d629de3ab4303da9db,data\dataset_potatoes\train\Plant\86 (2).bmp,Plant,2,train|val,2,inconnu,1269,val
+93f913dc8592e66411a885ee79e3d7a2,data\dataset_potatoes\train\Good\8.bmp,Good,0,train,1,inconnu,765,test
+94347ead765f254f69c781e01d2e4e80,data\dataset_potatoes\train\Plant\383.bmp,Plant,2,train,2,inconnu,1087,val
+9448dea69f8d99999302b18e7bed3e58,data\dataset_potatoes\test2\Good\551.bmp,Good,0,test2|val,2,non lavée,767,train
+944f9e9515d958709ca0902cb7ef3bff,data\dataset_potatoes\train\Damaged\270 (2).bmp,Damaged,1,train|val,2,inconnu,892,val
+94669e709d82e60c4f450843ee884012,data\dataset_potatoes\train\Good\189 (2).bmp,Good,0,train,2,inconnu,1068,train
+94c44fcf8defdb46e6d19caa193eb9fa,data\dataset_potatoes\train\Good\156.bmp,Good,0,train,2,inconnu,770,train
+94ff7f5079ab204d25d22471c7b44c0c,data\dataset_potatoes\train\Good\52.bmp,Good,0,train,1,inconnu,771,train
+951a0bbbf8920893d8b7eae87d0f1502,data\dataset_potatoes\train\Good\370 (2).bmp,Good,0,train,2,inconnu,1242,val
+9524beefc1e8e7b186ff5a66c5c08bda,data\dataset_potatoes\train\Good\57.bmp,Good,0,train,1,inconnu,773,train
+95c142a49676bbfece3a4a945cf61773,data\dataset_potatoes\train\Good\368 (2).bmp,Good,0,train,2,inconnu,1009,train
+95f96d43fbb79762a3bf294bfbe09c08,data\dataset_potatoes\train\Good\111 (2).bmp,Good,0,train,2,inconnu,1230,val
+961d6ff6560c1818ea3b007897234888,data\dataset_potatoes\train\Good\32.bmp,Good,0,train,1,inconnu,776,val
+9621e7a603d9c8c31cd178c6a66c3efd,data\dataset_potatoes\test2\Good\369.bmp,Good,0,test2|test3,2,non lavée,777,val
+962e2f8ce1f93d8c662e576f8dfc62aa,data\dataset_potatoes\train\Good\260.bmp,Good,0,train,1,inconnu,778,train
+96733e72ad2ebbe6677c5f2282aa6b40,data\dataset_potatoes\test2\Stone\152.bmp,Stone,3,test2|test3|train|val,24,non lavée,779,train
+9681047fe14fbaba82995caa751bec06,data\dataset_potatoes\train\Good\122 (2).bmp,Good,0,train,2,inconnu,1091,train
+9694857b8103d92fc7b0840642b667c1,data\dataset_potatoes\train\Plant\221.bmp,Plant,2,train|val,2,inconnu,1288,train
+96b71868dd266492fd80c9d45bfafbbd,data\dataset_potatoes\test2\Plant\118.bmp,Plant,2,test2|train|val,20,non lavée,782,train
+972112c4e4ebb629e096b992c4998528,data\dataset_potatoes\test2\Stone\358.bmp,Stone,3,test2|test3|train|val,22,non lavée,783,val
+973788997d3fe8a67bff7ea20f1efed4,data\dataset_potatoes\test2\Damaged\109.bmp,Damaged,1,test2|train|val,8,non lavée,784,train
+974194d526afb2e399f5efc05ae1ba72,data\dataset_potatoes\test2\Good\305.bmp,Good,0,test2,1,non lavée,785,train
+97b8772c0f310adba2c074cd6907ae0e,data\dataset_potatoes\train\Good\237.bmp,Good,0,train,2,inconnu,1015,train
+97e0331df960e744da3dd0c70d851391,data\dataset_potatoes\train\Good\241.bmp,Good,0,train,1,inconnu,787,train
+9871d92b0fd55dbf6afb74e2889a5fb8,data\dataset_potatoes\train\Damaged\246 (2).bmp,Damaged,1,train,2,inconnu,788,train
+987488f95fd1b8f779569bc2b64bd655,data\dataset_potatoes\train\Good\20.bmp,Good,0,train,1,inconnu,789,train
+98a4514cbd4ffcea47c3f7fe79447dda,data\dataset_potatoes\train\Good\211 (2).bmp,Good,0,train,2,inconnu,1210,val
+98d7dacb70d80fc0c99959ff0d19e8f5,data\dataset_potatoes\test1\Good\218.bmp,Good,0,test1|test3|train,3,lavée,1202,val
+98f24f3bd5353f666280cb4b8ea47d53,data\dataset_potatoes\test1\Good\162.bmp,Good,0,test1|test3|train,3,lavée,792,test
+990f590db7b94f02af6196ebe8c11f90,data\dataset_potatoes\test1\Damaged\343.bmp,Damaged,1,test1|test3|train,3,lavée,958,train
+99181bb4de6b9a8c3498fdaa1a51273c,data\dataset_potatoes\train\Good\142.bmp,Good,0,train,2,inconnu,1058,val
+997a372c7ddc23c0c138b6fcd1df0d2d,data\dataset_potatoes\test2\Good\473.bmp,Good,0,test2,1,non lavée,795,train
+99ea66571262355a48cb8b5e368c53b5,data\dataset_potatoes\train\Damaged\124.bmp,Damaged,1,train|val,7,inconnu,796,train
+99ec4b40f40dcc169e92807e73c562f7,data\dataset_potatoes\train\Plant\36 (2).bmp,Plant,2,train,2,inconnu,1147,train
+9aadd3db04766237ad0102b638d21cba,data\dataset_potatoes\train\Good\442.bmp,Good,0,train,1,inconnu,798,test
+9ac419279f0cc8c8f1c5d32165b9bc22,data\dataset_potatoes\train\Damaged\53.bmp,Damaged,1,train|val,2,inconnu,1263,train
+9ac7ac84ecffecc16efaa0a041aa49ea,data\dataset_potatoes\train\Good\27.bmp,Good,0,train,1,inconnu,800,test
+9b0bbaa2b15f2ec859378487738d30bc,data\dataset_potatoes\train\Good\323.bmp,Good,0,train,1,inconnu,801,train
+9b1861bb9c835676ea2565dece020acf,data\dataset_potatoes\test1\Plant\31.bmp,Plant,2,test1|test3|train,3,lavée,1291,train
+9b68ff7f7f812378934e36339b9f235f,data\dataset_potatoes\train\Damaged\161 (2).bmp,Damaged,1,train,2,inconnu,1289,train
+9bd72a1652fc124dcf35a100a5582da1,data\dataset_potatoes\val\Good\335.bmp,Good,0,val,1,inconnu,804,val
+9be2983e1247847c5a86a9e84ccef594,data\dataset_potatoes\test2\Damaged\207.bmp,Damaged,1,test2|train,7,non lavée,805,train
+9c465962d924631faf6642553fa556ea,data\dataset_potatoes\test2\Good\179.bmp,Good,0,test2|test3,2,non lavée,806,train
+9c6d7051ae8e4b99e5f28f09884c5819,data\dataset_potatoes\test1\Good\378.bmp,Good,0,test1|train,2,lavée,807,train
+9c9f979ead49b8a38d509bc35fc65c0c,data\dataset_potatoes\val\Good\62.bmp,Good,0,val,1,inconnu,808,train
+9ca49b2b436404ef749be1a52d7ad7e1,data\dataset_potatoes\test1\Plant\103.bmp,Plant,2,test1|test3|val,3,lavée,1160,train
+9cd345504694050276af7576bb89f596,data\dataset_potatoes\train\Damaged\220.bmp,Damaged,1,train,2,inconnu,1225,train
+9ce4e120a55d5bbf189dd3969416eb3f,data\dataset_potatoes\train\Good\308.bmp,Good,0,train,1,inconnu,811,train
+9d10ef8d3beee98e477191e89a9d3f87,data\dataset_potatoes\train\Good\130 (2).bmp,Good,0,train,2,inconnu,1084,train
+9d2e53aa5d89abdacf5dcdfe6a90f696,data\dataset_potatoes\test2\Good\215.bmp,Good,0,test2,1,non lavée,813,train
+9d2f1f6d0f482f842e205c336bcef103,data\dataset_potatoes\test2\Good\201.bmp,Good,0,test2|test3,2,non lavée,814,test
+9d356a51e02b5753b502f8f91359e0b7,data\dataset_potatoes\test1\Damaged\232.bmp,Damaged,1,test1|train,4,lavée,815,train
+9d7bdd048c9d42e718256154108b0b6b,data\dataset_potatoes\train\Good\255.bmp,Good,0,train,1,inconnu,816,train
+9d95c803bb4ccdff5fe5c671a4e44a99,data\dataset_potatoes\train\Good\163.bmp,Good,0,train,2,inconnu,817,val
+9da59226473f5840d451448788214eab,data\dataset_potatoes\train\Stone\98 (2).bmp,Stone,3,train,1,inconnu,818,train
+9e3cd38018287b1838476a1566e51075,data\dataset_potatoes\test1\Damaged\289.bmp,Damaged,1,test1|test3|val,3,lavée,958,train
+9e7257de2edabff011a2b6e8d3adec7a,data\dataset_potatoes\test1\Plant\93.bmp,Plant,2,test1|test3|train,3,lavée,1034,train
+9e75184df172cf52676f3681cbf6e26c,data\dataset_potatoes\train\Plant\111 (2).bmp,Plant,2,train|val,2,inconnu,1247,test
+9eb0fba7f771ffcc272a5d4b93c17492,data\dataset_potatoes\test1\Plant\47.bmp,Plant,2,test1|train,2,lavée,985,train
+9ec5d7f101651f44784dda89f84302d9,data\dataset_potatoes\test2\Good\327.bmp,Good,0,test2,1,non lavée,823,train
+9edccdb48dedd9528930b8485e29060c,data\dataset_potatoes\train\Good\254 (2).bmp,Good,0,train,2,inconnu,1073,val
+9ee3c13d0d13f2e88126cd9d6db995b0,data\dataset_potatoes\val\Good\212.bmp,Good,0,val,2,inconnu,1086,test
+9eea3e6b9d1d9c7613bed43354d13b8b,data\dataset_potatoes\train\Good\261.bmp,Good,0,train,1,inconnu,826,test
+9f2f91327b2c8d0f3d0f4f1521b7a1c3,data\dataset_potatoes\train\Good\219 (2).bmp,Good,0,train,2,inconnu,827,test
+9f4043689cb252a2b5bb4a7224b465cf,data\dataset_potatoes\val\Good\465.bmp,Good,0,val,1,inconnu,828,train
+9f534a20e6477c929c79f11eaae7b317,data\dataset_potatoes\train\Damaged\124 (2).bmp,Damaged,1,train,2,inconnu,1011,train
+9f55ef10f63edb1aa7c67dd5f4048e44,data\dataset_potatoes\train\Damaged\294 (2).bmp,Damaged,1,train|val,2,inconnu,830,train
+9f7f9b92c4fbee0e4c8d37e18fe68da1,data\dataset_potatoes\test2\Good\243.bmp,Good,0,test2,1,non lavée,831,train
+9f876504f0c78fd3a994892f75e9c939,data\dataset_potatoes\train\Damaged\463 (2).bmp,Damaged,1,train,2,inconnu,1220,test
+9fd3d1d5eba1436586c151bea716b191,data\dataset_potatoes\test1\Good\302.bmp,Good,0,test1|train,2,lavée,833,train
+a0a400b99d1794a615717551acfca52b,data\dataset_potatoes\train\Good\483.bmp,Good,0,train,1,inconnu,834,train
+a0eea53e28f1ddd2ef249a41eb42bd45,data\dataset_potatoes\train\Good\119 (2).bmp,Good,0,train|val,2,inconnu,1021,val
+a154dac1d78561669cb45b0cae049be5,data\dataset_potatoes\test2\Damaged\165.bmp,Damaged,1,test2|test3|train|val,8,non lavée,836,train
+a15ce95df1cd9cbc3374c3cb7802cc95,data\dataset_potatoes\test1\Good\428.bmp,Good,0,test1|train,2,lavée,837,val
+a179b2191f464a4b1f6e35f300f104e4,data\dataset_potatoes\test1\Good\308.bmp,Good,0,test1|train,2,lavée,1238,train
+a183ddb46f194e67c92afae8abeeb6e1,data\dataset_potatoes\train\Good\334.bmp,Good,0,train,1,inconnu,839,val
+a18491b02333e4bb728b12920de34081,data\dataset_potatoes\train\Good\421.bmp,Good,0,train,1,inconnu,840,train
+a1b5ca8bc791af0764a4d57e7c53d62e,data\dataset_potatoes\train\Good\209.bmp,Good,0,train,1,inconnu,841,train
+a1b717887eb90660787307207b6225e8,data\dataset_potatoes\train\Plant\161 (2).bmp,Plant,2,train,8,inconnu,1278,train
+a1e391c22c7a3efa1858f1d4e45f27b7,data\dataset_potatoes\train\Good\296.bmp,Good,0,train|val,2,inconnu,1222,train
+a21f313d097f6d33ca8b6fe02d0ad409,data\dataset_potatoes\test2\Damaged\193.bmp,Damaged,1,test2|test3|train|val,8,non lavée,844,train
+a27050c5fce3c3666bc29d07348835ae,data\dataset_potatoes\test1\Plant\132.bmp,Plant,2,test1|val,2,lavée,1196,train
+a2918ea334b12033f6a1c353312554b8,data\dataset_potatoes\train\Good\456.bmp,Good,0,train,1,inconnu,846,train
+a2bbd77343f859b388d33d19f47e8b3c,data\dataset_potatoes\train\Good\279.bmp,Good,0,train,1,inconnu,847,train
+a2d7ed33ec72a18521417ace7e041938,data\dataset_potatoes\train\Good\573.bmp,Good,0,train|val,2,inconnu,848,train
+a2f094f69c513bdab790b251020c6688,data\dataset_potatoes\train\Good\113.bmp,Good,0,train|val,2,inconnu,913,val
+a33d9b11f3f5f2adcb33ea7867e0726b,data\dataset_potatoes\train\Good\173.bmp,Good,0,train,2,inconnu,850,train
+a342192efd5b3b2147e201eaaa180250,data\dataset_potatoes\test2\Good\341.bmp,Good,0,test2|test3,2,non lavée,851,train
+a357b5157bc5e9e5c46b2dfeb5a22f2a,data\dataset_potatoes\train\Plant\163 (2).bmp,Plant,2,train|val,8,inconnu,1292,train
+a40c7eea874b7550734edb3100c5ece7,data\dataset_potatoes\train\Good\31 (2).bmp,Good,0,train,2,inconnu,1256,train
+a4219d5784f3541bf49704f55f1e3590,data\dataset_potatoes\train\Good\93.bmp,Good,0,train,1,inconnu,854,train
+a43162fa7d3ea3bbc8d6a84597881619,data\dataset_potatoes\train\Plant\101 (2).bmp,Plant,2,train,2,inconnu,1291,train
+a4beea07d889bfd515d831487711f04d,data\dataset_potatoes\train\Good\194.bmp,Good,0,train,1,inconnu,856,train
+a528880f450303bff19eaf314bd1cb72,data\dataset_potatoes\train\Plant\22 (2).bmp,Plant,2,train|val,2,inconnu,1285,val
+a52d9dc7c3c69e40a3dab0284fbbc23e,data\dataset_potatoes\train\Good\286.bmp,Good,0,train,2,inconnu,1256,train
+a582de6f56389236e3f8d6a63aacac2c,data\dataset_potatoes\train\Good\15 (2).bmp,Good,0,train|val,2,inconnu,1287,train
+a5c4f355d618819c3e599e5d3ce73a28,data\dataset_potatoes\train\Good\298.bmp,Good,0,train,1,inconnu,860,train
+a5d308c9e563c3be309b9ce9b04112ae,data\dataset_potatoes\train\Good\398 (2).bmp,Good,0,train,2,inconnu,1205,train
+a5e92a6fe7d1f9dcdaad6ce7768b9d41,data\dataset_potatoes\test1\Damaged\249.bmp,Damaged,1,test1|train,2,lavée,862,train
+a65de31d8f2c730b056ddd3fa294525a,data\dataset_potatoes\train\Good\265 (2).bmp,Good,0,train,2,inconnu,863,train
+a662f80387289b32148d0340a8d7f41d,data\dataset_potatoes\train\Good\499 (2).bmp,Good,0,train|val,2,inconnu,1210,val
+a6bc1c719663d7d9a7995f3dffb7d2c1,data\dataset_potatoes\train\Good\368.bmp,Good,0,train,1,inconnu,865,train
+a702b180e91f8b1f153245ea8b60e2b7,data\dataset_potatoes\train\Good\273.bmp,Good,0,train,2,inconnu,1186,test
+a70dafcb9b6be2ea5c9ff9b9c4965725,data\dataset_potatoes\train\Good\211.bmp,Good,0,train,1,inconnu,867,train
+a70ea27a2b5ee51cb42dc54b0e625aa4,data\dataset_potatoes\train\Good\559 (2).bmp,Good,0,train|val,2,inconnu,1235,val
+a7ac75d0fa881c2e35b314b173136908,data\dataset_potatoes\train\Good\463.bmp,Good,0,train,1,inconnu,869,train
+a7b5e127f7939c8bcb4aa5d4258ce764,data\dataset_potatoes\train\Damaged\145.bmp,Damaged,1,train,2,inconnu,1171,test
+a7cdfa0e2d73cd2bcbc1f8d0f2b4afe7,data\dataset_potatoes\train\Damaged\115.bmp,Damaged,1,train,8,inconnu,871,train
+a813d909beeb1e0383624532b22ed958,data\dataset_potatoes\train\Good\24 (2).bmp,Good,0,train,2,inconnu,872,train
+a8c29592f2fa20cea12c3586a8a8170f,data\dataset_potatoes\train\Good\242 (2).bmp,Good,0,train,2,inconnu,1119,train
+a92ec28e07cc2c6efddd7843a60e2f85,data\dataset_potatoes\test1\Good\140.bmp,Good,0,test1|train,2,lavée,1260,val
+a96cbac1cc3001876238909d2f547e4e,data\dataset_potatoes\val\Good\302.bmp,Good,0,val,1,inconnu,875,train
+a96df326c85743f19bf58e3fa1e3516a,data\dataset_potatoes\train\Good\411.bmp,Good,0,train,2,inconnu,1104,test
+a976ee65fce4508c8734d1d8af76d96c,data\dataset_potatoes\val\Good\240.bmp,Good,0,val,1,inconnu,877,train
+a9a805a1f680eb3e710b294ac7b82f40,data\dataset_potatoes\test1\Good\386.bmp,Good,0,test1|test3|train,3,lavée,1073,val
+aa46be570ebd2ed4c8d76a75c1ee93b1,data\dataset_potatoes\train\Good\179.bmp,Good,0,train,2,inconnu,1223,test
+aaa6e85515a2270ea7cd53b618e1687e,data\dataset_potatoes\train\Plant\14.bmp,Plant,2,train,2,inconnu,1281,test
+aaf23a7f7c6bcc2cda9e12246d36e12b,data\dataset_potatoes\train\Good\478.bmp,Good,0,train,1,inconnu,881,train
+aaf970c4bee8ce23c1505e57ff882bb8,data\dataset_potatoes\val\Good\273.bmp,Good,0,val,1,inconnu,882,train
+ab36fcf39ffcedda386fd4268c3aa9d7,data\dataset_potatoes\test1\Damaged\242.bmp,Damaged,1,test1|train,4,lavée,883,train
+ac111ea1e1c1037175651458aa155f66,data\dataset_potatoes\train\Damaged\244.bmp,Damaged,1,train|val,2,inconnu,1028,val
+ac34c2484da9579a57dcc13404630b88,data\dataset_potatoes\train\Good\379.bmp,Good,0,train,1,inconnu,885,train
+ac86046be43f359555d300ab4171f3af,data\dataset_potatoes\train\Good\245.bmp,Good,0,train,1,inconnu,886,val
+ad02dd0418c23c2528f6f385e279b288,data\dataset_potatoes\train\Good\66.bmp,Good,0,train,1,inconnu,887,val
+ad1732dd7246aff8177f261ee0123d83,data\dataset_potatoes\train\Damaged\16 (2).bmp,Damaged,1,train|val,6,inconnu,1170,train
+ad18c8dee370eda378afa3c708c8ac45,data\dataset_potatoes\train\Damaged\111.bmp,Damaged,1,train,8,inconnu,889,train
+ad4e8e9aa7ad2ad0108409e8f6085cb1,data\dataset_potatoes\train\Good\141.bmp,Good,0,train,2,inconnu,890,train
+ad702cb292f1e38ce0d3f096640cb991,data\dataset_potatoes\test2\Stone\158.bmp,Stone,3,test2|test3|train|val,21,non lavée,891,train
+ad77b73838a98326c521a9d2f0c34033,data\dataset_potatoes\train\Damaged\226 (2).bmp,Damaged,1,train,2,inconnu,892,val
+ae1f1ad462b082538f5c34068f9076dd,data\dataset_potatoes\train\Good\221.bmp,Good,0,train|val,2,inconnu,951,train
+ae9a4df2d745353c5c69bbedf7e14950,data\dataset_potatoes\test1\Damaged\15.bmp,Damaged,1,test1|test3|train,7,lavée,1224,val
+aecf8dd0ab446c46e1d8bca91f3220a9,data\dataset_potatoes\train\Good\387.bmp,Good,0,train,2,inconnu,895,train
+aed1b30ceccb8f91b880e0819d53e022,data\dataset_potatoes\test2\Good\71.bmp,Good,0,test2|test3,2,non lavée,896,test
+af3d69a98e1d8bc2ada294f96a48be8a,data\dataset_potatoes\train\Good\216 (2).bmp,Good,0,train,1,inconnu,1061,train
+af4bdf47c89a0990dc631e2091c2fa6c,data\dataset_potatoes\train\Good\186.bmp,Good,0,train,1,inconnu,898,test
+af821b94fb9ef7f37142e4497a58a7d4,data\dataset_potatoes\test2\Damaged\90.bmp,Damaged,1,test2|train|val,7,non lavée,899,train
+af8364536b98ee5f7fedb1b092d61860,data\dataset_potatoes\train\Plant\150 (2).bmp,Plant,2,train,2,inconnu,1065,train
+b013bd166ee617ee409d806e4876c2fc,data\dataset_potatoes\train\Good\1 (2).bmp,Good,0,train,2,inconnu,986,train
+b02b9c0ba56d119b09e22d3483b749b4,data\dataset_potatoes\train\Plant\414 (2).bmp,Plant,2,train,2,inconnu,1281,test
+b0f925159cd9845f907f8acb967f3742,data\dataset_potatoes\test2\Stone\12.bmp,Stone,3,test2|train|val,19,non lavée,903,train
+b13bfc8c9c57274f444281c2af1250ac,data\dataset_potatoes\test1\Good\568.bmp,Good,0,test1|train,2,lavée,1190,test
+b1856c62d518911ba0cf31f69527d9c9,data\dataset_potatoes\val\Good\79.bmp,Good,0,val,1,inconnu,905,train
+b1baf7b317facd51e2044778a4628ee7,data\dataset_potatoes\train\Plant\227.bmp,Plant,2,train|val,2,inconnu,1065,train
+b213cd26951585b114c171110d403fab,data\dataset_potatoes\train\Good\80.bmp,Good,0,train,1,inconnu,907,test
+b254144f9499270e638dcfd54dc63c45,data\dataset_potatoes\train\Plant\128 (2).bmp,Plant,2,train,2,inconnu,1281,test
+b27c4625e6b8c81b4790550574c80a57,data\dataset_potatoes\train\Good\259 (2).bmp,Good,0,train|val,2,inconnu,1058,val
+b2cd56a0b2eb50cd7d21df65410390bd,data\dataset_potatoes\train\Good\525 (2).bmp,Good,0,train|val,2,inconnu,1015,train
+b2dc86b87628e6be77416f8f46f9a72e,data\dataset_potatoes\train\Good\301.bmp,Good,0,train,1,inconnu,911,train
+b2e23fdb77ebe53440c61e8462dbcb89,data\dataset_potatoes\train\Good\402.bmp,Good,0,train,1,inconnu,912,train
+b34053c88d3659d90203119449a75ed9,data\dataset_potatoes\test1\Good\358.bmp,Good,0,test1|train,2,lavée,913,val
+b36e1598121f40f097202e5dec050c4b,data\dataset_potatoes\test2\Damaged\216.bmp,Damaged,1,test2|test3|train|val,9,non lavée,914,train
+b373ac8db04f357e45c20c57fa2d4bcd,data\dataset_potatoes\test1\Good\101.bmp,Good,0,test1|test3|train,3,lavée,1202,val
+b3dce79efb20c011bd246019ce394ba9,data\dataset_potatoes\train\Good\291.bmp,Good,0,train|val,2,inconnu,1000,train
+b3faed539b5909e0deef1cb9f29a07f3,data\dataset_potatoes\train\Good\488.bmp,Good,0,train,1,inconnu,917,val
+b436db8698c25c237de328bc1c931d29,data\dataset_potatoes\train\Good\243.bmp,Good,0,train,2,inconnu,1209,val
+b44226cafbf10d63f15a647a18003538,data\dataset_potatoes\train\Good\147.bmp,Good,0,train,2,inconnu,919,val
+b451c1a1b0249b53e5095e4bd010a1fb,data\dataset_potatoes\train\Damaged\107 (2).bmp,Damaged,1,train,2,inconnu,1055,train
+b4855a17363bf07040c9cb394b6891ee,data\dataset_potatoes\train\Good\357.bmp,Good,0,train,1,inconnu,921,val
+b50098445b45b2551c9cf2eb3365d7b0,data\dataset_potatoes\train\Good\252.bmp,Good,0,train,1,inconnu,922,train
+b53b29a65e24dd1daf5d7296cf25e1d7,data\dataset_potatoes\test1\Damaged\212.bmp,Damaged,1,test1|test3|train,3,lavée,1248,test
+b54326e03a37536c1d286b75adffdeca,data\dataset_potatoes\train\Good\362.bmp,Good,0,train,1,inconnu,924,val
+b56cdebadbb375839174325a7f927bf7,data\dataset_potatoes\test1\Stone\189.bmp,Stone,3,test1|test3|train|val,18,lavée,925,test
+b58df55b9e2cdf882fa81775e786eebf,data\dataset_potatoes\train\Good\290.bmp,Good,0,train,1,inconnu,926,val
+b5d04f75aa7c850ae9a118a2fe80d7e3,data\dataset_potatoes\train\Plant\30.bmp,Plant,2,train,2,inconnu,1255,val
+b5dc489972ff6fab832fcf33c65f56c6,data\dataset_potatoes\test1\Damaged\489.bmp,Damaged,1,test1|train|val,4,lavée,1171,test
+b6459346066c9d7eef0c3be03bf7d7e3,data\dataset_potatoes\test1\Damaged\359.bmp,Damaged,1,test1|train,4,lavée,1171,test
+b652334359d312490639aea4ef23489b,data\dataset_potatoes\train\Good\315.bmp,Good,0,train,1,inconnu,930,train
+b67dc925491031db153a2a60d4e6db21,data\dataset_potatoes\test1\Good\288.bmp,Good,0,test1|test3,4,lavée,1061,train
+b68932fb521f6ea4bd1e3fbcdfa63fb4,data\dataset_potatoes\train\Good\156 (2).bmp,Good,0,train,2,inconnu,957,train
+b68f5f14460949b44b64c167d45897ea,data\dataset_potatoes\train\Plant\257 (2).bmp,Plant,2,train|val,2,inconnu,1255,val
+b6f62abd86a63431ef1f0cbbb6358589,data\dataset_potatoes\train\Damaged\110.bmp,Damaged,1,train|val,8,inconnu,934,train
+b7551ec93920a5f1e83d419e44e58fc8,data\dataset_potatoes\train\Good\321 (2).bmp,Good,0,train|val,2,inconnu,935,train
+b7ba29a3db3585a5079a8948ab3ddd72,data\dataset_potatoes\train\Good\172 (2).bmp,Good,0,train,2,inconnu,1242,val
+b7d697a56d9a8650bc635be1d236c3c8,data\dataset_potatoes\test1\Good\185.bmp,Good,0,test1|test3,4,lavée,1109,train
+b7e52e105d8078a3d42a3b169d2dfba2,data\dataset_potatoes\train\Good\17.bmp,Good,0,train,2,inconnu,938,train
+b81abf85d8909dbc04cbbc18673222b3,data\dataset_potatoes\test1\Plant\157.bmp,Plant,2,test1|test3|train,10,lavée,1278,train
+b889aa49b54c453c3fb8cfd7dc467e34,data\dataset_potatoes\test1\Plant\13.bmp,Plant,2,test1|train,2,lavée,1034,train
+b8a54e9eabc6d912cb927c5435360d10,data\dataset_potatoes\train\Good\183.bmp,Good,0,train,1,inconnu,941,train
+b8deedb2c28d03466900cac8920ed05e,data\dataset_potatoes\train\Good\165.bmp,Good,0,train,2,inconnu,1134,train
+b8fbc0b0a1ecf85b2a2894f774885da8,data\dataset_potatoes\train\Good\353.bmp,Good,0,train,1,inconnu,943,train
+b9759bca806c737846862adbe45b8e20,data\dataset_potatoes\test1\Plant\18.bmp,Plant,2,test1|test3|val,3,lavée,1269,val
+b9b2704c6d3dae5de6500cbdfebea487,data\dataset_potatoes\train\Good\144.bmp,Good,0,train,2,inconnu,945,test
+b9ba00ec430f7288fb0fc403052e4b54,data\dataset_potatoes\train\Damaged\340 (2).bmp,Damaged,1,train|val,2,inconnu,1211,train
+b9c3f9c986cbb51a17f760e0d0a17d54,data\dataset_potatoes\train\Good\349 (2).bmp,Good,0,train|val,2,inconnu,1241,train
+b9ddfce1ffea763aa85552de263ca285,data\dataset_potatoes\train\Good\407.bmp,Good,0,train,1,inconnu,948,test
+ba220d9c47959a26ad208aa0e48f6500,data\dataset_potatoes\train\Good\417.bmp,Good,0,train,2,inconnu,1256,train
+ba2df37eadb3a2ae811c0ff8fb538fe4,data\dataset_potatoes\train\Damaged\406 (2).bmp,Damaged,1,train|val,2,inconnu,1201,train
+ba6c9ce566d81a2fd17a29bc455c467b,data\dataset_potatoes\train\Good\509.bmp,Good,0,train|val,2,inconnu,951,train
+ba7b859369a745d0e4d5ef621824c98d,data\dataset_potatoes\train\Good\464.bmp,Good,0,train,1,inconnu,952,train
+ba9b45052468114bb04a8bbeaea45cea,data\dataset_potatoes\test1\Damaged\283.bmp,Damaged,1,test1|val,2,lavée,953,train
+baf787bd37f15e4c51917bfa122007b3,data\dataset_potatoes\test2\Damaged\25.bmp,Damaged,1,test2|test3|train|val,8,non lavée,954,train
+bb154147dbdae9097461da45e9b39a3f,data\dataset_potatoes\train\Damaged\131 (2).bmp,Damaged,1,train,2,inconnu,1103,train
+bb213d5756e3e9b204f2a2d89bd5d9f3,data\dataset_potatoes\test1\Good\260.bmp,Good,0,test1|test3|train,3,lavée,986,train
+bb29945166f14130e044694b74419eec,data\dataset_potatoes\train\Good\109.bmp,Good,0,train|val,2,inconnu,957,train
+bbcaf71f2a8efde9f1211d859ebbc9f2,data\dataset_potatoes\test1\Damaged\243.bmp,Damaged,1,test1|test3,3,lavée,958,train
+bc0b4c05c8edee57bfbbc6cebb43aa6f,data\dataset_potatoes\train\Good\303.bmp,Good,0,train,1,inconnu,959,train
+bc227370e32d05c7c1f614c25abdafad,data\dataset_potatoes\train\Good\76.bmp,Good,0,train,1,inconnu,960,train
+bc3f68bc958b83231bd59b422ddad6a7,data\dataset_potatoes\train\Stone\99 (2).bmp,Stone,3,train,1,inconnu,961,train
+bc5a1886acd1ead20f54d984c1bb7eca,data\dataset_potatoes\train\Damaged\142 (2).bmp,Damaged,1,train|val,4,inconnu,1132,train
+bc6f1b1f4277dc24f46361057bf0e5d0,data\dataset_potatoes\train\Good\74.bmp,Good,0,train,1,inconnu,963,train
+bca8e05fa0e279c004cf30ede7d31c18,data\dataset_potatoes\train\Good\20 (2).bmp,Good,0,train,2,inconnu,1186,test
+bced72da76079094b2d76b46bd0416cb,data\dataset_potatoes\test1\Stone\214.bmp,Stone,3,test1|test3|train|val,17,lavée,965,train
+bd2ae0d6accd53700edaacd015b8f98a,data\dataset_potatoes\val\Good\264.bmp,Good,0,val,1,inconnu,966,train
+bd3015743c1144f38c8cfa6151394ef1,data\dataset_potatoes\test1\Plant\122.bmp,Plant,2,test1|train,2,lavée,1291,train
+bd349fd444b5bbae53d1a02049751a8b,data\dataset_potatoes\test1\Good\372.bmp,Good,0,test1|val,2,lavée,1119,train
+bd3e914f523d762d97447bc6108e6fb0,data\dataset_potatoes\test2\Good\453.bmp,Good,0,test2|test3,2,non lavée,969,train
+bdfed0d0d4f1c895bd422b5f3a34a285,data\dataset_potatoes\train\Stone\97 (2).bmp,Stone,3,train,1,inconnu,970,test
+be240150b80985d590d97a54df86ab6a,data\dataset_potatoes\train\Good\274.bmp,Good,0,train,1,inconnu,971,train
+be6ca6a45f3010ce22e59be10377ce33,data\dataset_potatoes\test1\Plant\171.bmp,Plant,2,test1|test3|train,9,lavée,1292,train
+be876010af4779f9aadb9dd0c1f57a30,data\dataset_potatoes\test2\Plant\244.bmp,Plant,2,test2|test3|train|val,23,non lavée,973,val
+beb932c5f6e6a0d215a104113bd3f316,data\dataset_potatoes\train\Plant\125 (2).bmp,Plant,2,train,2,inconnu,1285,val
+bef77dd091f8a3a7c9a4d86f4c41b072,data\dataset_potatoes\train\Good\257.bmp,Good,0,train,2,inconnu,1260,val
+bf05d4a4d97a6409ccd9af48c22ef072,data\dataset_potatoes\train\Plant\403.bmp,Plant,2,train,2,inconnu,1114,test
+bf0639c8866405efb55eb633ac62a6c7,data\dataset_potatoes\train\Good\13 (2).bmp,Good,0,train,2,inconnu,1223,test
+bf42c498e55d4b053f1a59941c1e431c,data\dataset_potatoes\train\Damaged\44.bmp,Damaged,1,train,2,inconnu,1236,train
+bfab7132b2ae83d358836437673cc880,data\dataset_potatoes\train\Damaged\286.bmp,Damaged,1,train|val,2,inconnu,1211,train
+bfb48c829f7b982131317ba49f2e74e4,data\dataset_potatoes\train\Good\162.bmp,Good,0,train,2,inconnu,980,train
+bfdf7d0d09303b47068b1eeb55affdb9,data\dataset_potatoes\test2\Damaged\286.bmp,Damaged,1,test2|test3|train|val,8,non lavée,981,train
+c03b1b9ec43df33be336ae4124ca73ac,data\dataset_potatoes\train\Good\533.bmp,Good,0,train|val,2,inconnu,982,val
+c056b4a298f59e48ee8d9c49687b9f10,data\dataset_potatoes\train\Good\465.bmp,Good,0,train|val,2,inconnu,1228,test
+c0d211a0660b7d324467eed0e556c100,data\dataset_potatoes\train\Plant\146.bmp,Plant,2,train,2,inconnu,1114,test
+c0fb789539eb2d618f90a26fb36a4cd0,data\dataset_potatoes\test1\Plant\131.bmp,Plant,2,test1|test3|train,3,lavée,985,train
+c1857e544a55fb23bb782d070858c624,data\dataset_potatoes\test1\Good\73.bmp,Good,0,test1|train,2,lavée,986,train
+c19dd60e520a9846395995ab58ef210b,data\dataset_potatoes\test1\Damaged\333.bmp,Damaged,1,test1|test3|train,3,lavée,1220,test
+c2014a300373e8bb9f203d3997dfd14e,data\dataset_potatoes\val\Plant\35.bmp,Plant,2,val,2,inconnu,1196,train
+c2af586c39faa337c7382ce86bdebd4e,data\dataset_potatoes\train\Good\349.bmp,Good,0,train,1,inconnu,989,test
+c2bd1b7d5f77717c3871452073f7f30c,data\dataset_potatoes\test1\Plant\134.bmp,Plant,2,test1|train,2,lavée,1288,train
+c2d8cf7517af829a5dafdffeebaa7155,data\dataset_potatoes\train\Good\265.bmp,Good,0,train,1,inconnu,991,test
+c31253ca6736faa62077c2371409b425,data\dataset_potatoes\train\Good\262.bmp,Good,0,train,1,inconnu,992,train
+c331110390158f266cce49afde9fb551,data\dataset_potatoes\train\Good\30 (2).bmp,Good,0,train,2,inconnu,1258,train
+c342a4cab974163f72e6ffacf9f0ba49,data\dataset_potatoes\test1\Damaged\202.bmp,Damaged,1,test1|test3|train,3,lavée,1171,test
+c3a2a0b7646181d4dee99282f8b7bcb3,data\dataset_potatoes\train\Good\358.bmp,Good,0,train,1,inconnu,995,test
+c3c5ba55be01e12c0b65ca01a9bff027,data\dataset_potatoes\test1\Good\182.bmp,Good,0,test1|test3|train,3,lavée,996,train
+c4025c180b73f8eeea7dba389432cd6c,data\dataset_potatoes\train\Good\203 (2).bmp,Good,0,train,2,inconnu,1004,val
+c453f3f9c4d6ab6377c96cc363c7460f,data\dataset_potatoes\train\Good\152.bmp,Good,0,train,2,inconnu,998,train
+c4b13e571ff08de15a6c31b795dd1b2f,data\dataset_potatoes\train\Good\202.bmp,Good,0,train,1,inconnu,999,train
+c4e3d23a59cf3892d96939cfe4eb6958,data\dataset_potatoes\train\Good\342 (2).bmp,Good,0,train|val,2,inconnu,1000,train
+c5022df11f394ee91a11d3da8b74964f,data\dataset_potatoes\val\Good\68.bmp,Good,0,val,1,inconnu,1001,test
+c5cbc9209115564a71222003716c3cee,data\dataset_potatoes\train\Good\75.bmp,Good,0,train|val,2,inconnu,1007,test
+c661d6b9cbad76119317d1f15cdcf1f2,data\dataset_potatoes\test1\Plant\1.bmp,Plant,2,test1|test3|val,3,lavée,1204,train
+c668e3bf4c91b89ded9d9dd7fd5e6bca,data\dataset_potatoes\train\Good\405 (2).bmp,Good,0,train,2,inconnu,1004,val
+c6d99214302fd84533c70781645931cf,data\dataset_potatoes\test1\Damaged\209.bmp,Damaged,1,test1|train|val,4,lavée,1112,val
+c77438cb4a96071b68d6f6477a2d44a5,data\dataset_potatoes\train\Good\385.bmp,Good,0,train,1,inconnu,1006,train
+c79fcf0f728fa4e3c8e0e73dc5da2bc2,data\dataset_potatoes\test1\Good\157.bmp,Good,0,test1|train,2,lavée,1007,test
+c7b4446ea3b23c4ea6e94b1ebcca28c5,data\dataset_potatoes\train\Good\422.bmp,Good,0,train,1,inconnu,1008,val
+c7bad97825cdf7303eda5efa8342a086,data\dataset_potatoes\test1\Good\238.bmp,Good,0,test1|test3|train,3,lavée,1009,train
+c7c73cafc3d209e9e19ace8bcf1e729a,data\dataset_potatoes\test2\Stone\116.bmp,Stone,3,test2|test3|train|val,23,non lavée,1010,train
+c7da5a9e67991eb2c31786ddd62e5230,data\dataset_potatoes\test1\Damaged\469.bmp,Damaged,1,test1|train,2,lavée,1011,train
+c7f22c56569a9369d307f8bfc86e2588,data\dataset_potatoes\train\Damaged\478 (2).bmp,Damaged,1,train|val,2,inconnu,1221,val
+c80af3029b5bb3f85b11e0626fba71d9,data\dataset_potatoes\train\Stone\118 (2).bmp,Stone,3,train,1,inconnu,1013,train
+c846282dd5bbd0546db6ed47002aa696,data\dataset_potatoes\test1\Good\484.bmp,Good,0,test1|test3|train,3,lavée,1158,train
+c8aa76e94a78bdb08c806e7e2c4d06ac,data\dataset_potatoes\test1\Good\120.bmp,Good,0,test1,2,lavée,1015,train
+c948492daaf53bd3b9b28afdefb65c25,data\dataset_potatoes\test2\Plant\174.bmp,Plant,2,test2|train|val,22,non lavée,1016,train
+c96a9ba790e0eb0e52b3b2420409bbc3,data\dataset_potatoes\val\Good\38.bmp,Good,0,val,1,inconnu,1017,train
+c977afef074d33409909617c51d96428,data\dataset_potatoes\test1\Good\176.bmp,Good,0,test1|test3,3,lavée,1280,train
+c997348efdc9edecb7dce37bca03fc94,data\dataset_potatoes\test1\Plant\88.bmp,Plant,2,test1|train,2,lavée,1291,train
+c9b3c200e31bca49563c54eba58dff30,data\dataset_potatoes\train\Good\450.bmp,Good,0,train,1,inconnu,1020,test
+ca18d4c9c36544e576754c0ae4f864b6,data\dataset_potatoes\train\Good\167 (2).bmp,Good,0,train,2,inconnu,1021,val
+cb0a81f588c6ea2eaa7508bd78b9c1d8,data\dataset_potatoes\test2\Good\145.bmp,Good,0,test2|train,2,non lavée,1022,train
+cb50506b6cdbcb46b9781e9e9728b16d,data\dataset_potatoes\train\Good\486.bmp,Good,0,train,1,inconnu,1023,train
+cb7ee06cbea6b789d0daa40e882f6cfc,data\dataset_potatoes\train\Plant\424 (2).bmp,Plant,2,train|val,2,inconnu,1285,val
+cc13312a1817a1567fbfb24116c672f6,data\dataset_potatoes\train\Good\225.bmp,Good,0,train,1,inconnu,1025,val
+cc626e4ed4b780f3511afdc0cf15de78,data\dataset_potatoes\train\Good\238.bmp,Good,0,train,1,inconnu,1026,train
+cc901f258cf31b5c6db7c35e90bd4e40,data\dataset_potatoes\train\Good\374.bmp,Good,0,train,1,inconnu,1027,val
+cca2c127a73273aac5993d86e9c8f7b3,data\dataset_potatoes\train\Damaged\176 (2).bmp,Damaged,1,train,4,inconnu,1028,val
+cd1b5f05d449bb7e6b8d33209dde5bdf,data\dataset_potatoes\val\Good\123.bmp,Good,0,val,2,inconnu,1242,val
+cd3c8ae65654f21ac5e23a0108029a26,data\dataset_potatoes\train\Good\80 (2).bmp,Good,0,train|val,2,inconnu,1149,test
+cd7ae878b7e6cfa58bdab34e727d896a,data\dataset_potatoes\test2\Plant\104.bmp,Plant,2,test2|test3|train|val,23,non lavée,1031,train
+cdd2f3743db58561596f952b6929b503,data\dataset_potatoes\test2\Damaged\342.bmp,Damaged,1,test2|test3|train|val,9,non lavée,1032,train
+cdd3a19d518cd77b9311ce83c51b6faa,data\dataset_potatoes\val\Good\400.bmp,Good,0,val,1,inconnu,1033,train
+cdec6c517d973edef593bb466e86cb3c,data\dataset_potatoes\train\Plant\24 (2).bmp,Plant,2,train,2,inconnu,1034,train
+cdf74e97e568a080ca38f5e4893cc1a6,data\dataset_potatoes\train\Damaged\118.bmp,Damaged,1,train,2,inconnu,1220,test
+ce46ccace75634879848382b236e751b,data\dataset_potatoes\train\Damaged\464 (2).bmp,Damaged,1,train,2,inconnu,1275,train
+ce530a2317e46aa8605127dbcdce8dad,data\dataset_potatoes\train\Damaged\40 (2).bmp,Damaged,1,train,2,inconnu,1055,train
+ceefd32be5efba8eb3c92f8eccc6ee30,data\dataset_potatoes\train\Good\414.bmp,Good,0,train,1,inconnu,1038,train
+cf6916b3fd2ce82f32480e6ac067cf69,data\dataset_potatoes\train\Good\470.bmp,Good,0,train,1,inconnu,1039,train
+cf7b7a3fc2d2a37e53f7dc2523fff118,data\dataset_potatoes\test2\Good\299.bmp,Good,0,test2|test3,2,non lavée,1040,train
+cf947c1378efe951b21b4ec825e16413,data\dataset_potatoes\test2\Good\5.bmp,Good,0,test2|test3,2,non lavée,1041,train
+cf9946d27a9a8c51a766b24b79fd71ce,data\dataset_potatoes\train\Plant\104.bmp,Plant,2,train,2,inconnu,1114,test
+cfc7be98807ef7cdc1a5a478dea97569,data\dataset_potatoes\test2\Good\487.bmp,Good,0,test2|test3,2,non lavée,1043,train
+cfeca1fdb3e6ff294dd6b9e12489ded2,data\dataset_potatoes\train\Good\283.bmp,Good,0,train,1,inconnu,1044,train
+cffca065bebf49843ba25068c8a83978,data\dataset_potatoes\train\Good\424.bmp,Good,0,train,1,inconnu,1045,train
+d030c2deb304cceffb186005ede18536,data\dataset_potatoes\train\Good\346 (2).bmp,Good,0,train,2,inconnu,1199,train
+d04156aadfb9bf8c1abbae1b9f6e012d,data\dataset_potatoes\train\Good\3 (2).bmp,Good,0,train,2,inconnu,1086,test
+d044faa3dac05034de7375e1dcddc8e8,data\dataset_potatoes\train\Plant\393 (2).bmp,Plant,2,train,2,inconnu,1291,train
+d0a5c64dc74db2f4af936ebacd2adfac,data\dataset_potatoes\train\Good\244.bmp,Good,0,train,1,inconnu,1049,train
+d0adf7835721e85d456fa6a669b80d86,data\dataset_potatoes\train\Good\477.bmp,Good,0,train,1,inconnu,1050,train
+d0b559c56383537f5e254dfa9bd70d91,data\dataset_potatoes\test2\Good\25.bmp,Good,0,test2|test3,2,non lavée,1051,train
+d0f84321d21e7c23f02d80d7a5720cbc,data\dataset_potatoes\train\Good\267.bmp,Good,0,train,1,inconnu,1052,train
+d124985187067cd5caf1fbb6dc36c536,data\dataset_potatoes\train\Damaged\210 (2).bmp,Damaged,1,train|val,4,inconnu,1132,train
+d152a93a2f20a914955b62aff8ad5b22,data\dataset_potatoes\test1\Stone\314.bmp,Stone,3,test1|train|val,16,lavée,1081,train
+d1a4f2e12dc753fe4c8d935d342492ed,data\dataset_potatoes\train\Damaged\320 (2).bmp,Damaged,1,train|val,2,inconnu,1055,train
+d1c8d302221f022493496f649098e9c1,data\dataset_potatoes\val\Good\306.bmp,Good,0,val,1,inconnu,1056,train
+d1d5bf48178d257c5c2ba3505c13a53d,data\dataset_potatoes\train\Good\569.bmp,Good,0,train|val,2,inconnu,1057,train
+d255dc3f055ab12b315d46173ddf728d,data\dataset_potatoes\train\Good\193.bmp,Good,0,train,2,inconnu,1058,val
+d25b7452f5f21942640cd10d2990eb5a,data\dataset_potatoes\train\Good\154.bmp,Good,0,train|val,2,inconnu,1059,test
+d25eb6d9b8f59e4593af98953a70825b,data\dataset_potatoes\test1\Damaged\439.bmp,Damaged,1,test1|test3|train,5,lavée,1156,train
+d28e377eb5e4d76f230694e528777ee1,data\dataset_potatoes\train\Good\419 (2).bmp,Good,0,train|val,2,inconnu,1061,train
+d291941e704eba59eb1b21493393c620,data\dataset_potatoes\train\Good\372.bmp,Good,0,train,1,inconnu,1062,val
+d2933734fc036434c339f58e9ba36910,data\dataset_potatoes\train\Good\432.bmp,Good,0,train,1,inconnu,1063,test
+d2b69f91597ae35c1362753f58bf38bf,data\dataset_potatoes\test1\Plant\38.bmp,Plant,2,test1|test3|train,3,lavée,1065,train
+d2d2ce316fac1d41fe35302d186d1461,data\dataset_potatoes\train\Plant\401 (2).bmp,Plant,2,train,2,inconnu,1065,train
+d3041284fa63f228189491886bebe1a8,data\dataset_potatoes\test1\Damaged\372.bmp,Damaged,1,test1|test3|train,3,lavée,1171,test
+d33d1c86e328f58a04f62d552419b2da,data\dataset_potatoes\train\Good\60.bmp,Good,0,train,1,inconnu,1067,train
+d3607dca6ebe128fc0286b2de4219a2b,data\dataset_potatoes\train\Good\139.bmp,Good,0,train,2,inconnu,1068,train
+d3ada25a004d8ee6e09a9bff8e8166e6,data\dataset_potatoes\train\Good\248 (2).bmp,Good,0,train,2,inconnu,1069,train
+d3d53a24731fab49f4eb0a3c058f9f65,data\dataset_potatoes\train\Plant\421 (2).bmp,Plant,2,train,2,inconnu,1204,train
+d3d9f4cd9f3c79d3c735e33fd4165389,data\dataset_potatoes\train\Good\320.bmp,Good,0,train,1,inconnu,1071,train
+d403cc8090ccd28867a83b11a27a9c33,data\dataset_potatoes\train\Plant\126 (2).bmp,Plant,2,train,2,inconnu,1087,val
+d418d8ba5e537241e9d32e84aaa49bec,data\dataset_potatoes\train\Good\542 (2).bmp,Good,0,train|val,2,inconnu,1073,val
+d4530244f80f6a609fa196dad310d42b,data\dataset_potatoes\test2\Damaged\314.bmp,Damaged,1,test2|train,7,non lavée,1074,train
+d467811a1e1993bb35ffc352b251d6e7,data\dataset_potatoes\test2\Damaged\118.bmp,Damaged,1,test2|train|val,8,non lavée,1075,train
+d4947e3e714f830fd15e35600e1cfde5,data\dataset_potatoes\train\Good\186 (2).bmp,Good,0,train,2,inconnu,1218,train
+d4eac5a0f4f0e323fe8a3b3d7494058f,data\dataset_potatoes\train\Good\382 (2).bmp,Good,0,train,2,inconnu,1077,train
+d5037da44e57e4d10b13571ab8a95109,data\dataset_potatoes\val\Good\322.bmp,Good,0,val,1,inconnu,1078,train
+d591586722e5577779fc3cc36e34ab28,data\dataset_potatoes\test1\Good\126.bmp,Good,0,test1|train,2,lavée,1209,val
+d5a85d47c8d8b95a63550a451d3721cc,data\dataset_potatoes\test2\Plant\188.bmp,Plant,2,test2|train|val,20,non lavée,1080,train
+d5b8f7f087ab86c1ee91fc9efdeeacb9,data\dataset_potatoes\test1\Stone\324.bmp,Stone,3,test1|test3|train|val,18,lavée,1081,train
+d60330e9be602548c495d3c55ae459c0,data\dataset_potatoes\train\Good\50.bmp,Good,0,train,1,inconnu,1082,train
+d632002be493bd0ab6381e54336c4494,data\dataset_potatoes\train\Plant\367.bmp,Plant,2,train,2,inconnu,1160,train
+d6a174c0b90d3332eefcc9a0252696a2,data\dataset_potatoes\train\Good\379 (2).bmp,Good,0,train,2,inconnu,1084,train
+d6bdd3146a64298d4941bc9f8f00fdb8,data\dataset_potatoes\train\Good\476.bmp,Good,0,train,1,inconnu,1085,train
+d7108cc58690182bd52ba8cf3e17409c,data\dataset_potatoes\train\Good\284 (2).bmp,Good,0,train|val,2,inconnu,1086,test
+d722a9344f465672ce2ded07b88d4ab9,data\dataset_potatoes\train\Plant\12 (2).bmp,Plant,2,train|val,2,inconnu,1087,val
+d72fdd4c15a58b21382470392ee08033,data\dataset_potatoes\test2\Damaged\11.bmp,Damaged,1,test2|test3|train|val,8,non lavée,1088,train
+d758bb52b13157a936af167aa5ee0c2e,data\dataset_potatoes\val\Damaged\458.bmp,Damaged,1,val,2,inconnu,1289,train
+d760a39f147ac9e6acc61c8a376dcbd3,data\dataset_potatoes\train\Good\172.bmp,Good,0,train,2,inconnu,1090,val
+d7b217c48b885222925cd0059e63ac48,data\dataset_potatoes\test1\Good\171.bmp,Good,0,test1|train,2,lavée,1091,train
+d7c8ba6a8e505862327cf12ea1091a41,data\dataset_potatoes\test2\Plant\375.bmp,Plant,2,test2|test3|train|val,19,non lavée,1092,train
+d7df01bfd6edcba130dd3eecbb1937cf,data\dataset_potatoes\test1\Good\134.bmp,Good,0,test1|val,2,lavée,1093,train
+d859b144bf3a6c802e1c238811da5b27,data\dataset_potatoes\train\Damaged\236 (2).bmp,Damaged,1,train,2,inconnu,1275,train
+d8840ba1317c2968e72fb2b0b9e132d5,data\dataset_potatoes\train\Damaged\122.bmp,Damaged,1,train,2,inconnu,1095,train
+d8840f8e21d72aa80fd5e6a979b4a8c0,data\dataset_potatoes\train\Good\332.bmp,Good,0,train,1,inconnu,1096,test
+d92ae33ac7388e23633732937d6a069d,data\dataset_potatoes\test2\Damaged\123.bmp,Damaged,1,test2|test3|train|val,8,non lavée,1097,test
+d949cfa5588e00a74eb7520be040812a,data\dataset_potatoes\train\Good\112.bmp,Good,0,train,2,inconnu,1098,train
+d9936858b886c62d1346096e687110ce,data\dataset_potatoes\train\Damaged\205 (2).bmp,Damaged,1,train,4,inconnu,1099,train
+d9c5cd5fbe9e4cb3dea00d08213f5c43,data\dataset_potatoes\train\Good\460.bmp,Good,0,train,1,inconnu,1100,test
+d9d78000351dc7276bd7545db60e4346,data\dataset_potatoes\train\Good\209 (2).bmp,Good,0,train,2,inconnu,1104,test
+d9f77353833366ffba5366f2e602cd98,data\dataset_potatoes\train\Good\34.bmp,Good,0,train,1,inconnu,1102,test
+da06af74792a77037ecbe1edd4d6086c,data\dataset_potatoes\train\Damaged\181 (2).bmp,Damaged,1,train,2,inconnu,1103,train
+da0ff1e89d90efd11e44afa3de303960,data\dataset_potatoes\train\Good\27 (2).bmp,Good,0,train|val,2,inconnu,1104,test
+da453e82dec2e1c897239d3d7d1e5498,data\dataset_potatoes\test2\Damaged\160.bmp,Damaged,1,test2|train|val,8,non lavée,1105,train
+daab4164a40a442c6b8f01189a24f13a,data\dataset_potatoes\train\Good\300.bmp,Good,0,train,1,inconnu,1106,train
+dad276134fd0bda2f0dd92d931b1028d,data\dataset_potatoes\test1\Damaged\303.bmp,Damaged,1,test1|train,2,lavée,1170,train
+dad5df50b3007ae110363da7c93747e6,data\dataset_potatoes\test2\Damaged\496.bmp,Damaged,1,test2|test3|train|val,8,non lavée,1108,test
+dafbfa335ac5265acf0829f90ceff258,data\dataset_potatoes\train\Good\135 (2).bmp,Good,0,train,2,inconnu,1109,train
+db1a59299e7ac00b0179f0580527fd45,data\dataset_potatoes\train\Good\205.bmp,Good,0,train,1,inconnu,1110,train
+db3f349dec008eb4ee167f4f131fa346,data\dataset_potatoes\train\Good\355.bmp,Good,0,train,2,inconnu,1230,val
+db445fd383ac83369392c323175e874c,data\dataset_potatoes\train\Damaged\258.bmp,Damaged,1,train|val,4,inconnu,1112,val
+db55a39e1177313fd609b73fa96ed451,data\dataset_potatoes\train\Good\88.bmp,Good,0,train,1,inconnu,1113,train
+db64f32669e5aefad4c21d1352693c1b,data\dataset_potatoes\train\Plant\139.bmp,Plant,2,train,2,inconnu,1114,test
+db7eab46218c2603c6ba0e3496ef8000,data\dataset_potatoes\test2\Good\515.bmp,Good,0,test2|train,2,non lavée,1115,train
+dba72850b4917ca99f6d442f94f25b49,data\dataset_potatoes\test1\Stone\229.bmp,Stone,3,test1|train|val,16,lavée,1116,train
+dbd56405566d0292a755f41dc9a1047e,data\dataset_potatoes\test1\Plant\57.bmp,Plant,2,test1|test3|train,3,lavée,1139,train
+dbf5ce2387b913b810ce553b82923823,data\dataset_potatoes\test1\Damaged\332.bmp,Damaged,1,test1|train|val,6,lavée,1279,test
+dc5d5daecaa12afbe7863ae64d61e47a,data\dataset_potatoes\test1\Good\448.bmp,Good,0,test1|train,2,lavée,1119,train
+dcd68f95abbce6c191007eb600d3ec45,data\dataset_potatoes\train\Damaged\159.bmp,Damaged,1,train|val,8,inconnu,1120,train
+dcecb40c8126e0fec3829218a33486b2,data\dataset_potatoes\train\Good\309 (2).bmp,Good,0,train|val,2,inconnu,1134,train
+dd389456b66ac77ff78cb92138e9056c,data\dataset_potatoes\test2\Good\417.bmp,Good,0,test2|test3,2,non lavée,1122,train
+dd443cb2e02b5788808a48de79de4d62,data\dataset_potatoes\train\Damaged\39.bmp,Damaged,1,train,2,inconnu,1123,train
+de00d282abbcd8c69a84dc8320cda2cf,data\dataset_potatoes\val\Good\224.bmp,Good,0,val,1,inconnu,1124,val
+de062c2421374f2150356f130acc13f2,data\dataset_potatoes\train\Good\98.bmp,Good,0,train,1,inconnu,1125,test
+de66448bf780bb652867143d03f25362,data\dataset_potatoes\train\Good\35.bmp,Good,0,train|val,2,inconnu,1202,val
+de8b33f05c32a7c9ac44b7dc955c70a5,data\dataset_potatoes\test2\Good\319.bmp,Good,0,test2|test3,2,non lavée,1127,train
+dea59e0eaf9bcc5e8d560d98f5a93a32,data\dataset_potatoes\test1\Stone\179.bmp,Stone,3,test1|train|val,16,lavée,1128,train
+df5c5259faa7780e837d4128ae17da5a,data\dataset_potatoes\train\Plant\423.bmp,Plant,2,train,2,inconnu,1247,test
+dfb2b5571b2e919973abc1efe3ed4f59,data\dataset_potatoes\test1\Damaged\399.bmp,Damaged,1,test1|train,2,lavée,1130,train
+dfd9647a7a4e94d11bcf4e13439de8f4,data\dataset_potatoes\val\Good\469.bmp,Good,0,val,1,inconnu,1131,test
+e00277879aa7e10a57ecbbb72f43ddd9,data\dataset_potatoes\train\Damaged\506 (2).bmp,Damaged,1,train,2,inconnu,1132,train
+e01a78004decea51030665d257e3298f,data\dataset_potatoes\train\Plant\10 (2).bmp,Plant,2,train,2,inconnu,1247,test
+e1021005cb2e97404cc3a753b24d461f,data\dataset_potatoes\train\Good\117.bmp,Good,0,train,2,inconnu,1134,train
+e13d884269bef8b88c55b5a51e58a5fe,data\dataset_potatoes\train\Good\410.bmp,Good,0,train,1,inconnu,1135,test
+e14b07c78be285003aaacb0a5ca0db73,data\dataset_potatoes\test2\Good\85.bmp,Good,0,test2|test3,2,non lavée,1136,train
+e15a19e46412773ad3ee3ec7f22735ba,data\dataset_potatoes\train\Good\144 (2).bmp,Good,0,train,2,inconnu,1137,val
+e187b25e5976d0bc9e34a0a641eb72a3,data\dataset_potatoes\val\Good\166.bmp,Good,0,val,2,inconnu,1138,train
+e193ee2032f04c37aad23ae8380c70d6,data\dataset_potatoes\train\Plant\373 (2).bmp,Plant,2,train|val,2,inconnu,1139,train
+e19744fcfb775e3c8f588cb9582a8f5f,data\dataset_potatoes\test2\Damaged\328.bmp,Damaged,1,test2|train,7,non lavée,1140,train
+e25a7737e06e294bfe9a0678a6efc28f,data\dataset_potatoes\train\Plant\411 (2).bmp,Plant,2,train,2,inconnu,1231,train
+e2903fe86c285873f704e79d3c0be9c8,data\dataset_potatoes\train\Stone\100.bmp,Stone,3,train,1,inconnu,1142,test
+e2bf76cf60c0e3239e4c729dd1716f2e,data\dataset_potatoes\train\Stone\102.bmp,Stone,3,train,1,inconnu,1143,val
+e2c653ea7d36df6b6a92d96869823c62,data\dataset_potatoes\train\Good\178 (2).bmp,Good,0,train,2,inconnu,1144,train
+e2c67cf7a1022034661640f954818460,data\dataset_potatoes\train\Good\101.bmp,Good,0,train,2,inconnu,1145,train
+e2f3ac4a6938a833480be34b4198a978,data\dataset_potatoes\train\Good\223.bmp,Good,0,train,1,inconnu,1146,val
+e32bd7cfadb0b5f273da9756d02c890a,data\dataset_potatoes\train\Plant\148 (2).bmp,Plant,2,train,2,inconnu,1147,train
+e32fe613d28f74ecd6e5889d66cc3649,data\dataset_potatoes\val\Good\269.bmp,Good,0,val,1,inconnu,1148,train
+e3588111328099d5b54e463a4adfbba0,data\dataset_potatoes\train\Good\268 (2).bmp,Good,0,train,2,inconnu,1149,test
+e35eb753e32a09cd16b7f83ceb9c4f27,data\dataset_potatoes\train\Good\282 (2).bmp,Good,0,train,2,inconnu,1195,train
+e366028b17c1a390a8074e480de11521,data\dataset_potatoes\train\Good\287.bmp,Good,0,train,1,inconnu,1151,train
+e396e6dc9e0852f73abecd6248162e4e,data\dataset_potatoes\val\Good\436.bmp,Good,0,val,1,inconnu,1152,train
+e3b66ba9ab8af0ce15d461a3f5d4f690,data\dataset_potatoes\train\Good\21.bmp,Good,0,train,1,inconnu,1153,train
+e3d92ac5301aa6b4b28b125e97a22340,data\dataset_potatoes\train\Good\164 (2).bmp,Good,0,train,2,inconnu,1238,train
+e3e1209af74c5903db8715491625f2aa,data\dataset_potatoes\test2\Damaged\235.bmp,Damaged,1,test2|test3|train|val,9,non lavée,1155,train
+e49839e61c65ef1af73a45ff9cb6f235,data\dataset_potatoes\train\Damaged\384.bmp,Damaged,1,train|val,2,inconnu,1156,train
+e4ee1ae60b00658c13bc38420c00a1b4,data\dataset_potatoes\train\Good\77.bmp,Good,0,train,1,inconnu,1157,test
+e54b2941d6ed481feb62a6cb40bad90a,data\dataset_potatoes\train\Good\275 (2).bmp,Good,0,train,2,inconnu,1158,train
+e54da423a44b68924ba8208c07e2b622,data\dataset_potatoes\val\Good\86.bmp,Good,0,val,1,inconnu,1159,val
+e575128255b43fee75cf957485c60919,data\dataset_potatoes\train\Plant\138 (2).bmp,Plant,2,train,2,inconnu,1160,train
+e5d9f932255db93dd24d35d80883bfb3,data\dataset_potatoes\train\Damaged\287.bmp,Damaged,1,train|val,8,inconnu,1161,val
+e618d0ed7d26ce43c43c042431eb358d,data\dataset_potatoes\train\Good\242.bmp,Good,0,train,1,inconnu,1162,train
+e625eeca2f98d4438fe8542e3a2e0a97,data\dataset_potatoes\train\Good\65.bmp,Good,0,train,1,inconnu,1163,train
+e663ca39d44392b16b9cdf3569ef90b4,data\dataset_potatoes\val\Good\256.bmp,Good,0,val,1,inconnu,1164,train
+e681d727f3e0fd557ea9a44489b84fb2,data\dataset_potatoes\train\Good\43.bmp,Good,0,train,1,inconnu,1165,val
+e6aa34b1642c4d841bcba2f6453f422f,data\dataset_potatoes\train\Plant\32.bmp,Plant,2,train,2,inconnu,1288,train
+e6c2efa97bc1c567f5a9cd4b668215e6,data\dataset_potatoes\train\Good\29.bmp,Good,0,train,1,inconnu,1167,train
+e6fec0f10d7977461dfe7c524b46f392,data\dataset_potatoes\test2\Plant\263.bmp,Plant,2,test2|test3|train|val,23,non lavée,1168,train
+e717a2f091b86d91017c835adb85092c,data\dataset_potatoes\train\Plant\20.bmp,Plant,2,train,2,inconnu,1204,train
+e79364a2ab7b58667e6d402a5cff35be,data\dataset_potatoes\train\Damaged\256 (2).bmp,Damaged,1,train,2,inconnu,1170,train
+e7b93b881313aa5faaa31d6b216067cc,data\dataset_potatoes\test1\Damaged\85.bmp,Damaged,1,test1|train|val,4,lavée,1171,test
+e7dc8632fe1cffced71ad904ceca8505,data\dataset_potatoes\test2\Good\523.bmp,Good,0,test2|test3|train,3,non lavée,1172,val
+e7dc937f8a74ffb9ec53137d2456a105,data\dataset_potatoes\train\Plant\2 (2).bmp,Plant,2,train,2,inconnu,1291,train
+e7e0fc842141acd0dec7067400ad1f3d,data\dataset_potatoes\train\Plant\381 (2).bmp,Plant,2,train,2,inconnu,1247,test
+e87134cdc9f1edb40c688c65f47b7b87,data\dataset_potatoes\train\Good\352.bmp,Good,0,train,1,inconnu,1175,train
+e8798231434def584d9b93c33f16ac1e,data\dataset_potatoes\test2\Good\333.bmp,Good,0,test2,1,non lavée,1176,train
+e888977ba8cb16bbee58ec9a15a0245c,data\dataset_potatoes\test2\Good\355.bmp,Good,0,test2,1,non lavée,1177,test
+e8a5ed7a2e202e8a20dc8625f53058f0,data\dataset_potatoes\test2\Damaged\319.bmp,Damaged,1,test2|train,7,non lavée,1178,train
+e8f253c5ebcb7a41466c5cf8f939ac97,data\dataset_potatoes\train\Good\392.bmp,Good,0,train,1,inconnu,1179,train
+e8ff60c6320cb933064b661071d43497,data\dataset_potatoes\test2\Good\529.bmp,Good,0,test2|test3|train,3,non lavée,1180,val
+e92bdae5ad988d6e5217356028acdf1f,data\dataset_potatoes\val\Good\416.bmp,Good,0,val,1,inconnu,1181,train
+e9434f6fcb7e8a598d134102feb46cc5,data\dataset_potatoes\val\Good\289.bmp,Good,0,val,1,inconnu,1182,train
+e9b0f99995a5e58ebddfb7e10355a221,data\dataset_potatoes\test1\Plant\177.bmp,Plant,2,test1|test3|train|val,9,lavée,1293,train
+e9c243d856d05a0891e1628dad1073a5,data\dataset_potatoes\test2\Good\33.bmp,Good,0,test2|test3,2,non lavée,1184,train
+ea08a29d9b3370fd36aebfe1f66f4a5c,data\dataset_potatoes\test2\Damaged\188.bmp,Damaged,1,test2|train|val,7,non lavée,1185,test
+ea130185206a6bfe6ae9cabc1ecbbeff,data\dataset_potatoes\train\Good\202 (2).bmp,Good,0,train,2,inconnu,1186,test
+ea5bd89697b495811be5941aca04be3e,data\dataset_potatoes\test2\Plant\146.bmp,Plant,2,test2|test3|train|val,24,non lavée,1187,train
+eab355906524105d5b33fa84023217a7,data\dataset_potatoes\train\Good\248.bmp,Good,0,train,1,inconnu,1188,train
+eadfe617d3b18803f7fc560dba0ad4ec,data\dataset_potatoes\test2\Stone\110.bmp,Stone,3,test2|test3|train|val,22,non lavée,1189,train
+eb11b3803f96fa14602305f1ee034616,data\dataset_potatoes\train\Good\410 (2).bmp,Good,0,train,2,inconnu,1190,test
+eb65617d7fa034dbe226a416312047eb,data\dataset_potatoes\train\Damaged\160.bmp,Damaged,1,train,2,inconnu,1191,train
+eb711e0fa3db0f15349b8343f6960afa,data\dataset_potatoes\test1\Plant\69.bmp,Plant,2,test1|train,2,lavée,1231,train
+ebe3a5067b5b614abeb79f2e1315b94f,data\dataset_potatoes\train\Good\295.bmp,Good,0,train,1,inconnu,1193,train
+ec04acc67c4f6141ad3f3c470029e6de,data\dataset_potatoes\val\Good\449.bmp,Good,0,val,1,inconnu,1194,train
+ec1509eccf62df78fae627922f0ab6c4,data\dataset_potatoes\test1\Good\210.bmp,Good,0,test1|test3|train,3,lavée,1195,train
+ec1ddcef1337ec1cdeaf32995803355f,data\dataset_potatoes\train\Plant\263.bmp,Plant,2,train|val,2,inconnu,1196,train
+ec1f2aaf991c848e1f1b671ce8abc276,data\dataset_potatoes\train\Good\42.bmp,Good,0,train,1,inconnu,1197,train
+ec6591c19974c2366511f55ebc18846d,data\dataset_potatoes\train\Damaged\201.bmp,Damaged,1,train,7,inconnu,1198,val
+ecb636466cdc2ab3083116338ce0664b,data\dataset_potatoes\train\Good\150 (2).bmp,Good,0,train,2,inconnu,1199,train
+ecfdb3379d9401fab83c7e5592c288e2,data\dataset_potatoes\train\Good\484.bmp,Good,0,train,1,inconnu,1200,train
+ed4977f03d8cbdd9b2abf1885db556f1,data\dataset_potatoes\train\Damaged\114 (2).bmp,Damaged,1,train,2,inconnu,1201,train
+ed49f11d0c393820820e12a5594b7152,data\dataset_potatoes\test1\Good\148.bmp,Good,0,test1|train,2,lavée,1202,val
+ed6cd34d45e566ceeaa1932eaa6d6840,data\dataset_potatoes\test2\Damaged\137.bmp,Damaged,1,test2|test3|train,8,non lavée,1203,train
+ed8812e9b12bf2925907fd21f71e83e3,data\dataset_potatoes\train\Plant\109.bmp,Plant,2,train,2,inconnu,1204,train
+ed94cbfdda76afe811a645e1c1d2397b,data\dataset_potatoes\train\Good\17 (2).bmp,Good,0,train,2,inconnu,1205,train
+ed9d886da5e6ae965af38902d0d428bd,data\dataset_potatoes\train\Good\206.bmp,Good,0,train,1,inconnu,1206,train
+edc0a8f9115ac75339d2bcf2d8f02b1a,data\dataset_potatoes\train\Good\23 (2).bmp,Good,0,train,2,inconnu,1207,val
+ee1174d4b5757b14a9a73637dd7e39a8,data\dataset_potatoes\test2\Good\431.bmp,Good,0,test2|test3,2,non lavée,1208,test
+eed58b9e2ac66220f47092d3af8c028e,data\dataset_potatoes\train\Good\373 (2).bmp,Good,0,train,2,inconnu,1209,val
+ef52897d2bf70e84002fd754de1a818d,data\dataset_potatoes\train\Good\29 (2).bmp,Good,0,train,2,inconnu,1210,val
+ef54fccea3ab8152efd82f52d051fd07,data\dataset_potatoes\train\Damaged\240 (2).bmp,Damaged,1,train,2,inconnu,1211,train
+efbc672965c9484f10d66f6879added5,data\dataset_potatoes\train\Good\161.bmp,Good,0,train,2,inconnu,1212,train
+f00257368ce988ee123bf2a70145ed36,data\dataset_potatoes\test2\Damaged\384.bmp,Damaged,1,test2|train|val,7,non lavée,1213,test
+f08d7d91a34c319fc84bf84ce200df55,data\dataset_potatoes\train\Stone\103 (2).bmp,Stone,3,train,1,inconnu,1214,train
+f094a57e00d4ef23d3ffc503ebea06f4,data\dataset_potatoes\val\Good\198.bmp,Good,0,val,1,inconnu,1215,train
+f09791de65ac928bd0376bc2a94a8f25,data\dataset_potatoes\train\Good\127.bmp,Good,0,train,2,inconnu,1280,train
+f0bc86dd0a7bf00a24a9d168e41a1702,data\dataset_potatoes\test2\Good\459.bmp,Good,0,test2|test3,2,non lavée,1217,train
+f0dfc33b56d7dd0f6d8c38976acb5af8,data\dataset_potatoes\test1\Good\330.bmp,Good,0,test1|test3|train,3,lavée,1218,train
+f0e25e73f4cfcabf2a204c38968a7d11,data\dataset_potatoes\train\Damaged\206 (2).bmp,Damaged,1,train|val,4,inconnu,1279,test
+f12f7697af9e0d40d104c0a7ab1c79de,data\dataset_potatoes\train\Damaged\235.bmp,Damaged,1,train,2,inconnu,1220,test
+f150d7c13c08c9890bd84f79236f5c12,data\dataset_potatoes\train\Damaged\250 (2).bmp,Damaged,1,train|val,2,inconnu,1221,val
+f15f1bf90798f43a23b3b2234ba3f637,data\dataset_potatoes\train\Good\39.bmp,Good,0,train|val,2,inconnu,1222,train
+f17b1be6ff686917b9b0855a9fc783be,data\dataset_potatoes\train\Good\377 (2).bmp,Good,0,train,2,inconnu,1223,test
+f204e992e37e4ff6d9aa5d93b41fcb13,data\dataset_potatoes\test1\Damaged\302.bmp,Damaged,1,test1|test3|train,7,lavée,1224,val
+f20d128d574863607ae370f59931ce98,data\dataset_potatoes\train\Damaged\150 (2).bmp,Damaged,1,train,2,inconnu,1225,train
+f20f4d995524f534313cbebd15b30ae9,data\dataset_potatoes\test2\Stone\284.bmp,Stone,3,test2|test3|train|val,22,non lavée,1226,train
+f275f1555e05713943fc30687b30aa4e,data\dataset_potatoes\test2\Good\445.bmp,Good,0,test2,1,non lavée,1227,test
+f282fda92a975d0c82a01b1f6b6f10fa,data\dataset_potatoes\test1\Good\546.bmp,Good,0,test1|train,2,lavée,1228,test
+f2975e2aa9db13469fb90a200df647a5,data\dataset_potatoes\train\Good\87.bmp,Good,0,train,1,inconnu,1229,train
+f2f1ba5b4fdedadd1449d43db886d131,data\dataset_potatoes\val\Good\159.bmp,Good,0,val,2,inconnu,1230,val
+f31db036798e5b62f64001f276478e8d,data\dataset_potatoes\train\Plant\406 (2).bmp,Plant,2,train,2,inconnu,1231,train
+f3334a2616d8f1c699f66efa1a8db265,data\dataset_potatoes\test2\Good\89.bmp,Good,0,test2|test3,2,non lavée,1232,val
+f3436aea181c0c993df2b51437242792,data\dataset_potatoes\test2\Damaged\221.bmp,Damaged,1,test2|test3|train|val,9,non lavée,1233,test
+f38a1e32c2fd4da2fa8e6f5bb1405ed8,data\dataset_potatoes\train\Damaged\126.bmp,Damaged,1,train|val,7,inconnu,1234,val
+f395b8c702ad0731f1fe5c9df1f294d3,data\dataset_potatoes\train\Good\389.bmp,Good,0,train|val,2,inconnu,1235,val
+f3ec0923ae341f6ee871c195236356f4,data\dataset_potatoes\train\Damaged\228 (2).bmp,Damaged,1,train,2,inconnu,1236,train
+f4005b5c4d95369157e42c7f9b438d6e,data\dataset_potatoes\test2\Good\263.bmp,Good,0,test2,1,non lavée,1237,train
+f4e2853e11ca488b398c794df4c636f3,data\dataset_potatoes\train\Good\438 (2).bmp,Good,0,train|val,2,inconnu,1238,train
+f53b1143293901a0c05e86918771a6fc,data\dataset_potatoes\train\Good\554.bmp,Good,0,train|val,2,inconnu,1239,train
+f55a30835f9e160c0e4105e825d85f04,data\dataset_potatoes\train\Damaged\167 (2).bmp,Damaged,1,train,2,inconnu,1275,train
+f56121f009f0fc7db1e90919e4d4c60f,data\dataset_potatoes\train\Good\427 (2).bmp,Good,0,train|val,2,inconnu,1241,train
+f57d05f9c8b0a057a32a236e109d480a,data\dataset_potatoes\test1\Good\316.bmp,Good,0,test1|test3|train,3,lavée,1242,val
+f5879c3d0af06c48ee1e7678e1020a97,data\dataset_potatoes\val\Good\338.bmp,Good,0,val,1,inconnu,1243,test
+f58ea7157fb3db832383e440df11bb5d,data\dataset_potatoes\test1\Damaged\282.bmp,Damaged,1,test1|train,4,lavée,1248,test
+f5a8db71ce0a7beed9336ae8e307adb8,data\dataset_potatoes\train\Good\393.bmp,Good,0,train,1,inconnu,1245,train
+f5c9fa250990ac7f5ac2920bf050761c,data\dataset_potatoes\test2\Damaged\487.bmp,Damaged,1,test2|train|val,7,non lavée,1246,train
+f5fb1624c7afd1eb8f238f33bcbd01f8,data\dataset_potatoes\test1\Plant\78.bmp,Plant,2,test1|test3|train,3,lavée,1247,test
+f6080f06860717fbd1e1045b87956046,data\dataset_potatoes\train\Damaged\335.bmp,Damaged,1,train|val,2,inconnu,1248,test
+f6685c4fc82ca298dacd27a6705c8675,data\dataset_potatoes\test1\Damaged\272.bmp,Damaged,1,test1|test3|train,3,lavée,1249,train
+f69f2708c0460b210596847edf14ff1d,data\dataset_potatoes\test2\Damaged\72.bmp,Damaged,1,test2|test3|train|val,8,non lavée,1250,val
+f6cb913821e81446cb896bc4d37f4a33,data\dataset_potatoes\train\Plant\382 (2).bmp,Plant,2,train|val,2,inconnu,1285,val
+f6f7d5ae47effa2059624059745d6c9d,data\dataset_potatoes\train\Good\341.bmp,Good,0,train|val,2,inconnu,1252,train
+f70a9ad4eb448be38ea2429b583e9612,data\dataset_potatoes\val\Good\280.bmp,Good,0,val,1,inconnu,1253,val
+f77c5ca3980a4e57ca77f2a6d0ee0399,data\dataset_potatoes\test2\Plant\123.bmp,Plant,2,test2|test3|train|val,25,non lavée,1254,train
+f7b3fe330e64ab326f72bdef0768691a,data\dataset_potatoes\train\Plant\100.bmp,Plant,2,train,2,inconnu,1255,val
+f7d6947d09239289dcb5b1b332a249b0,data\dataset_potatoes\test1\Good\574.bmp,Good,0,test1|test3|train,3,lavée,1256,train
+f7e11c51f7f7a5b31f1f810b0091031d,data\dataset_potatoes\test2\Damaged\263.bmp,Damaged,1,test2|train,7,non lavée,1257,train
+f8019df84eda217cbd6f5d5e114a4014,data\dataset_potatoes\test1\Good\213.bmp,Good,0,test1|test3|train,3,lavée,1258,train
+f806ead87acf4e6182da4bbebde18d1d,data\dataset_potatoes\train\Good\259.bmp,Good,0,train,1,inconnu,1259,train
+f809dafdfd65fbae78601caeb0aba203,data\dataset_potatoes\test1\Good\70.bmp,Good,0,test1|test3|train,3,lavée,1260,val
+f881cf5d2bbf66b851e27d5a288cf789,data\dataset_potatoes\train\Damaged\19.bmp,Damaged,1,train,7,inconnu,1261,train
+f9148281a6025d9ccdc925162e07b750,data\dataset_potatoes\train\Good\488 (2).bmp,Good,0,train|val,2,inconnu,1262,train
+f930738d959fc7c4111a74fbcef7fef3,data\dataset_potatoes\train\Damaged\238 (2).bmp,Damaged,1,train,2,inconnu,1263,train
+f93e594d10e0ca37a35f8d986d4c8e97,data\dataset_potatoes\train\Good\428.bmp,Good,0,train,1,inconnu,1264,val
+f9a6d5841b733b84980672f327c766c7,data\dataset_potatoes\train\Damaged\181.bmp,Damaged,1,train|val,7,inconnu,1265,train
+fa00579c21baedf69d2aff0a560ed40d,data\dataset_potatoes\train\Good\466.bmp,Good,0,train,1,inconnu,1266,test
+fa0d97c0f053f9eb2864bbc39c1a3393,data\dataset_potatoes\val\Good\55.bmp,Good,0,val,1,inconnu,1267,val
+fa1801c0db14429da0e3daf82e523de8,data\dataset_potatoes\train\Plant\284 (2).bmp,Plant,2,train|val,2,inconnu,1268,train
+facef28aa2ebd8e0a12b31b6218e0787,data\dataset_potatoes\train\Plant\119.bmp,Plant,2,train,2,inconnu,1269,val
+fb53b1e4a7ce9167d1e8fdb25190cccb,data\dataset_potatoes\train\Good\143.bmp,Good,0,train,2,inconnu,1270,train
+fb577fe1fec656c7558fef6cd35e8e61,data\dataset_potatoes\train\Good\14.bmp,Good,0,train|val,2,inconnu,1271,train
+fb932f6baff7eb76e5897ad0992bce83,data\dataset_potatoes\test2\Damaged\34.bmp,Damaged,1,test2|test3|train,9,non lavée,1272,test
+fbf52cf6617d90c76b43ce09f0d1e255,data\dataset_potatoes\test2\Damaged\468.bmp,Damaged,1,test2|test3|train,8,non lavée,1273,train
+fc42db598cc657b5558d3fb10eae404f,data\dataset_potatoes\train\Good\44.bmp,Good,0,train,1,inconnu,1274,val
+fc748a36a9075c2a078f222ee16c56d4,data\dataset_potatoes\train\Damaged\119 (2).bmp,Damaged,1,train|val,2,inconnu,1275,train
+fc79167f8fd48ab236c54fc7b49bb7ee,data\dataset_potatoes\test2\Good\95.bmp,Good,0,test2,1,non lavée,1276,train
+fc993a1139e6f3203cdcd62382fdf258,data\dataset_potatoes\train\Good\427.bmp,Good,0,train,1,inconnu,1277,train
+fccda8e901898c9c42cf1c70c49d68f3,data\dataset_potatoes\test1\Plant\178.bmp,Plant,2,test1|test3|train|val,9,lavée,1278,train
+fcddf08fbfeab95694fee43dac7f2484,data\dataset_potatoes\train\Damaged\24 (2).bmp,Damaged,1,train,4,inconnu,1279,test
+fd09796c42ebce39e67bd94a106cfa47,data\dataset_potatoes\test1\Good\59.bmp,Good,0,test1|train,2,lavée,1280,train
+fd259ff1759c6e86cad5f543365cba99,data\dataset_potatoes\train\Plant\385 (2).bmp,Plant,2,train,2,inconnu,1281,test
+fd324f67c273954940f7f39dcf7dc74c,data\dataset_potatoes\val\Good\107.bmp,Good,0,val,2,inconnu,1282,train
+fdab28b5ca95494dbb4ac170024e081e,data\dataset_potatoes\train\Good\56.bmp,Good,0,train,1,inconnu,1283,train
+fdc19676dc68256cedd1ca064b06e77a,data\dataset_potatoes\train\Good\338.bmp,Good,0,train|val,2,inconnu,1284,val
+fdc3b7159f902485df4d978f3476a61e,data\dataset_potatoes\train\Plant\232 (2).bmp,Plant,2,train|val,2,inconnu,1285,val
+fdc4deca9589afbcefdf2e89adb1f3b4,data\dataset_potatoes\train\Good\12 (2).bmp,Good,0,train,2,inconnu,1286,train
+fdf70db96f0083227e5c0c6c5d054ac3,data\dataset_potatoes\test1\Good\266.bmp,Good,0,test1|train,2,lavée,1287,train
+fe0a4c9a463acb0783cfad0ebc70dc6c,data\dataset_potatoes\train\Plant\64.bmp,Plant,2,train|val,2,inconnu,1288,train
+fe3351a28ffa17f9cc473c1049944258,data\dataset_potatoes\train\Damaged\230.bmp,Damaged,1,train,2,inconnu,1289,train
+ff31c7327c79f8492edbbaebc9a79504,data\dataset_potatoes\train\Good\309.bmp,Good,0,train,1,inconnu,1290,train
+ff3598d62d86575446f0246a79540738,data\dataset_potatoes\train\Plant\136 (2).bmp,Plant,2,train,2,inconnu,1291,train
+ff8fec7fc213be2241b02e568720b013,data\dataset_potatoes\test1\Plant\168.bmp,Plant,2,test1|test3|train,9,lavée,1292,train
+fffc014760bc8ebce45958a05d831061,data\dataset_potatoes\test1\Plant\172.bmp,Plant,2,test1|train|val,8,lavée,1293,train
