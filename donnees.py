@@ -13,6 +13,7 @@ import pandas as pd
 import torch
 from PIL import Image
 from sklearn.model_selection import train_test_split
+from torch.utils.data import Dataset
 from torchvision.transforms import v2 as T
 
 CLASSES = ["Good", "Damaged", "Plant", "Stone"]
@@ -28,8 +29,13 @@ class Config:
     split: tuple = (0.70, 0.15, 0.15)
     phash_threshold: int = 2
 
-    img_size_cnn: int = 64
-    img_size_tl: int = 128
+    img_size: int = 64
+
+    batch_size: int = 64
+    patience: int = 10      
+    epochs: int = 40
+    lr: float = 1e-3
+    cv_folds: int = 5
 
 
     def __post_init__(self):
@@ -75,6 +81,17 @@ def get_image(path):
 def eval_transform(size):
     return T.Compose([T.ToImage(), T.ToDtype(torch.float32, scale=True),
                       T.Resize((size, size), antialias=True), T.Normalize(IMAGENET_MEAN, IMAGENET_STD)])
+
+
+class PotatoDataset(Dataset):
+    def __init__(self, frame, transform):
+        self.paths, self.y, self.t = list(frame.path), list(frame.y), transform
+
+    def __len__(self):
+        return len(self.paths)
+
+    def __getitem__(self, i):
+        return self.t(get_image(self.paths[i])), self.y[i]
 
 
 def save_mosaic(path, paths_by_row, titles, n=10, title=None):
@@ -240,3 +257,7 @@ def run(cfg):
     print("\nDécoupage enregistré :", cfg.split_csv)
     print(pd.crosstab(uniq.split, uniq.classe, margins=True).loc[["train", "val", "test", "All"], CLASSES + ["All"]])
     return uniq
+
+
+if __name__ == "__main__":
+    run(Config())
