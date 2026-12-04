@@ -6,5 +6,13 @@
     "img_size": 64,
     "f1_val": 0.8332624953548866,
     "meilleure_epoque": 28
+  },
+  "resnet18": {
+    "type": "torch",
+    "fichier": "resnet18.ts.pt",
+    "onnx": null,
+    "img_size": 128,
+    "f1_val": 0.9224963715529754,
+    "meilleure_epoque": 16
   }
 }
