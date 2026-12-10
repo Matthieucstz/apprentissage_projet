@@ -1,0 +1,14 @@
+fichier,vrai,SmallCNN (recadree),ResNet-18 (recadree),SmallCNN (entiere),ResNet-18 (entiere),SmallCNN (couleurs),ResNet-18 (couleurs)
+IMG_0252.jpeg,Good,Stone,Damaged,Stone,Damaged,Damaged,Good
+IMG_0253.jpeg,Good,Stone,Damaged,Stone,Damaged,Stone,Good
+IMG_0254.jpeg,Good,Stone,Damaged,Damaged,Damaged,Stone,Good
+IMG_0255.jpeg,Good,Stone,Good,Damaged,Good,Stone,Good
+IMG_0256.jpeg,Good,Stone,Damaged,Damaged,Damaged,Stone,Good
+IMG_0257.jpeg,Good,Damaged,Damaged,Damaged,Damaged,Stone,Good
+IMG_0258.jpeg,Good,Stone,Damaged,Damaged,Damaged,Stone,Damaged
+IMG_0259.jpeg,Good,Stone,Damaged,Stone,Damaged,Stone,Good
+IMG_0260.jpeg,Damaged,Stone,Damaged,Stone,Damaged,Stone,Damaged
+IMG_0261.jpeg,Damaged,Stone,Damaged,Stone,Damaged,Stone,Damaged
+IMG_0262.jpeg,Plant,Damaged,Damaged,Damaged,Damaged,Damaged,Plant
+IMG_0263.jpeg,Plant,Stone,Stone,Damaged,Damaged,Stone,Plant
+IMG_0264.jpeg,Plant,Damaged,Damaged,Damaged,Damaged,Damaged,Plant

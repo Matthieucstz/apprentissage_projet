@@ -1,0 +1,259 @@
+{
+  "SmallCNN / objet seul / recadree": {
+    "correctes": 0,
+    "total": 13,
+    "accuracy": 0.0,
+    "f1_macro_3_classes": 0.0,
+    "confusion": [
+      [
+        0,
+        1,
+        0,
+        7
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "ResNet-18 / objet seul / recadree": {
+    "correctes": 3,
+    "total": 13,
+    "accuracy": 0.23076923076923078,
+    "f1_macro_3_classes": 0.17663817663817663,
+    "confusion": [
+      [
+        1,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "SmallCNN / objet seul / entiere": {
+    "correctes": 0,
+    "total": 13,
+    "accuracy": 0.0,
+    "f1_macro_3_classes": 0.0,
+    "confusion": [
+      [
+        0,
+        5,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "ResNet-18 / objet seul / entiere": {
+    "correctes": 3,
+    "total": 13,
+    "accuracy": 0.23076923076923078,
+    "f1_macro_3_classes": 0.1693121693121693,
+    "confusion": [
+      [
+        1,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "SmallCNN / objet seul / couleurs": {
+    "correctes": 0,
+    "total": 13,
+    "accuracy": 0.0,
+    "f1_macro_3_classes": 0.0,
+    "confusion": [
+      [
+        0,
+        1,
+        0,
+        7
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "ResNet-18 / objet seul / couleurs": {
+    "correctes": 12,
+    "total": 13,
+    "accuracy": 0.9230769230769231,
+    "f1_macro_3_classes": 0.9111111111111111,
+    "confusion": [
+      [
+        7,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "SmallCNN / scenes": {
+    "objets": 81,
+    "groupe_correct": 26,
+    "accuracy_groupe": 0.32098765432098764,
+    "repartition": {
+      "pomme de terre": {
+        "Stone": 40,
+        "Damaged": 15,
+        "Good": 9
+      },
+      "plante": {
+        "Damaged": 11,
+        "Stone": 4,
+        "Plant": 2
+      }
+    }
+  },
+  "ResNet-18 / scenes": {
+    "objets": 81,
+    "groupe_correct": 70,
+    "accuracy_groupe": 0.8641975308641975,
+    "repartition": {
+      "pomme de terre": {
+        "Damaged": 46,
+        "Good": 18
+      },
+      "plante": {
+        "Damaged": 9,
+        "Plant": 6,
+        "Stone": 2
+      }
+    }
+  },
+  "SmallCNN (couleurs) / scenes": {
+    "objets": 81,
+    "groupe_correct": 65,
+    "accuracy_groupe": 0.8024691358024691,
+    "repartition": {
+      "pomme de terre": {
+        "Good": 36,
+        "Damaged": 26,
+        "Stone": 2
+      },
+      "plante": {
+        "Damaged": 11,
+        "Plant": 3,
+        "Stone": 3
+      }
+    }
+  },
+  "ResNet-18 (couleurs) / scenes": {
+    "objets": 81,
+    "groupe_correct": 77,
+    "accuracy_groupe": 0.9506172839506173,
+    "repartition": {
+      "pomme de terre": {
+        "Good": 51,
+        "Damaged": 9,
+        "Plant": 4
+      },
+      "plante": {
+        "Plant": 17
+      }
+    }
+  }
+}

@@ -1,0 +1,100 @@
+Couleur moyenne du dataset (RGB) : [82.4 81.7 73.8] écart-type : [29.8 26.7 25.1]
+      fichier    vrai SmallCNN (recadree) ResNet-18 (recadree) SmallCNN (entiere) ResNet-18 (entiere) SmallCNN (couleurs) ResNet-18 (couleurs)
+IMG_0252.jpeg    Good               Stone              Damaged              Stone             Damaged             Damaged                 Good
+IMG_0253.jpeg    Good               Stone              Damaged              Stone             Damaged               Stone                 Good
+IMG_0254.jpeg    Good               Stone              Damaged            Damaged             Damaged               Stone                 Good
+IMG_0255.jpeg    Good               Stone                 Good            Damaged                Good               Stone                 Good
+IMG_0256.jpeg    Good               Stone              Damaged            Damaged             Damaged               Stone                 Good
+IMG_0257.jpeg    Good             Damaged              Damaged            Damaged             Damaged               Stone                 Good
+IMG_0258.jpeg    Good               Stone              Damaged            Damaged             Damaged               Stone              Damaged
+IMG_0259.jpeg    Good               Stone              Damaged              Stone             Damaged               Stone                 Good
+IMG_0260.jpeg Damaged               Stone              Damaged              Stone             Damaged               Stone              Damaged
+IMG_0261.jpeg Damaged               Stone              Damaged              Stone             Damaged               Stone              Damaged
+IMG_0262.jpeg   Plant             Damaged              Damaged            Damaged             Damaged             Damaged                Plant
+IMG_0263.jpeg   Plant               Stone                Stone            Damaged             Damaged               Stone                Plant
+IMG_0264.jpeg   Plant             Damaged              Damaged            Damaged             Damaged             Damaged                Plant
+
+81 objets détectés dans les scènes : {'pomme de terre': 64, 'plante': 17}
+
+SmallCNN : prédictions par groupe réel
+ SmallCNN        Damaged  Good  Plant  Stone
+groupe_vrai                                
+plante               11     0      2      4
+pomme de terre       15     9      0     40
+
+ResNet-18 : prédictions par groupe réel
+ ResNet-18       Damaged  Good  Plant  Stone
+groupe_vrai                                
+plante                9     0      6      2
+pomme de terre       46    18      0      0
+
+SmallCNN (couleurs) : prédictions par groupe réel
+ SmallCNN (couleurs)  Damaged  Good  Plant  Stone
+groupe_vrai                                     
+plante                    11     0      3      3
+pomme de terre            26    36      0      2
+
+ResNet-18 (couleurs) : prédictions par groupe réel
+ ResNet-18 (couleurs)  Damaged  Good  Plant
+groupe_vrai                               
+plante                      0     0     17
+pomme de terre              9    51      4
+
+ {
+ "SmallCNN / objet seul / recadree": {
+  "correctes": 0,
+  "total": 13,
+  "accuracy": 0.0,
+  "f1_macro_3_classes": 0.0
+ },
+ "ResNet-18 / objet seul / recadree": {
+  "correctes": 3,
+  "total": 13,
+  "accuracy": 0.23076923076923078,
+  "f1_macro_3_classes": 0.17663817663817663
+ },
+ "SmallCNN / objet seul / entiere": {
+  "correctes": 0,
+  "total": 13,
+  "accuracy": 0.0,
+  "f1_macro_3_classes": 0.0
+ },
+ "ResNet-18 / objet seul / entiere": {
+  "correctes": 3,
+  "total": 13,
+  "accuracy": 0.23076923076923078,
+  "f1_macro_3_classes": 0.1693121693121693
+ },
+ "SmallCNN / objet seul / couleurs": {
+  "correctes": 0,
+  "total": 13,
+  "accuracy": 0.0,
+  "f1_macro_3_classes": 0.0
+ },
+ "ResNet-18 / objet seul / couleurs": {
+  "correctes": 12,
+  "total": 13,
+  "accuracy": 0.9230769230769231,
+  "f1_macro_3_classes": 0.9111111111111111
+ },
+ "SmallCNN / scenes": {
+  "objets": 81,
+  "groupe_correct": 26,
+  "accuracy_groupe": 0.32098765432098764
+ },
+ "ResNet-18 / scenes": {
+  "objets": 81,
+  "groupe_correct": 70,
+  "accuracy_groupe": 0.8641975308641975
+ },
+ "SmallCNN (couleurs) / scenes": {
+  "objets": 81,
+  "groupe_correct": 65,
+  "accuracy_groupe": 0.8024691358024691
+ },
+ "ResNet-18 (couleurs) / scenes": {
+  "objets": 81,
+  "groupe_correct": 77,
+  "accuracy_groupe": 0.9506172839506173
+ }
+}
