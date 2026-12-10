@@ -71,7 +71,7 @@ L'objectif de ce projet est de développer et de comparer des modèles capables 
 
 Nous comparons un réseau de neurones convolutif (CNN) entraîné à partir de zéro avec un ResNet-18 préentraîné sur ImageNet, que nous affinons sur nos données.
 
-Avant l'entraînement, nous analysons et nettoyons les données. Cette étape s'est révélée décisive : le jeu de données contient un très grand nombre de doublons, présents à la fois dans l'ensemble d'entraînement et dans les ensembles de test officiels. Nous évaluons ensuite les modèles sur un découpage sans fuite de données, puis sur nos propres photos de pommes de terre.
+Avant l'entraînement, nous analysons et nettoyons les données. Cette étape s'est révélée décisive : le jeu de données contient un très grand nombre de doublons, présents à la fois dans l'ensemble d'entraînement et dans les ensembles de test officiels. Nous évaluons ensuite les modèles sur un découpage sans fuite de données, puis sur nos propres photos de pommes de terre, prises dans des conditions très différentes.
 
 = Présentation et analyse du Potatoes Dataset
 
@@ -402,12 +402,104 @@ Le ResNet-18 semble donc mieux exploiter les détails de texture qui distinguent
 
 Pour un producteur, les deux types d'erreurs n'ont pas le même coût. Une pomme de terre abîmée classée comme saine est envoyée à la vente, alors qu'une pomme de terre saine classée comme abîmée est simplement écartée. Le ResNet-18 commet moins d'erreurs du premier type (9 contre 14), mais davantage du second (19 contre 10). Selon le coût de chaque erreur, on pourrait ajuster le seuil de décision entre ces deux classes.
 
-== Généralisation sur les photographies personnelles
+= Tests sur nos photographies personnelles
 
-// À compléter : résultats des deux modèles sur les photos de data/dataset_potatoes/patates_personnelles/
-#highlight[(À compléter : résultats des modèles sur nos photos personnelles.)]
+== Présentation des photos
 
-Nous avons pris 20 photos de pommes de terre avec un téléphone (`data/dataset_potatoes/patates_personnelles/`). Ces photos sont très différentes des images du Potatoes Dataset : leur résolution est de 4 032 × 3 024 pixels, l'éclairage et le fond sont ceux d'une cuisine, et l'objet ne remplit pas tout le cadre. Pour les soumettre à nos modèles, il faut les recadrer autour de la pomme de terre puis les réduire, ce qui change fortement leur aspect. Nous nous attendons donc à un décalage de domaine important.
+Pour vérifier si nos modèles fonctionnent hors du Potatoes Dataset, nous avons pris 20 photos avec un téléphone (`data/dataset_potatoes/patates_personnelles/`). Elles sont très différentes des images d'entraînement : leur résolution est d'au moins 4 032 × 3 024 pixels, elles sont prises dans une cuisine sur un plan de travail sombre, avec l'éclairage de la pièce, et nos pommes de terre sont lavées et bien plus claires que celles du tapis de tri. Les résidus végétaux sont des feuilles de salade, beaucoup plus claires que des fanes de pomme de terre. Nous n'avons pas de pierres.
+
+Les photos sont de deux types :
+
+- *13 photos d'un seul objet* : 10 pommes de terre et 3 feuilles de salade. Nous les avons étiquetées nous-mêmes (`etiquettes.csv`) : 8 pommes de terre saines, 2 abîmées (zones abîmées bien visibles) et 3 _Plant_. Les pommes de terre qui ont seulement des germes ont été considérées comme saines.
+- *7 scènes à plusieurs objets*, qui mélangent pommes de terre et feuilles de salade, de 3 à une trentaine d'objets.
+
+== Mise en forme des photos
+
+Nos modèles ont appris à classer une imagette de 50 × 50 pixels centrée sur un seul objet. Le script `evaluer_photos_perso.py` remet donc nos photos dans ce format :
+
++ *Détection* : le plan de travail est sombre et peu saturé. Les objets sont donc repérés par un seuillage de la saturation et de la luminosité, puis séparés selon leur teinte : jaune-brun pour les pommes de terre, vert pour les feuilles. Dans les scènes, les pommes de terre qui se touchent sont séparées à l'aide des maxima de la transformée de distance.
++ *Recadrage* : chaque objet est recadré dans un carré un peu plus grand que lui, comme dans le dataset, puis réduit à 50 × 50 pixels.
++ *Classification* : l'imagette suit ensuite exactement le même prétraitement que les images de test.
+
+Dans les scènes, nous ne pouvons pas dire pour chaque tubercule s'il est sain ou abîmé. Nous évaluons donc seulement si l'objet est classé dans le bon _groupe_ : pomme de terre (_Good_ ou _Damaged_), plante (_Plant_) ou pierre (_Stone_). Ce groupe vient de la couleur de l'objet lors de la détection, et nous l'avons vérifié à l'œil sur un échantillon d'imagettes. La détection trouve 81 objets : 64 pommes de terre et 17 feuilles.
+
+== Résultats bruts
+
+#figure(
+  image("images/perso_objets_seuls.png", width: 100%),
+  caption: [Imagettes 50 × 50 obtenues à partir des 13 photos d'un seul objet, avec la classe réelle et les prédictions des deux modèles.],
+) <fig-perso-seuls>
+
+Sur les photos d'un seul objet, les résultats sont très mauvais (@tab-perso-seuls). Notre CNN ne reconnaît aucune des 13 photos : il classe 10 objets comme des pierres. Le ResNet-18 n'en reconnaît que 3 : il classe presque toutes les pommes de terre saines comme abîmées, et aucune feuille de salade comme une plante. Utiliser la photo entière, sans recadrage, ne change rien.
+
+Sur les scènes, le ResNet-18 place 70 objets sur 81 (86 %) dans le bon groupe (@tab-perso-scenes). Ce score cache cependant le même problème : 46 des 64 pommes de terre sont classées comme abîmées, et seules 6 feuilles sur 17 sont reconnues comme des plantes. Notre CNN, lui, ne place que 26 objets sur 81 dans le bon groupe, car il classe 40 pommes de terre comme des pierres.
+
+== Ajustement des couleurs
+
+Les imagettes de la @fig-perso-seuls sont nettement plus claires, plus jaunes et plus contrastées que celles du dataset (@fig-exemples). La couleur moyenne des images d'entraînement est un gris sombre, légèrement bleuté (environ 82, 82 et 74 sur 255 pour le rouge, le vert et le bleu).
+
+Pour tester si cette différence de couleur explique les erreurs, nous avons ajouté une étape simple. Pour chaque imagette, et pour chaque canal de couleur, nous ramenons la moyenne et l'écart-type des pixels à ceux des images d'entraînement. Cette correction n'utilise aucune étiquette, et elle pourrait être appliquée à n'importe quelle nouvelle image.
+
+#figure(
+  image("images/perso_objets_seuls_couleurs.png", width: 100%),
+  caption: [Les mêmes imagettes après ajustement des couleurs, avec les nouvelles prédictions.],
+) <fig-perso-couleurs>
+
+#figure(
+  table(
+    columns: (2.2fr, 1fr, 1fr),
+    align: (left, center, center),
+    inset: 7pt,
+
+    table.header([*Variante (13 photos)*], [*CNN*], [*ResNet-18*]),
+
+    [Photo entière réduite à 50 × 50], [0 / 13], [3 / 13],
+    [Objet recadré], [0 / 13], [3 / 13],
+    [Objet recadré, couleurs ajustées], [0 / 13], [*12 / 13*],
+  ),
+  caption: [Photos d'un seul objet correctement classées (4 classes).],
+) <tab-perso-seuls>
+
+#figure(
+  table(
+    columns: (2.2fr, 1fr, 1fr),
+    align: (left, center, center),
+    inset: 7pt,
+
+    table.header([*Variante (81 objets)*], [*CNN*], [*ResNet-18*]),
+
+    [Couleurs d'origine], [26 (32 %)], [70 (86 %)],
+    [Couleurs ajustées], [65 (80 %)], [*77 (95 %)*],
+  ),
+  caption: [Objets des scènes classés dans le bon groupe (pomme de terre, plante ou pierre).],
+) <tab-perso-scenes>
+
+L'effet est spectaculaire pour le ResNet-18. Il reconnaît 12 photos sur 13 : les 3 feuilles de salade, les 2 pommes de terre abîmées et 7 des 8 pommes de terre saines. Dans les scènes, il classe désormais les 17 feuilles comme des plantes, et 60 des 64 pommes de terre comme saines ou abîmées. Sur la scène de la @fig-perso-scene, il signale même comme abîmée la seule pomme de terre qui présente une zone abîmée bien visible.
+
+#figure(
+  grid(
+    columns: (1fr, 1fr),
+    gutter: 8pt,
+    image("images/perso_scene_0267_brut.png", width: 100%),
+    image("images/perso_scene_0267_couleurs.png", width: 100%),
+  ),
+  caption: [Prédictions du ResNet-18 sur une scène, avant (à gauche) et après (à droite) l'ajustement des couleurs. La couleur de chaque cadre indique la classe prédite.],
+) <fig-perso-scene>
+
+Notre CNN profite beaucoup moins de cet ajustement. Dans les scènes, il reconnaît désormais presque toutes les pommes de terre (62 sur 64), mais seulement 3 feuilles sur 17. Sur les photos d'un seul objet, il continue de tout classer comme des pierres ou des pommes de terre abîmées. Une hypothèse est que ces photos contiennent, dans le bas du cadre, l'ombre du téléphone et un reflet blanc sur le plan de travail, qui n'existent pas dans le dataset.
+
+== Interprétation
+
+Ces tests montrent un décalage de domaine important : sans adaptation, aucun de nos deux modèles n'est utilisable sur des photos prises dans d'autres conditions. La couleur et la luminosité en sont la cause principale, puisqu'une simple correction des couleurs suffit à rendre le ResNet-18 presque toujours correct.
+
+Les caractéristiques apprises sur ImageNet rendent le ResNet-18 plus robuste que notre CNN, à condition que les couleurs soient proches de celles de l'entraînement. Notre CNN, entraîné uniquement sur 869 imagettes du tapis de tri, semble s'appuyer sur des indices propres à ce tapis, qui ne se retrouvent pas dans nos photos.
+
+Ces résultats restent à nuancer :
+
+- L'échantillon est très petit : 13 photos d'un seul objet, dont seulement 2 pommes de terre abîmées. Une photo représente 7.7 points d'exactitude.
+- Les étiquettes ont été attribuées par nous, à l'œil. La limite entre une pomme de terre saine et une pomme de terre abîmée est parfois discutable.
+- Dans les scènes, seul le groupe est évalué, et la détection n'est pas parfaite : certains cadres de feuilles contiennent aussi une pomme de terre, et quelques objets collés sont mal séparés.
+- Nous avons essayé une seule correction des couleurs, choisie avant de voir ses résultats, mais nous l'avons évaluée sur ces mêmes 20 photos. Il faudrait la confirmer sur de nouvelles photos.
 
 = Difficultés rencontrées et ajustements
 
@@ -434,7 +526,7 @@ Nos modèles ont été entraînés sur des images prises par une seule caméra i
 - *Une seule face visible* : la caméra ne voit qu'une face de l'objet. Un défaut situé sur la face cachée ne peut pas être détecté.
 - *Objets voisins* : un autre objet apparaît souvent sur les bords de l'image. Le modèle peut s'appuyer en partie sur cet objet plutôt que sur l'objet central.
 - *Défauts de petite taille* : à 50 × 50 pixels, une petite tache ou une entaille ne couvre que quelques pixels. Ces défauts sont difficiles à distinguer d'une trace de terre.
-- *Changement de conditions* : une autre caméra, un autre éclairage ou une autre variété de pomme de terre peut faire chuter les performances, comme le suggèrent nos photos personnelles.
+- *Changement de conditions* : une autre caméra, un autre éclairage ou une autre variété de pomme de terre peut faire chuter les performances. Nos photos personnelles le montrent : sans ajustement des couleurs, nos deux modèles se trompent sur presque toutes les photos d'un seul objet.
 
 Notre protocole limite aussi la portée de nos conclusions :
 
@@ -451,4 +543,6 @@ L'analyse des données a été l'étape la plus importante. Le Potatoes Dataset 
 
 Sur ce découpage, notre CNN atteint 80.5 % d'exactitude et un F1-score macro de 0.741. Le ResNet-18 affiné atteint 84.9 % d'exactitude et un F1-score macro de 0.871. Le préentraînement améliore surtout la reconnaissance des classes difficiles et minoritaires : les pommes de terre abîmées et les pierres. La distinction entre pommes de terre saines et abîmées reste cependant la principale source d'erreurs pour les deux modèles.
 
-Pour aller plus loin, il faudrait enrichir le jeu de données avec davantage d'objets distincts, en particulier des pierres et des pommes de terre abîmées, et utiliser plusieurs vues de chaque objet pour voir toutes ses faces. Une validation croisée permettrait aussi de mesurer plus finement l'écart entre les deux modèles.
+Sur nos photos personnelles, prises dans une cuisine, les deux modèles échouent presque complètement : le ResNet-18 ne reconnaît que 3 photos d'un seul objet sur 13, et notre CNN aucune. Cet échec vient surtout de la différence de couleurs. En ramenant les couleurs de chaque imagette à celles du dataset, le ResNet-18 reconnaît 12 photos sur 13, et place 95 % des objets de nos scènes dans le bon groupe. Notre CNN reste en revanche peu fiable dans ces conditions. Ces résultats, obtenus sur un très petit échantillon, montrent surtout que le préentraînement rend le modèle plus robuste, mais qu'un modèle de tri doit être adapté aux conditions de prise de vue où il sera utilisé.
+
+Pour aller plus loin, il faudrait enrichir le jeu de données avec davantage d'objets distincts, en particulier des pierres et des pommes de terre abîmées, et utiliser plusieurs vues de chaque objet pour voir toutes ses faces. Une validation croisée permettrait aussi de mesurer plus finement l'écart entre les deux modèles. Enfin, pour utiliser ces modèles dans d'autres conditions, il faudrait ajouter à l'entraînement des augmentations de couleur plus fortes, ou quelques images étiquetées prises dans les nouvelles conditions.
